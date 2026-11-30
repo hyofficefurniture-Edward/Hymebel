@@ -1671,5 +1671,635 @@
       "hospitality"
     ],
     "evidenceGrade": "A"
+  },
+  {
+    "id": "hos-001",
+    "name": "Airport Fliport Hotel, Lanzhou",
+    "country": "China",
+    "region": "china",
+    "industry": "hospitality",
+    "publicLevel": "L3",
+    "evidenceGrade": "A",
+    "sourceKind": "group-project-article",
+    "tags": [
+      "hospitality"
+    ],
+    "sourceUrl": "https://www.hyhotelfurniture.com/airport-fliport-hotel-hospitality-project-solution-by-hongye-furniture.html",
+    "reviewed": "2026-11-24",
+    "image": "/images/candidate-stage/hos-001-guestroom.jpg",
+    "gallery": [
+      {
+        "image": "/images/candidate-stage/hos-001-guestroom.jpg",
+        "caption": {
+          "en": "Project reference image; not evidence of every supplied item or specification.",
+          "kk": "Жоба суреті; барлық жеткізілген бұйым мен сипаттаманы растамайды.",
+          "uz": "Loyiha tasviri; barcha yetkazilgan buyumlar va xususiyatlarni tasdiqlamaydi.",
+          "mn": "Төслийн зураг; нийлүүлсэн бүх эд зүйл болон үзүүлэлтийг батлахгүй.",
+          "ru": "Изображение проекта не подтверждает поставку всех предметов и их характеристики."
+        }
+      }
+    ],
+    "localized": {
+      "en": {
+        "intro": "The group identifies Airport Fliport Hotel in Lanzhou, China, with guestroom and shared-space references. It is an overseas hospitality reference for Central Asian buyers, not a local delivery.",
+        "spaces": [],
+        "questions": [
+          "What the source establishes",
+          "How to read the guestroom photograph",
+          "Plan the transit-hotel brief by space",
+          "Define the order before discussing shipment"
+        ],
+        "evidenceSections": [
+          {
+            "heading": "What the source establishes",
+            "text": "The group article identifies Airport Fliport Hotel in Lanzhou, China and discusses guestrooms, the lobby, dining and meeting spaces. This establishes the setting, not a complete inventory of supplied furniture.",
+            "kind": "source-facts"
+          },
+          {
+            "heading": "How to read the guestroom photograph",
+            "text": "The reviewed guestroom image can support a discussion of furniture arrangement and circulation. It does not establish dimensions, material grades, performance, contract quantities or the supply of every visible accessory.",
+            "kind": "image-interpretation"
+          },
+          {
+            "heading": "Plan the transit-hotel brief by space",
+            "text": "For your new airport-hotel enquiry, distinguish guestrooms from reception, dining and meeting spaces. List room types, the fixed and movable furniture required, and the timing constraints of your own project.",
+            "kind": "new-order-procurement-advice"
+          },
+          {
+            "heading": "Define the order before discussing shipment",
+            "text": "Provide measured plans, quantities and the destination city. Review samples and installation interfaces for selected items, and agree packing, handling and arrival responsibilities. The Chinese reference does not establish stock, certification or installation availability in Central Asia.",
+            "kind": "new-order-procurement-advice"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Does this photograph identify a furniture model?",
+            "a": "No. Select a documented product separately; the project image does not verify a manufacturer SKU."
+          },
+          {
+            "q": "Is this a local project in the destination market?",
+            "a": "No. The verified reference is in Lanzhou, China. A new destination requires its own scope and delivery agreement."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/en/products/hotel-ca-01/",
+            "label": "Hotel furniture selection"
+          },
+          {
+            "href": "/en/hotel-furniture/",
+            "label": "Hotel project planning"
+          },
+          {
+            "href": "/en/blog/moq-pricing-guide/",
+            "label": "Procurement guide"
+          }
+        ],
+        "imageCaption": "Project reference image; not evidence of every supplied item or specification.",
+        "relatedLabel": "Hotel furniture selection"
+      },
+      "kk": {
+        "intro": "Топ дерегі Airport Fliport Hotel жобасын Қытайдың Ланьчжоу қаласында көрсетеді. Қонақ бөлмелері, лобби, асхана және кездесу кеңістіктері бар бұл үлгі Орталық Азиядағы жергілікті жеткізілім ретінде ұсынылмайды.",
+        "spaces": [],
+        "questions": [
+          "Дереккөз нені растайды",
+          "Қонақ бөлмесінің фотосын түсіндіру",
+          "Бөлме түрі мен ортақ кеңістікті бөлу",
+          "Жеткізу бағытына сай сатып алу құжаты"
+        ],
+        "evidenceSections": [
+          {
+            "heading": "Дереккөз нені растайды",
+            "text": "Топтың мақаласы Airport Fliport Hotel нысанын Қытайдың Ланьчжоу қаласында көрсетіп, қонақ бөлмелері, лобби, тамақтану және жиналыс кеңістіктерін сипаттайды. Бұл жоба туралы мәлімет, жеткізілген жиһаздың толық шарттық тізімі емес.",
+            "kind": "source-facts"
+          },
+          {
+            "heading": "Қонақ бөлмесінің фотосын түсіндіру",
+            "text": "Тексерілген фото жиһаздың орналасуы мен өту жолдарын талқылауға көмектеседі. Ол өлшемдерді, материал сапасын, пайдалану қасиеттерін, жеткізілген санды немесе суреттегі барлық керек-жарақтың жеткізілуін растамайды.",
+            "kind": "image-interpretation"
+          },
+          {
+            "heading": "Бөлме түрі мен ортақ кеңістікті бөлу",
+            "text": "Жаңа жобаңызда әр бөлме түрінің санын, өлшенген жоспарын және қажет бұйымдарын көрсетіңіз. Лобби, асхана және кездесу аймақтарына бөлек тізім жасаңыз; жиһазды сәулет, жарық және жабдықтан ажыратыңыз.",
+            "kind": "new-order-procurement-advice"
+          },
+          {
+            "heading": "Жеткізу бағытына сай сатып алу құжаты",
+            "text": "Мекенжайды, сызбаның өзекті нұсқасын және әрлеу талабын жіберіңіз. Таңдалған бұйымның үлгісі мен құжаттарын тексеріп, қаптау, тасымалдау және монтаж міндеттерін келісіңіз. Қытайдағы жоба басқа елдегі қойма немесе қызметті дәлелдемейді.",
+            "kind": "new-order-procurement-advice"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Фото жиһаз моделін анықтай ма?",
+            "a": "Жоқ. Құжаттары бар бұйымды бөлек таңдаңыз; жоба фотосы өндірушінің артикулын растамайды."
+          },
+          {
+            "q": "Бұл тапсырыс берілетін елдегі жергілікті жоба ма?",
+            "a": "Жоқ. Расталған жоба Қытайдың Ланьчжоу қаласында. Жаңа бағыт үшін көлем мен жеткізу шарттарын бөлек келісу қажет."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/kk/products/hotel-ca-01/",
+            "label": "Қонақүй жиһазын таңдау"
+          },
+          {
+            "href": "/kk/hotel-furniture/",
+            "label": "Қонақүй жобасын жоспарлау"
+          },
+          {
+            "href": "/kk/blog/moq-pricing-guide/",
+            "label": "Сатып алу нұсқаулығы"
+          }
+        ],
+        "imageCaption": "Жоба суреті; барлық жеткізілген бұйым мен сипаттаманы растамайды.",
+        "relatedLabel": "Қонақүй жиһазын таңдау"
+      },
+      "uz": {
+        "intro": "Guruh manbasi Airport Fliport Hotel loyihasini Xitoyning Lanzhou shahrida ko‘rsatadi. Mehmon xonalari, lobbi, ovqatlanish va uchrashuv maydonlari Markaziy Osiyodagi mahalliy yetkazib berish sifatida taqdim etilmaydi.",
+        "spaces": [],
+        "questions": [
+          "Manba nimani tasdiqlaydi",
+          "Mehmon xonasi fotosuratini talqin qilish",
+          "Xona turlari va umumiy maydonlarni ajratish",
+          "Manzil uchun xarid hujjatlarini tayyorlash"
+        ],
+        "evidenceSections": [
+          {
+            "heading": "Manba nimani tasdiqlaydi",
+            "text": "Guruh maqolasi Airport Fliport Hotel obyektini Xitoyning Lanzhou shahrida ko‘rsatadi va mehmon xonalari, lobbi, ovqatlanish hamda yig‘ilish maydonlarini tavsiflaydi. Bu loyiha konteksti bo‘lib, yetkazilgan mebellarning to‘liq shartnoma ro‘yxati emas.",
+            "kind": "source-facts"
+          },
+          {
+            "heading": "Mehmon xonasi fotosuratini talqin qilish",
+            "text": "Ko‘rib chiqilgan surat mebel joylashuvi va yurish yo‘llarini muhokama qilishga yordam beradi. U o‘lchamlar, material sifati, foydalanish ko‘rsatkichlari, yetkazilgan son yoki barcha ko‘rinadigan aksessuarlar yetkazilganini tasdiqlamaydi.",
+            "kind": "image-interpretation"
+          },
+          {
+            "heading": "Xona turlari va umumiy maydonlarni ajratish",
+            "text": "Yangi loyihangizda har bir xona turi, soni, o‘lchangan rejasi va zarur buyumlarni ko‘rsating. Lobbi, ovqatlanish va uchrashuv maydonlari uchun alohida ro‘yxat tuzing; mebelni qurilish, yoritish va uskunalardan ajrating.",
+            "kind": "new-order-procurement-advice"
+          },
+          {
+            "heading": "Manzil uchun xarid hujjatlarini tayyorlash",
+            "text": "Yetkazish manzili, amaldagi chizma va pardoz talablarini yuboring. Tanlangan buyum namunalari va hujjatlarini tekshirib, qadoqlash, tashish va montaj mas’uliyatlarini kelishing. Xitoydagi loyiha boshqa mamlakatdagi ombor yoki xizmatni isbotlamaydi.",
+            "kind": "new-order-procurement-advice"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Surat mebel modelini aniqlaydimi?",
+            "a": "Yo‘q. Hujjatlari mavjud mahsulotni alohida tanlang; loyiha surati ishlab chiqaruvchi kodini tasdiqlamaydi."
+          },
+          {
+            "q": "Bu buyurtma yetkaziladigan mamlakatdagi mahalliy loyihami?",
+            "a": "Yo‘q. Tasdiqlangan loyiha Xitoyning Lanzhou shahrida. Yangi manzil uchun hajm va yetkazish shartlari alohida kelishiladi."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/uz/products/hotel-ca-01/",
+            "label": "Mehmonxona mebelini tanlash"
+          },
+          {
+            "href": "/uz/hotel-furniture/",
+            "label": "Mehmonxona loyihasini rejalash"
+          },
+          {
+            "href": "/uz/blog/moq-pricing-guide/",
+            "label": "Xarid qo‘llanmasi"
+          }
+        ],
+        "imageCaption": "Loyiha tasviri; barcha yetkazilgan buyumlar va xususiyatlarni tasdiqlamaydi.",
+        "relatedLabel": "Mehmonxona mebelini tanlash"
+      },
+      "mn": {
+        "intro": "Группын эх сурвалж Airport Fliport Hotel төслийг Хятадын Ланьжоу хотод хамааруулдаг. Зочны өрөө, лобби, хоолны болон уулзалтын талбайн жишээг Төв Азид эсвэл Монголд нийлүүлсэн төсөл гэж үзүүлэхгүй.",
+        "spaces": [],
+        "questions": [
+          "Эх сурвалж юуг баталж байна вэ",
+          "Зочны өрөөний зургийг хэрхэн ойлгох вэ",
+          "Өрөөний төрөл ба нийтийн талбайг ялгах",
+          "Хүргэлтийн чиглэлд тохирох баримт бэлтгэх"
+        ],
+        "evidenceSections": [
+          {
+            "heading": "Эх сурвалж юуг баталж байна вэ",
+            "text": "Группын нийтлэл Airport Fliport Hotel-ийг Хятадын Ланьжоу хотод байрладаг гэж тодорхойлж, зочны өрөө, лобби, хоолны болон хурлын талбайг тайлбарласан. Энэ нь төслийн нөхцөл байдлыг харуулах боловч нийлүүлсэн тавилгын гэрээний бүрэн жагсаалт биш.",
+            "kind": "source-facts"
+          },
+          {
+            "heading": "Зочны өрөөний зургийг хэрхэн ойлгох вэ",
+            "text": "Шалгасан зураг нь тавилгын байрлал болон зорчих зайг хэлэлцэхэд тусална. Хэмжээ, материалын зэрэглэл, ашиглалтын үзүүлэлт, нийлүүлсэн тоо хэмжээ болон харагдах бүх дагалдах эд зүйлийн нийлүүлэлтийг батлахгүй.",
+            "kind": "image-interpretation"
+          },
+          {
+            "heading": "Өрөөний төрөл ба нийтийн талбайг ялгах",
+            "text": "Шинэ төсөлд өрөөний төрөл, тоо хэмжээ, хэмжсэн зураг болон шаардлагатай эд зүйлийг тодорхойлно. Лобби, хоолны болон уулзалтын хэсгийг тусдаа жагсааж, тавилга, барилгын ажил, гэрэлтүүлэг, төхөөрөмжийг ялгана.",
+            "kind": "new-order-procurement-advice"
+          },
+          {
+            "heading": "Хүргэлтийн чиглэлд тохирох баримт бэлтгэх",
+            "text": "Хүргэх хот, шинэчилсэн зураг болон өнгөлгөөний шаардлагыг илгээнэ. Сонгосон эд зүйлийн дээж, баримтыг шалгаж, савлагаа, тээвэр болон угсралтын хариуцлагыг тохирно. Хятадын төсөл өөр улсад агуулах эсвэл үйлчилгээ байгааг батлахгүй.",
+            "kind": "new-order-procurement-advice"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Зураг тавилгын загварыг тодорхойлох уу?",
+            "a": "Үгүй. Баримттай бүтээгдэхүүнийг тусад нь сонгоно. Төслийн зураг үйлдвэрлэгчийн кодыг батлахгүй."
+          },
+          {
+            "q": "Энэ нь захиалга хүргэх улсын дотоод төсөл мөн үү?",
+            "a": "Үгүй. Баталгаажсан төсөл Хятадын Ланьжоу хотод бий. Шинэ хүргэлтийн чиглэлд ажлын хүрээ, хүргэлтийн нөхцөлийг тусад нь тохиролцоно."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/en/products/hotel-ca-01/",
+            "label": "Зочид буудлын тавилгын сонголт"
+          },
+          {
+            "href": "/en/hotel-furniture/",
+            "label": "Зочид буудлын төслийн төлөвлөлт"
+          },
+          {
+            "href": "/en/blog/moq-pricing-guide/",
+            "label": "Худалдан авалтын гарын авлага"
+          }
+        ],
+        "imageCaption": "Төслийн зураг; нийлүүлсэн бүх эд зүйл болон үзүүлэлтийг батлахгүй.",
+        "relatedLabel": "Зочид буудлын тавилгын сонголт"
+      },
+      "ru": {
+        "intro": "Источник группы относит Airport Fliport Hotel к Ланьчжоу, Китай, и показывает номера, лобби, питание и пространства встреч. Это зарубежная гостиничная ссылка, а не подтверждение поставки в России или Центральной Азии.",
+        "spaces": [],
+        "questions": [
+          "Что подтверждает источник",
+          "Как читать фотографию номера",
+          "Ведомость по типам номеров и общим зонам",
+          "Подготовка закупки для своей страны"
+        ],
+        "evidenceSections": [
+          {
+            "heading": "Что подтверждает источник",
+            "text": "Материал группы относит Airport Fliport Hotel к Ланьчжоу, Китай, и описывает гостевые номера, вестибюль, обеденные и переговорные пространства. Это контекст проекта, а не полная договорная ведомость поставленной мебели.",
+            "kind": "source-facts"
+          },
+          {
+            "heading": "Как читать фотографию номера",
+            "text": "Проверенная фотография помогает обсудить расстановку мебели и проходы. Она не подтверждает размеры, качество материалов, эксплуатационные характеристики, поставленное количество или поставку всех видимых аксессуаров.",
+            "kind": "image-interpretation"
+          },
+          {
+            "heading": "Ведомость по типам номеров и общим зонам",
+            "text": "Для нового объекта укажите типы и количество номеров, обмерные планы и требуемые предметы. Отдельно подготовьте лобби, питание и встречи; разделите мебель, строительные работы, свет и оборудование.",
+            "kind": "new-order-procurement-advice"
+          },
+          {
+            "heading": "Подготовка закупки для своей страны",
+            "text": "Передайте город назначения, актуальные чертежи и пожелания к отделке. Проверьте образцы и документы выбранных изделий, согласуйте упаковку, перевозку и монтаж. Китайский объект не доказывает наличие склада или местной команды в другой стране.",
+            "kind": "new-order-procurement-advice"
+          }
+        ],
+        "faq": [
+          {
+            "q": "Можно ли определить модель мебели по фотографии?",
+            "a": "Нет. Документально подтверждённый товар следует выбрать отдельно: фотография проекта не подтверждает артикул производителя."
+          },
+          {
+            "q": "Это местный проект в стране назначения?",
+            "a": "Нет. Подтверждённый объект находится в Ланьчжоу, Китай. Для нового направления отдельно согласуют объём заказа и условия доставки."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/en/products/hotel-ca-01/",
+            "label": "Выбор мебели для гостиницы"
+          },
+          {
+            "href": "/en/hotel-furniture/",
+            "label": "Планирование гостиничного проекта"
+          },
+          {
+            "href": "/en/blog/moq-pricing-guide/",
+            "label": "Руководство по закупке"
+          }
+        ],
+        "imageCaption": "Изображение проекта не подтверждает поставку всех предметов и их характеристики.",
+        "relatedLabel": "Выбор мебели для гостиницы"
+      }
+    }
+  },
+  {
+    "id": "hos-002",
+    "name": "Aurum on Missouri, Abuja",
+    "country": "Nigeria",
+    "region": "africa",
+    "industry": "hospitality",
+    "publicLevel": "L3",
+    "evidenceGrade": "A",
+    "sourceKind": "group-project-article",
+    "tags": [
+      "hospitality"
+    ],
+    "sourceUrl": "https://www.hyhotelfurniture.com/Aurum-on-Missouri-Hospitality-Project-Solution-By-Hongye-Furniture-id44616665.html",
+    "reviewed": "2026-11-24",
+    "image": "/images/candidate-stage/hos-002-lobby.jpg",
+    "gallery": [
+      {
+        "image": "/images/candidate-stage/hos-002-lobby.jpg",
+        "caption": {
+          "en": "Project reference image; not evidence of every supplied item or specification.",
+          "kk": "Жоба суреті; барлық жеткізілген бұйым мен сипаттаманы растамайды.",
+          "uz": "Loyiha tasviri; barcha yetkazilgan buyumlar va xususiyatlarni tasdiqlamaydi.",
+          "mn": "Төслийн зураг; нийлүүлсэн бүх эд зүйл болон үзүүлэлтийг батлахгүй.",
+          "ru": "Изображение проекта не подтверждает поставку всех предметов и их характеристики."
+        }
+      },
+      {
+        "image": "/images/candidate-stage/hos-002-conference.jpg",
+        "caption": {
+          "en": "Project reference image; not evidence of every supplied item or specification.",
+          "kk": "Жоба суреті; барлық жеткізілген бұйым мен сипаттаманы растамайды.",
+          "uz": "Loyiha tasviri; barcha yetkazilgan buyumlar va xususiyatlarni tasdiqlamaydi.",
+          "mn": "Төслийн зураг; нийлүүлсэн бүх эд зүйл болон үзүүлэлтийг батлахгүй.",
+          "ru": "Изображение проекта не подтверждает поставку всех предметов и их характеристики."
+        }
+      }
+    ],
+    "localized": {
+      "en": {
+        "intro": "The group project article identifies Aurum on Missouri in Maitama, Abuja. The hotel operator independently confirms Abuja, Nigeria. This is a Nigerian hospitality reference, not evidence of delivery in Central Asia.",
+        "spaces": [],
+        "questions": [
+          "Verified project context",
+          "Spaces described by the source",
+          "Reading the project photographs",
+          "Questions for a new order"
+        ],
+        "evidenceSections": [
+          {
+            "heading": "Verified project context",
+            "text": "The group project article identifies Aurum on Missouri in Maitama, Abuja. The hotel operator independently confirms Abuja, Nigeria. This is a Nigerian hospitality reference, not evidence of delivery in Central Asia."
+          },
+          {
+            "heading": "Spaces described by the source",
+            "text": "The group article discusses guestrooms, reception, dining and meeting areas. These descriptions establish the project context; they do not establish an itemised contract, quantities or confirmed material specifications."
+          },
+          {
+            "heading": "Reading the project photographs",
+            "text": "The selected lobby photograph shows a reception counter and storage furniture; the conference photograph shows a meeting table and chairs. The guestroom image is excluded because a portrait appears on its television."
+          },
+          {
+            "heading": "Questions for a new order",
+            "text": "For a new hotel enquiry, prepare separate room-type and public-area schedules. Confirm dimensions, finishes, sample approval, packing and receiving conditions in the quotation. These are procurement recommendations, not documented terms of the original project."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can this be presented as a Central Asian delivery?",
+            "a": "No. The verified property is in Abuja, Nigeria. Use it only as an overseas group hospitality reference."
+          },
+          {
+            "q": "Do the photographs verify a manufacturer model or specification?",
+            "a": "No. Select and confirm the model, dimensions, finishes and required performance separately for a new order. A project photograph does not establish a manufacturer SKU."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/en/products/hotel-ca-01/",
+            "label": "Hotel furniture selection"
+          },
+          {
+            "href": "/en/hotel-furniture/",
+            "label": "Hotel project planning"
+          },
+          {
+            "href": "/en/blog/moq-pricing-guide/",
+            "label": "Procurement guide"
+          }
+        ],
+        "imageCaption": "Project reference image; not evidence of every supplied item or specification.",
+        "relatedLabel": "Hotel furniture selection"
+      },
+      "kk": {
+        "intro": "Aurum on Missouri қонақүйі Нигерияның Абуджа қаласындағы Майтама ауданында орналасқан. Топтың жоба мақаласы мен қонақүйдің ресми сайты осы орынды растайды. Бұл Қазақстанда немесе Орталық Азияда орындалған жеткізілім емес.",
+        "spaces": [],
+        "questions": [
+          "Жобаның нақты орналасуы",
+          "Дереккөзде аталған кеңістіктер",
+          "Фотосуреттерді қалай қолдануға болады",
+          "Жаңа тапсырысқа арналған тексеру"
+        ],
+        "evidenceSections": [
+          {
+            "heading": "Жобаның нақты орналасуы",
+            "text": "Aurum on Missouri қонақүйі Нигерияның Абуджа қаласындағы Майтама ауданында орналасқан. Топтың жоба мақаласы мен қонақүйдің ресми сайты осы орынды растайды. Бұл Қазақстанда немесе Орталық Азияда орындалған жеткізілім емес."
+          },
+          {
+            "heading": "Дереккөзде аталған кеңістіктер",
+            "text": "Топтың мақаласында қонақ бөлмелері, қабылдау аймағы, тамақтану және жиналыс кеңістіктері аталады. Ашық материалдар шарттағы бұйымдардың толық тізімін, нақты санын немесе расталған материал сипаттамаларын бермейді."
+          },
+          {
+            "heading": "Фотосуреттерді қалай қолдануға болады",
+            "text": "Таңдалған екі сурет қабылдау үстелі мен сақтау жиһазын және жиналыс үстелі мен орындықтарды көрсетеді. Көрінетін әр затты топ жеткізгені осы суреттерден дәлелденбейді. Бөлме суреті теледидардағы адам бейнесіне байланысты қолданылмайды."
+          },
+          {
+            "heading": "Жаңа тапсырысқа арналған тексеру",
+            "text": "Өз жобаңыз үшін бөлме түрлері мен ортақ аймақтарға бөлек тізім жасаңыз. Өлшемдерді, есіктерді, орындық қозғалысын және жабдық қосылыстарын сызбада көрсетіңіз. Үлгілерді, қаптаманы, қабылдау жолын және құрастыру жауапкершілігін жаңа ұсыныста келісіңіз; бұл бастапқы шарт туралы қосымша мәлімет емес."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Бұл Қазақстандағы жергілікті жоба ма?",
+            "a": "Жоқ. Расталған жоба Абуджада, Нигерияда орналасқан. Ол топтың халықаралық қонақүй анықтамалығы ретінде беріледі."
+          },
+          {
+            "q": "Фотосуреттер өндірушінің моделін немесе сипаттамасын растай ма?",
+            "a": "Жоқ. Жаңа тапсырыс үшін модельді, өлшемдерді, әрлеуді және қажетті қасиеттерді бөлек растау керек. Жоба фотосы өндірушінің артикулын дәлелдемейді."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/kk/products/hotel-ca-01/",
+            "label": "Қонақүй жиһазын таңдау"
+          },
+          {
+            "href": "/kk/hotel-furniture/",
+            "label": "Қонақүй жобасын жоспарлау"
+          },
+          {
+            "href": "/kk/blog/moq-pricing-guide/",
+            "label": "Сатып алу нұсқаулығы"
+          }
+        ],
+        "imageCaption": "Жоба суреті; барлық жеткізілген бұйым мен сипаттаманы растамайды.",
+        "relatedLabel": "Қонақүй жиһазын таңдау"
+      },
+      "uz": {
+        "intro": "Aurum on Missouri Nigeriyaning Abuja shahridagi Maitama hududida joylashgan. Guruhning loyiha maqolasi va mehmonxonaning rasmiy sayti manzilni tasdiqlaydi. Bu O‘zbekistonda amalga oshirilgan yetkazib berish yoki mahalliy filial dalili emas.",
+        "spaces": [],
+        "questions": [
+          "Mehmonxonaning tasdiqlangan joylashuvi",
+          "Manbada qayd etilgan xonalar",
+          "Rasmlarni to‘g‘ri talqin qilish",
+          "Yangi buyurtma uchun ma’lumotlar"
+        ],
+        "evidenceSections": [
+          {
+            "heading": "Mehmonxonaning tasdiqlangan joylashuvi",
+            "text": "Aurum on Missouri Nigeriyaning Abuja shahridagi Maitama hududida joylashgan. Guruhning loyiha maqolasi va mehmonxonaning rasmiy sayti manzilni tasdiqlaydi. Bu O‘zbekistonda amalga oshirilgan yetkazib berish yoki mahalliy filial dalili emas."
+          },
+          {
+            "heading": "Manbada qayd etilgan xonalar",
+            "text": "Guruh maqolasida mehmon xonalari, qabul, ovqatlanish va yig‘ilish joylari tilga olinadi. Ochiq manbalar shartnomadagi barcha buyumlar ro‘yxati, aniq miqdorlar yoki yakuniy material xususiyatlarini tasdiqlamaydi."
+          },
+          {
+            "heading": "Rasmlarni to‘g‘ri talqin qilish",
+            "text": "Tanlangan qabul rasmi peshtaxta va saqlash mebellarini, yig‘ilish rasmi esa stol va stullarni ko‘rsatadi. Bu rasmlar ko‘rinadigan har bir buyumni guruh yetkazganini anglatmaydi. Televizorda odam portreti aks etgan xona rasmi ishlatilmaydi."
+          },
+          {
+            "heading": "Yangi buyurtma uchun ma’lumotlar",
+            "text": "Yangi loyiha uchun xona turlari va umumiy hududlarga alohida mebel ro‘yxatini tayyorlang. O‘lchamlar, eshiklar, o‘rindiq harakati va elektr ulanishlarini chizmada belgilang. Namuna, qadoqlash, qabul qilish yo‘li va yig‘ish mas’uliyatini yangi taklifda kelishing. Bular xarid tavsiyalari, dastlabki loyiha shartlari emas."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Bu O‘zbekistondagi yetkazib berish loyihasimi?",
+            "a": "Yo‘q. Tasdiqlangan manzil Abuja, Nigeriya. Material guruhning xalqaro mehmonxona tajribasi sifatida taqdim etiladi."
+          },
+          {
+            "q": "Suratlar ishlab chiqaruvchi modeli yoki texnik xususiyatlarini tasdiqlaydimi?",
+            "a": "Yo‘q. Yangi buyurtma uchun model, o‘lchamlar, pardoz va talab qilinadigan xususiyatlarni alohida tasdiqlang. Loyiha surati ishlab chiqaruvchi kodini isbotlamaydi."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/uz/products/hotel-ca-01/",
+            "label": "Mehmonxona mebelini tanlash"
+          },
+          {
+            "href": "/uz/hotel-furniture/",
+            "label": "Mehmonxona loyihasini rejalash"
+          },
+          {
+            "href": "/uz/blog/moq-pricing-guide/",
+            "label": "Xarid qo‘llanmasi"
+          }
+        ],
+        "imageCaption": "Loyiha tasviri; barcha yetkazilgan buyumlar va xususiyatlarni tasdiqlamaydi.",
+        "relatedLabel": "Mehmonxona mebelini tanlash"
+      },
+      "mn": {
+        "intro": "Aurum on Missouri нь Нигери улсын Абужа хотын Майтама дүүрэгт байрладаг. Группийн төслийн нийтлэл болон зочид буудлын албан ёсны сайт байршлыг баталдаг. Энэ нь Монголд нийлүүлсэн төсөл эсвэл орон нутгийн салбарын нотолгоо биш.",
+        "spaces": [],
+        "questions": [
+          "Төслийн баталгаажсан байршил",
+          "Эх сурвалжид дурдсан орон зай",
+          "Зургаас харагдах мэдээлэл",
+          "Шинэ захиалгын бэлтгэл"
+        ],
+        "evidenceSections": [
+          {
+            "heading": "Төслийн баталгаажсан байршил",
+            "text": "Aurum on Missouri нь Нигери улсын Абужа хотын Майтама дүүрэгт байрладаг. Группийн төслийн нийтлэл болон зочид буудлын албан ёсны сайт байршлыг баталдаг. Энэ нь Монголд нийлүүлсэн төсөл эсвэл орон нутгийн салбарын нотолгоо биш."
+          },
+          {
+            "heading": "Эх сурвалжид дурдсан орон зай",
+            "text": "Группийн нийтлэлд зочны өрөө, хүлээн авах хэсэг, хооллох болон хурлын орон зайг дурдсан. Нээлттэй эх сурвалж нь гэрээний бүх тавилгын жагсаалт, нийлүүлсэн тоо хэмжээ, материалын эцсийн үзүүлэлтийг батлахгүй."
+          },
+          {
+            "heading": "Зургаас харагдах мэдээлэл",
+            "text": "Сонгосон зургууд хүлээн авах лангуу, хадгалах тавилга, хурлын ширээ болон сандлыг харуулна. Харагдаж буй бүх зүйлийг групп нийлүүлсэн гэж дүгнэхгүй. Телевизорт хүний хөрөг гарсан зочны өрөөний зургийг ашиглахгүй."
+          },
+          {
+            "heading": "Шинэ захиалгын бэлтгэл",
+            "text": "Өөрийн төсөлд өрөөний төрөл болон нийтийн хэсэг тус бүрээр тавилгын жагсаалт гаргана. Хэмжээ, хаалганы нээлт, сандлын хөдөлгөөн, цахилгааны холболтыг зурагт тэмдэглэнэ. Материалын дээж, савлагаа, хүлээн авах зам, угсралтын хариуцлагыг шинэ саналд тусад нь тохиролцоно. Эдгээр нь худалдан авалтын зөвлөмж бөгөөд анхны гэрээний нэмэлт баримт биш."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Энэ Монголд хэрэгжсэн төсөл үү?",
+            "a": "Үгүй. Баталгаажсан байршил нь Нигери улсын Абужа хот. Үүнийг группийн олон улсын зочид буудлын жишээ болгон ашиглана."
+          },
+          {
+            "q": "Зураг үйлдвэрлэгчийн загвар эсвэл техникийн үзүүлэлтийг батлах уу?",
+            "a": "Үгүй. Шинэ захиалгад загвар, хэмжээ, өнгөлгөө болон шаардлагатай үзүүлэлтийг тусад нь баталгаажуулна. Төслийн зураг үйлдвэрлэгчийн кодыг нотлохгүй."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/en/products/hotel-ca-01/",
+            "label": "Зочид буудлын тавилгын сонголт"
+          },
+          {
+            "href": "/en/hotel-furniture/",
+            "label": "Зочид буудлын төслийн төлөвлөлт"
+          },
+          {
+            "href": "/en/blog/moq-pricing-guide/",
+            "label": "Худалдан авалтын гарын авлага"
+          }
+        ],
+        "imageCaption": "Төслийн зураг; нийлүүлсэн бүх эд зүйл болон үзүүлэлтийг батлахгүй.",
+        "relatedLabel": "Зочид буудлын тавилгын сонголт"
+      },
+      "ru": {
+        "intro": "Aurum on Missouri находится в районе Майтама города Абуджа, Нигерия. Это подтверждают статья группы и официальный сайт гостиницы. Материал не свидетельствует о поставке в России или другой стране Центральной Азии и не подтверждает местный склад или филиал.",
+        "spaces": [],
+        "questions": [
+          "Подтверждённое место проекта",
+          "Какие зоны описаны в источнике",
+          "Что показывают выбранные фотографии",
+          "Как подготовить новое обращение"
+        ],
+        "evidenceSections": [
+          {
+            "heading": "Подтверждённое место проекта",
+            "text": "Aurum on Missouri находится в районе Майтама города Абуджа, Нигерия. Это подтверждают статья группы и официальный сайт гостиницы. Материал не свидетельствует о поставке в России или другой стране Центральной Азии и не подтверждает местный склад или филиал."
+          },
+          {
+            "heading": "Какие зоны описаны в источнике",
+            "text": "В статье группы упоминаются гостевые номера, приёмная, обеденные и переговорные зоны. Публичная публикация не заменяет договорную спецификацию: она не устанавливает полный перечень изделий, поставленное количество или окончательные характеристики материалов."
+          },
+          {
+            "heading": "Что показывают выбранные фотографии",
+            "text": "На снимках видны стойка приёма, мебель для хранения, стол и стулья переговорной. Само изображение не доказывает поставку группой каждого видимого предмета. Фотография номера с портретом человека на телевизоре исключена из подборки."
+          },
+          {
+            "heading": "Как подготовить новое обращение",
+            "text": "Для нового отеля составьте отдельные ведомости по типам номеров и общим зонам. На обмерных планах проверьте двери, движение кресел и инженерные подключения. Согласуйте образцы, упаковку, маршрут приёмки и ответственность за сборку в новом предложении. Это рекомендации покупателю, а не дополнительные сведения о первоначальном договоре."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Можно ли представить этот объект как местную поставку?",
+            "a": "Нет. Подтверждённый объект расположен в Абудже, Нигерия. Он служит международным гостиничным референсом группы."
+          },
+          {
+            "q": "Подтверждают ли фотографии модель или технические характеристики производителя?",
+            "a": "Нет. Для нового заказа отдельно согласуйте модель, размеры, отделку и требуемые характеристики. Фотография проекта не подтверждает артикул производителя."
+          }
+        ],
+        "relatedLinks": [
+          {
+            "href": "/en/products/hotel-ca-01/",
+            "label": "Выбор мебели для гостиницы"
+          },
+          {
+            "href": "/en/hotel-furniture/",
+            "label": "Планирование гостиничного проекта"
+          },
+          {
+            "href": "/en/blog/moq-pricing-guide/",
+            "label": "Руководство по закупке"
+          }
+        ],
+        "imageCaption": "Изображение проекта не подтверждает поставку всех предметов и их характеристики.",
+        "relatedLabel": "Выбор мебели для гостиницы"
+      }
+    }
   }
 ]

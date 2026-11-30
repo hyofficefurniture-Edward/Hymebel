@@ -777,6 +777,62 @@
       ],
       "evidenceGrade": "A",
       "updated": "2026-10-24"
+    },
+    {
+      "id": "hos-001",
+      "title": "Airport Fliport Hotel, Lanzhou",
+      "country": "China",
+      "region": "china",
+      "sector": "hospitality",
+      "language": "en",
+      "source": "https://hymebel.com/ru/en/cases/hos-001/",
+      "summary": "The group identifies Airport Fliport Hotel in Lanzhou, China, with guestroom and shared-space references. It is an overseas hospitality reference for Central Asian buyers, not a local delivery.",
+      "evidenceSource": "https://www.hyhotelfurniture.com/airport-fliport-hotel-hospitality-project-solution-by-hongye-furniture.html",
+      "procurementAdvice": [
+        "The group article identifies Airport Fliport Hotel in Lanzhou, China and discusses guestrooms, the lobby, dining and meeting spaces. This establishes the setting, not a complete inventory of supplied furniture.",
+        "The reviewed guestroom image can support a discussion of furniture arrangement and circulation. It does not establish dimensions, material grades, performance, contract quantities or the supply of every visible accessory.",
+        "For your new airport-hotel enquiry, distinguish guestrooms from reception, dining and meeting spaces. List room types, the fixed and movable furniture required, and the timing constraints of your own project.",
+        "Provide measured plans, quantities and the destination city. Review samples and installation interfaces for selected items, and agree packing, handling and arrival responsibilities. The Chinese reference does not establish stock, certification or installation availability in Central Asia."
+      ],
+      "faq": [
+        {
+          "q": "Does this photograph identify a furniture model?",
+          "a": "No. Select a documented product separately; the project image does not verify a manufacturer SKU."
+        },
+        {
+          "q": "Is this a local project in the destination market?",
+          "a": "No. The verified reference is in Lanzhou, China. A new destination requires its own scope and delivery agreement."
+        }
+      ],
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "hos-002",
+      "title": "Aurum on Missouri, Abuja",
+      "country": "Nigeria",
+      "region": "africa",
+      "sector": "hospitality",
+      "language": "en",
+      "source": "https://hymebel.com/ru/en/cases/hos-002/",
+      "summary": "The group project article identifies Aurum on Missouri in Maitama, Abuja. The hotel operator independently confirms Abuja, Nigeria. This is a Nigerian hospitality reference, not evidence of delivery in Central Asia.",
+      "evidenceSource": "https://www.hyhotelfurniture.com/Aurum-on-Missouri-Hospitality-Project-Solution-By-Hongye-Furniture-id44616665.html",
+      "procurementAdvice": [
+        "The group project article identifies Aurum on Missouri in Maitama, Abuja. The hotel operator independently confirms Abuja, Nigeria. This is a Nigerian hospitality reference, not evidence of delivery in Central Asia.",
+        "The group article discusses guestrooms, reception, dining and meeting areas. These descriptions establish the project context; they do not establish an itemised contract, quantities or confirmed material specifications.",
+        "The selected lobby photograph shows a reception counter and storage furniture; the conference photograph shows a meeting table and chairs. The guestroom image is excluded because a portrait appears on its television.",
+        "For a new hotel enquiry, prepare separate room-type and public-area schedules. Confirm dimensions, finishes, sample approval, packing and receiving conditions in the quotation. These are procurement recommendations, not documented terms of the original project."
+      ],
+      "faq": [
+        {
+          "q": "Can this be presented as a Central Asian delivery?",
+          "a": "No. The verified property is in Abuja, Nigeria. Use it only as an overseas group hospitality reference."
+        },
+        {
+          "q": "Do the photographs verify a manufacturer model or specification?",
+          "a": "No. Select and confirm the model, dimensions, finishes and required performance separately for a new order. A project photograph does not establish a manufacturer SKU."
+        }
+      ],
+      "updated": "2026-11-30"
     }
   ]
 }

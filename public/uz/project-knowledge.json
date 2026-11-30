@@ -777,6 +777,62 @@
       ],
       "evidenceGrade": "A",
       "updated": "2026-10-24"
+    },
+    {
+      "id": "hos-001",
+      "title": "Airport Fliport Hotel, Lanzhou",
+      "country": "China",
+      "region": "china",
+      "sector": "hospitality",
+      "language": "uz",
+      "source": "https://hymebel.com/uz/cases/hos-001/",
+      "summary": "Guruh manbasi Airport Fliport Hotel loyihasini Xitoyning Lanzhou shahrida ko‘rsatadi. Mehmon xonalari, lobbi, ovqatlanish va uchrashuv maydonlari Markaziy Osiyodagi mahalliy yetkazib berish sifatida taqdim etilmaydi.",
+      "evidenceSource": "https://www.hyhotelfurniture.com/airport-fliport-hotel-hospitality-project-solution-by-hongye-furniture.html",
+      "procurementAdvice": [
+        "Guruh maqolasi Airport Fliport Hotel obyektini Xitoyning Lanzhou shahrida ko‘rsatadi va mehmon xonalari, lobbi, ovqatlanish hamda yig‘ilish maydonlarini tavsiflaydi. Bu loyiha konteksti bo‘lib, yetkazilgan mebellarning to‘liq shartnoma ro‘yxati emas.",
+        "Ko‘rib chiqilgan surat mebel joylashuvi va yurish yo‘llarini muhokama qilishga yordam beradi. U o‘lchamlar, material sifati, foydalanish ko‘rsatkichlari, yetkazilgan son yoki barcha ko‘rinadigan aksessuarlar yetkazilganini tasdiqlamaydi.",
+        "Yangi loyihangizda har bir xona turi, soni, o‘lchangan rejasi va zarur buyumlarni ko‘rsating. Lobbi, ovqatlanish va uchrashuv maydonlari uchun alohida ro‘yxat tuzing; mebelni qurilish, yoritish va uskunalardan ajrating.",
+        "Yetkazish manzili, amaldagi chizma va pardoz talablarini yuboring. Tanlangan buyum namunalari va hujjatlarini tekshirib, qadoqlash, tashish va montaj mas’uliyatlarini kelishing. Xitoydagi loyiha boshqa mamlakatdagi ombor yoki xizmatni isbotlamaydi."
+      ],
+      "faq": [
+        {
+          "q": "Surat mebel modelini aniqlaydimi?",
+          "a": "Yo‘q. Hujjatlari mavjud mahsulotni alohida tanlang; loyiha surati ishlab chiqaruvchi kodini tasdiqlamaydi."
+        },
+        {
+          "q": "Bu buyurtma yetkaziladigan mamlakatdagi mahalliy loyihami?",
+          "a": "Yo‘q. Tasdiqlangan loyiha Xitoyning Lanzhou shahrida. Yangi manzil uchun hajm va yetkazish shartlari alohida kelishiladi."
+        }
+      ],
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "hos-002",
+      "title": "Aurum on Missouri, Abuja",
+      "country": "Nigeria",
+      "region": "africa",
+      "sector": "hospitality",
+      "language": "uz",
+      "source": "https://hymebel.com/uz/cases/hos-002/",
+      "summary": "Aurum on Missouri Nigeriyaning Abuja shahridagi Maitama hududida joylashgan. Guruhning loyiha maqolasi va mehmonxonaning rasmiy sayti manzilni tasdiqlaydi. Bu O‘zbekistonda amalga oshirilgan yetkazib berish yoki mahalliy filial dalili emas.",
+      "evidenceSource": "https://www.hyhotelfurniture.com/Aurum-on-Missouri-Hospitality-Project-Solution-By-Hongye-Furniture-id44616665.html",
+      "procurementAdvice": [
+        "Aurum on Missouri Nigeriyaning Abuja shahridagi Maitama hududida joylashgan. Guruhning loyiha maqolasi va mehmonxonaning rasmiy sayti manzilni tasdiqlaydi. Bu O‘zbekistonda amalga oshirilgan yetkazib berish yoki mahalliy filial dalili emas.",
+        "Guruh maqolasida mehmon xonalari, qabul, ovqatlanish va yig‘ilish joylari tilga olinadi. Ochiq manbalar shartnomadagi barcha buyumlar ro‘yxati, aniq miqdorlar yoki yakuniy material xususiyatlarini tasdiqlamaydi.",
+        "Tanlangan qabul rasmi peshtaxta va saqlash mebellarini, yig‘ilish rasmi esa stol va stullarni ko‘rsatadi. Bu rasmlar ko‘rinadigan har bir buyumni guruh yetkazganini anglatmaydi. Televizorda odam portreti aks etgan xona rasmi ishlatilmaydi.",
+        "Yangi loyiha uchun xona turlari va umumiy hududlarga alohida mebel ro‘yxatini tayyorlang. O‘lchamlar, eshiklar, o‘rindiq harakati va elektr ulanishlarini chizmada belgilang. Namuna, qadoqlash, qabul qilish yo‘li va yig‘ish mas’uliyatini yangi taklifda kelishing. Bular xarid tavsiyalari, dastlabki loyiha shartlari emas."
+      ],
+      "faq": [
+        {
+          "q": "Bu O‘zbekistondagi yetkazib berish loyihasimi?",
+          "a": "Yo‘q. Tasdiqlangan manzil Abuja, Nigeriya. Material guruhning xalqaro mehmonxona tajribasi sifatida taqdim etiladi."
+        },
+        {
+          "q": "Suratlar ishlab chiqaruvchi modeli yoki texnik xususiyatlarini tasdiqlaydimi?",
+          "a": "Yo‘q. Yangi buyurtma uchun model, o‘lchamlar, pardoz va talab qilinadigan xususiyatlarni alohida tasdiqlang. Loyiha surati ishlab chiqaruvchi kodini isbotlamaydi."
+        }
+      ],
+      "updated": "2026-11-30"
     }
   ]
 }

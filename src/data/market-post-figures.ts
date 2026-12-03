@@ -9,6 +9,38 @@ export type MarketFigure = {
 };
 
 export const marketPostFigures: Record<string, MarketFigure[]> = {
+  "mehmonxona-toshagi-olchamlar": [
+    {
+      src: "/images/blog/toshagi-spec-fig1.webp",
+      afterSection: 0,
+      alt: "Xona maydoni bo'yicha to'shak tanlash sxemasi: 160 × 200 cm va 180 × 200 cm mehmonxona to'shaklari xona maydoni jadvali bilan",
+      caption: "Jadvaldagi maydon oralig'i bilan solishtiriladi: maydon kamaysa kenglik ham kamayadi.",
+    },
+    {
+      src: "/images/blog/toshagi-spec-fig2.webp",
+      afterSection: 1,
+      alt: "Boshlik yaqindan: yumshoq to'qima va shaklli chetlar bilan mehmonxona to'shagi",
+      caption: "Boshlik balandligi odatda 60–80 cm oralig'ida tanlanadi.",
+    },
+    {
+      src: "/images/blog/toshagi-spec-fig3.webp",
+      afterSection: 2,
+      alt: "To'shak atrofida tumbalar va o'tish bo'sh joyi bilan yotoq xona",
+      caption: "To'shak yon tomonida odatda 60–70 sm o'tish masofasi qoldiriladi.",
+    },
+    {
+      src: "/images/blog/toshagi-spec-fig4.webp",
+      afterSection: 3,
+      alt: "Mehmonxona to'shagi karkasi yaqindan: qattiq yog'och karkas, almashtiriladigan boshlik paneli va yuqori siklli mato",
+      caption: "Mustahkamlik uchta qarorda: karkas materiali, panel almashtirish va mato sikli.",
+    },
+    {
+      src: "/images/blog/toshagi-spec-fig5.webp",
+      afterSection: 4,
+      alt: "Namuna xonada o'rnatilgan mehmonxona to'shagi",
+      caption: "Qabuldan oldin namuna xonada yakuniy tekshiruv.",
+    },
+  ],
   "mehmonxona-shkafi": [
     {
       src: "/images/blog/wardrobe-spec-fig1.webp",

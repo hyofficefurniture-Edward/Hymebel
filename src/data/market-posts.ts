@@ -50,6 +50,60 @@ export interface MarketPost {
  */
 export const marketPosts: MarketPost[] = [
   {
+    id: "mehmonxona-toshagi-olchamlar",
+    market: "uz",
+    title: "Mehmonxona to'shagi: o'lchamlar va tanlash mezonlari",
+    tag: "Mehmonxona",
+    excerpt: "Mehmonxona to'shagini tanlash bo'yicha qo'llanma: standart o'lchamlar, boshlik balandligi, yon masofalar, xona o'lchami va mebel loyihalari uchun qabul qilish mezonlari.",
+    date: "2026-12-03",
+    readingMin: 9,
+    image: "/images/blog/toshagi-spec-hero.webp",
+    imageAlt: "Yotoq xonada boshlik va ikki tumbali 180 × 200 sm mehmonxona to'shagi",
+    definition: "Mehmonxona to'shagini tanlashda hal qiluvchi uch raqam bor: kenglik standarti 160 × 200 cm yoki 180 × 200 cm, boshlik balandligi odatda 60–80 cm va to'shak atrofida har tomondan 60–70 cm ozod masofa. Bu uch o'lcham xona maydoniga, mehmon profili va uyjuvlash xizmati yo'lakchasiga moslashtirilsa, to'shak loyihaning eng kam xato bilan o'rnatiladigan qismi bo'ladi. Quyida bu raqamlarni loyiha jadvaliga aylantirib beramiz.",
+    takeaways: [
+      "Mehmonxona to'shagi uchun eng ko'p tanlanadigan standart o'lchamlar 160 × 200 cm va 180 × 200 cm; bir kishilik xonalarda 90–120 cm kenglik qoladi.",
+      "Boshlik balandligi odatda 60–80 cm oralig'ida tanlanadi va yotqizilgan yostiq ustidan televizorni ko'rish chizig'iga moslanadi.",
+      "To'shak atrofida har tomondan odatda 60–70 cm ozod masofa qoldiriladi; bu xizmatchi uchun ham, changyutkich uchun ham ish masofasi.",
+      "Karavot ustidagi yotqizilgan matras bilan umumiy balandlik odatda 45–55 cm oralig'ida tutiladi.",
+      "Loyihada o'lcham tanlash xona maydoni, mehmon profili va texnik xizmat yo'lakchasining kengligiga bog'liq.",
+      "Sanoat farqi: mehmonxona to'shagi uyro'zgar to'shagidan kuchliroq karkas va almashtiriladigan yog'och panel talab qiladi, chunki kuniga yuklama undan ancha yuqori.",
+    ],
+    sections: [
+      { heading: "Xona o'lchamiga qarab to'shak o'lchami qanday tanlanadi?", paragraphs: [
+        "Xona o'lchami bo'yicha tanlov qoidasi oddiy: taxminan 16–20 m² xonada odatda 160 × 200 cm to'shak, 20 m² va undan kattasida 180 × 200 cm yoki 200 × 200 cm, kichik xonalarda esa 90–140 cm kenglikdan foydalaniladi. Tanlovda faqat matras emas, karkasning tashqi o'lchami ham hisobga olinadi, chunki boshlik odatda kenglikni har tomondan 5–10 cm ga oshiradi.",
+        "Xalqaro amaliyotda yotoq o'lchamlari mamlakatga qarab farq qiladi; AQSh standartlari va xona rejalashtirish bo'yicha umumiy yondashuvlar adabiyotlarda batafsil yoritilgan. Mehmonxona loyihalarida biz xona maydonini uch zonaga bo'lib tekshiramiz: uyqu zonasi, ish zonasi va yuk qo'yish zonasi. Uyqu zonasi kamida to'shakning tashqi o'lchami va yon masofalarni yig'ib berishi kerak.",
+      ] },
+      { heading: "Boshlik balandligi qancha bo'lishi kerak?", paragraphs: [
+        "Boshlik balandligi odatda 60–80 cm oralig'ida tanlanadi va bu mezon yotgan mehmonning yostiq ustidan televizor yoki oyna ko'rish chizig'i bilan solishtiriladi. Baland boshlik xonani vizual qisqartiradi, past boshlik esa yastiqni devorga surib qo'yishga majbur qiladi.",
+        "Amaliy tekshiruv shunday o'tkaziladi: matras ustiga yotqizilgan mehmonning ko'z chizig'i boshlik tepasidan 10–15 cm pastda bo'lishi lozim, deb hisoblanadi. Panel boshliklarda balandlik 60–70 cm, yaxna (mato) boshliklarda odatda 70–80 cm tanlanadi, chunki yumshoq boshlik vizual og'irroq ko'rinadi. Yana bir texnik jihat: boshlik paneli almashtiriladigan bo'lishi kerak, chunki mehmonxona sharoitida u eng tez eskiradigan qism; karkas esa shu yuklamaga mo'ljallangan holda, sanoat mebel standartlari mantiqiga ko'ra sinovdan o'tkaziladi.",
+      ] },
+      { heading: "Yon tomondan qancha masofa qoldiriladi?", paragraphs: [
+        "To'shak atrofida har tomondan odatda 60–70 cm ozod masofa qoldiriladi; ikki kishilik to'shakda bu ikkala yondan bir xil bo'lishi shart emas, biroq xizmat yo'lakchasi tomonidagi masofa kamaytirilmaydi. Uyjuvchi xizmatchi changyutkich bilan to'shak ostini tozalashi, choyshabni almashtirishi va karavotni surmasdan ishlashi kerak.",
+        "Kichik xonalarda yon masofa bir tomondan 45–60 cm ga tushiriladi, ammo bu chegara: undan past bo'lsa, to'shak yonidagi tun stoli va lampa bilan qulay ishlash qiyinlashadi. To'shakning umumiy balandligi ham masofa hisobiga tegishli: matras bilan birga odatda 45–55 cm balandlik tutib, xizmatchi belini egmasdan choyshab yozishi mumkin. Mehmonxona mebellarida karavot osti ochiq yoki yengil ochiladigan bo'lsa, yon masofa odatda 70 cm dan kam qoldirilmaydi.",
+      ] },
+      { heading: "Mehmonxona to'shagi materiallari va mustahkamligi", paragraphs: [
+        "Mehmonxona to'shagi uyro'zgar to'shagidan farq qiladi: kuniga o'nlab mehmon yotadi, matras almashtiriladi, boshlik yuviladi va karkas suriladi. Shu sababli karkas odatda qattiq yog'och yoki yog'och-metal gibrid, yog'och panellar almashtiriladigan, matolar esa yuqori siklga chidamli tanlanadi.",
+        "Matras tanlashda qattiqlik mehmon profiliga bog'liq: shahar mehmonxonasida o'rtacha qattiqlik, resort obyektlarda biroz yumshoqroq variantlar ko'proq uchraydi. Boshlik matosi uchun olish-echish qopqoq va suv asosidagi dog'larga chidamlilik asosiy talabdir. Bizning loyihalarda, jumladan Hilton Tashkent bilan ishda, sifat qabuli uchta hujjat bilan yopiladi: material namunalari ro'yxati, karkas sinovi bayonnomasi va o'rnatish checklisti. O'rnatish qabulida tekshiriladigan asosiy punktlar: boshlik devorga yopishib turishi, yon masofalarning planga mosligi, matras balandligi va panellarning almashtirilishi; namuna xonada sinov o'tkazib, keyin qolgan xonalarga surish eng xavfsiz yo'l. Yotoq jihozlarining o'lchamlari va xona rejalashtirishidagi xatolar ko'pincha shu bosqichda topiladi; o'rnatishdan oldin xalqaro o'lcham farqlarini yana bir bor ko'rib chiqish foydali.",
+      ] },
+      { heading: "O'qishni davom ettiring", paragraphs: [
+        "Batafsil o'qish: [mehmonxona shkafi tanlash va o'lchamlari](mehmonxona-shkafi), [mehmonxona mebeli parvarishi](mehmonxona-mebeli-parvarishi) va [ishlab chiqarish va o'rnatish bosqichlari](hotel-furniture-production-installation-stages-uzbekistan).",
+        "Mehmonxona to'shagi loyihasi uchun xona plani va mehmon profilini bizga yuboring: to'shak o'lchami jadvali, boshlik turi va material namunalari bilan to'liq taklifni loyiha muddatiga moslab tayyorlaymiz.",
+      ] },
+    ],
+    tables: [
+      { afterSection: 0, headers: ["Mehmonxona to'shagi o'lchami", "Uygun xona maydoni (odatda)", "Qaysi xona turida"], rows: [["90–140 × 200 cm", "12–16 m²", "Bir kishilik standart xona"], ["160 × 200 cm", "16–20 m²", "Ikki kishilik standart xona"], ["180 × 200 cm", "20–28 m²", "Kengaytirilgan ikki kishilik xona"], ["200 × 200 cm", "28 m² va kattarroq", "Suite va oilaviy xonalar"]] },
+      { afterSection: 1, headers: ["Boshlik turi", "Balandlik oralig'i (odatda)", "Qachon tanlanadi"], rows: [["Yaxna (mato) boshlik", "70–80 cm", "Biznes va resort xonalari, vizual qulaylik"], ["Panel boshlik", "60–70 cm", "Ko'p yuklamali shahar mehmonxonalari"], ["Devorga o'rnatilgan panel", "Loyihaga qarab", "Suite va panelli interyerlar"]] },
+      { afterSection: 2, headers: ["Masofa joyi", "Ozod masofa (odatda)", "Funksiyasi"], rows: [["To'shak yon tomonlari", "60–70 cm", "Xizmat, tozalash va tun stoli ishlashi"], ["To'shak oldi (oyaq tomoni)", "60–90 cm", "Mehmon yurishi va bagaj qo'yish"], ["Boshlik va devor orasi", "0–5 cm", "Boshlik devorga tegib turadi, surilmasin"]] },
+    ],
+    faqs: [
+      { question: "Mehmonxona to'shagi uchun eng ko'p tanlanadigan o'lcham qaysi biri?", answer: "Ikki kishilik standart xonalarda odatda 160 × 200 cm; kengaytirilgan xonalarda 180 × 200 cm. Kichik bir kishilik xonalarda 90–140 cm kenglikdan foydalaniladi va tanlov har doim xona maydoni bilan tekshiriladi." },
+      { question: "Boshlik balandligi televizor balandligi bilan qanday moslanadi?", answer: "Boshlik odatda 60–80 cm oralig'ida tanlanadi va yotgan mehmonning yostiq ustidan ko'rish chizig'i boshlik tepasidan 10–15 cm pastda tutiladi. Televizor esa shu ko'rish chizig'iga moslab osiladi, boshlik tepasidan emas." },
+      { question: "Yon masofani qisqartirish mumkinmi?", answer: "Kichik xonalarda bir tomondan 45–60 cm ga tushirish odatda maqbul, biroq xizmat yo'lakchasi tomonidagi masofa qisqartirilmaydi. Undan past masofa uyjuvchi xizmatining sifatini va tozalash imkonini pasaytiradi." },
+      { question: "Matras bilan karavot umumiy balandligi qancha bo'lishi kerak?", answer: "Odatda 45–55 cm oralig'ida tutiladi, xizmatchi belini egmasdan choyshab yozishi uchun. Balandroq karavot tunda mehmon uchun ham, qariyalar uchun ham chiqish-qo'nishni qiyinlashtiradi." },
+      { question: "Boshlik paneli almashtiriladigan bo'lishi nima uchun muhim?", answer: "Mehmonxona sharoitida boshlik eng tez eskiradigan yuza; almashtiriladigan panel hamda yuqori siklli mato to'shakning umumiy xizmat muddatini saqlab qoladi va karkasni ochmasdan ta'mir imkonini beradi." },
+    ],
+  },
+  {
     id: "mehmonxona-shkafi",
     market: "uz",
     title: "Mehmonxona shkafi: o'lchamlar, ilgich balandligi va ichki jihozlash",

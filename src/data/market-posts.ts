@@ -50,6 +50,63 @@ export interface MarketPost {
  */
 export const marketPosts: MarketPost[] = [
   {
+    id: "ish-stoli-olchamlari",
+    market: "uz",
+    title: "Ish stoli: o'lchamlari va ish joyini tanlash",
+    tag: "Ofis",
+    excerpt: "Ish stoli o'lchami 1200–1600 mm, chuqurligi 600–800 mm, balandligi 720–760 mm va atrofidagi 900 mm harakat yo'lagi: ofis mebelini tanlash va loyiha jadvali uchun asosiy ko'rsatkichlar.",
+    date: "2026-12-04",
+    readingMin: 9,
+    image: "/images/blog/ish-stoli-spec-hero.webp",
+    imageAlt: "Ofis xonasida ikki kishilik ish stoli va o'rindiqlar, usti yozish va kompyuter uchun tayyorlangan",
+    definition: "Ish stolini tanlashda hal qiluvchi uch raqam bor: kenglik 1200–1600 mm, chuqurlik 600–800 mm va atrofida kamida 900 mm harakat yo'lagi. Bu uch o'lcham xona maydoni, ish turi va xodimlar soniga moslashtirilsa, ofis ish stoli loyihaning eng kam xato bilan o'rnatiladigan qismi bo'ladi. Quyida bu raqamlarni loyiha jadvaliga aylantirib beramiz.",
+    takeaways: [
+      "Yakka ish joyi uchun ish stoli kengligi odatda 1200–1600 mm oralig'ida tanlanadi; ikki kishi uchun 1600 mm va undan keng stol mos keladi.",
+      "Chuqurlik 600–800 mm bo'lib, 700–800 mm kompyuter va yozish ishlari uchun qulay hisoblanadi.",
+      "Stol balandligi 720–760 mm, o'rindiq balandligi esa 430–480 mm atrofida tutiladi.",
+      "Stol atrofida kamida 900 mm harakat yo'lagi qoldiriladi; bu o'rindiqni surish va xodimning o'tib ketishi uchun zarur.",
+      "Tizza osti bo'shligi balandligi 600–650 mm, chuqurligi esa 450–500 mm bo'lishi kerak.",
+      "Sanoat farqi: ofis ish stoli uy stolidan mustahkamroq qoplama va kabel tashkiloti bilan farq qiladi, chunki kunlik yuklama ancha yuqori.",
+    ],
+    sections: [
+      { heading: "Ish stoli o'lchami qanday tanlanadi?", paragraphs: [
+        "Kenglik tanlash qoidasi oddiy: bitta ish joyi uchun odatda 1200–1600 mm, ikki kishi yonma-yon ishlaydigan joy uchun 1600 mm va undan keng stol tanlanadi. Tanlovda faqat usti emas, o'rindiq suriladigan joy va kabel kanali ham hisobga olinadi, chunki stol devorga yoki derazaga yaqin joylashganda foydalanish maydoni qisqaradi.",
+        "Amaliyotda ofis xonasini uch zonaga bo'lib tekshiramiz: ish zonasi, o'tish yo'lagi va saqlash zonasi. Ish zonasi stol ustining to'liq kengligi va chuqurligini sig'dirishi kerak; qolgan maydon esa yo'lak va shkaf eshigining ochilishiga ajratiladi. Kichik xonalarda 1200 mm stol afzal, keng xonalarda 1400–1600 mm stol uzoq ish kunida qulayroq bo'ladi. Xalqaro amaliyotda ish stoli balandligi va kengligi bo'yicha umumiy yondashuvlar adabiyotlarda batafsil yoritilgan; ular loyiha jadvalini o'rnini bosmaydi.",
+      ] },
+      { heading: "Ish stoli chuqurligi qancha bo'lishi kerak?", paragraphs: [
+        "Chuqurlik odatda 600–800 mm oralig'ida tanlanadi; 700–800 mm esa kompyuter va qog'oz ishlari bir vaqtda bajariladigan joylar uchun eng qulay hisoblanadi. 600 mm dan tor stolda monitor devorga yaqin turadi va old qismga qo'l bilan yetib borish qiyinlashadi. Chuqurlik qancha katta bo'lsa, stol orqasidagi o'tish joyi shuncha torayadi, shuning uchun ikki ko'rsatkich birga tekshiriladi.",
+        "Chuqurlikni hisoblashda stol ustining old qismi va kabel kanali alohida hisoblanadi. Orqa qismdagi kabel kanali 80–120 mm joy egallaydi va foydalanish chuqurligini shuncha qisqartiradi. Shuning uchun chizmada faqat tashqi o'lcham emas, ichki toza chuqurlik ham ko'rsatilishi kerak. Buzilgan chizma tufayli o'rnatishda stol ustini qayta kesishga to'g'ri keladi, bu esa qoplamani buzadi.",
+        "Mebel mustahkamligi sinovlari haqida umumiy ma'lumotlar adabiyotlarda keltirilgan; ular aniq model bo'yicha sinov bayonnomasini o'rnini bosmaydi. Hongye Furniture Group ish stollarini ichki yog'ochga ishlov berish liniyalarida ishlab chiqaradi va oxirgi bosqichda o'lcham nazoratini o'tkazadi.",
+      ] },
+      { heading: "Ish stoli atrofida qancha masofa qoldiriladi?", paragraphs: [
+        "Stol atrofida kamida 900 mm harakat yo'lagi qoldiriladi; bu o'rindiqni orqaga surish, xodimning o'tib ketishi va tozalash ishlari uchun zarur. Yon tomonda 600–750 mm odatda yetarli, ammo shkaf eshigi ichkariga ochilsa, masofa shu eshik hisobiga qisqartiriladi. Eng tor joy odatda stol va devor orasi bo'lib, u yerda o'rindiq to'xtab qoladi.",
+        "Masofa eng band paytda tekshiriladi: o'rindiq surilgan, stol ustida daftar va xodim o'tish joyida turgan holatda. Bo'sh xona chizmasi har doim haqiqatdan 100–200 mm ko'proq joy ko'rsatadi. Shuning uchun namuna joyda o'lchov o'tkazib, keyin qolgan ish joylariga ko'chirish eng xavfsiz yo'ldir; bu usul boshqa mebel turlarida ham qo'llaniladi.",
+        "Ergonomika bo'yicha qo'shimcha talablar loyihaning tasdiqlangan rejasidan kelib chiqadi va umumiy o'lchamlar shu joyga ko'chirilmaydi. Ish joyi balandligi, tizza osti bo'shlig'i va o'rindiq holati bir chizmada hal qilinadi, keyin boshqaruv va xodim tomonidan tasdiqlanadi.",
+      ] },
+      { heading: "Ish stoli materiallari va mustahkamligi", paragraphs: [
+        "Ofis ish stoli uy stolidan farq qiladi: kun bo'yi yuklama tushadi, qoplama nam va issiqlik ta'siriga uchraydi, kabel doim ulanadi va uziladi. Shu sababli usti ko'pincha bosimli laminat yoki yog'och shpon bilan qoplanadi, qirralari esa nam kirmasligi uchun yopiladi. Qoplama turini tanlashda uning qalinligi va qirra ishlovi birga ko'rsatiladi, aks holda xaridor faqat tashqi ko'rinishga e'tibor qaratadi.",
+        "Qoplama va yopishtiruvchi moddalar ichki havo sifatiga ta'sir qiladi; past emissiyali materiallar uchun qabul hujjatida mos sertifikat ko'rsatiladi va bu sinov aniq mahsulotga tegishli bo'lishi kerak. Kabel tashkiloti mustahkamlikning bir qismidir. Stol ostidagi kanelka simlarni polga tushirmaydi va tozalashni osonlashtiradi; rozetka va ma'lumot ulagichi bir joyda, orqa qirradan 300 mm ichkarida joylashadi. Bu joy chizmada oldindan belgilanadi, chunki tayyor stol ustini qayta kesish qoplamani buzadi va kafolatga ta'sir qiladi. Hilton Tashkent bilan ishda ham qabul qilish uchta hujjat bilan yopiladi: material namunalari ro'yxati, karkas sinovi bayonnomasi va o'rnatish ro'yxati.",
+        "Namuna joyda sinov o'tkazib, keyin qolgan joylarga ko'chirish eng xavfsiz yo'ldir: stol balandligi o'lchanadi, tizza osti bo'shligi tekshiriladi, kabel ulanadi va o'rindiq orqaga suriladi. O'lcham xatolari ko'pincha aynan shu bosqichda topiladi.",
+      ] },
+      { heading: "O'qishni davom ettiring", paragraphs: [
+        "Batafsil o'qish: [ofis mebeli tanlash va o'lchamlari](office-furniture-astana), [mebel parvarishi](mehmonxona-mebeli-parvarishi) va [ishlab chiqarish va o'rnatish bosqichlari](hotel-furniture-production-installation-stages-uzbekistan).",
+        "Ish stoli loyihasi uchun xona plani va ish joylari sonini bizga yuboring: o'lcham jadvali, chuqurlik, kabel joyi va material namunalari bilan to'liq taklifni loyiha muddatiga moslab tayyorlaymiz. Hongye Furniture Group 1996 yilda tashkil etilgan, 300 000 m² ishlab chiqarish maydoniga ega va 50 dan ortiq mamlakatda 1 000 dan ortiq loyihani yetkazgan.",
+      ] },
+    ],
+    tables: [
+      { afterSection: 0, headers: ["Ish stoli turi", "Kenglik (odatda)", "Qaysi joy uchun", "E'tiborli jihat"], rows: [["Yakka ish joyi", "1200–1400 mm", "Kichik va standart ofis", "O'rindiq uchun joy yetarli bo'lishi shart"], ["Keng yakka joy", "1400–1600 mm", "Boshqaruv va uzoq ish", "Ikki monitor uchun qulay"], ["Ikki kishilik", "1600–1800 mm", "Umumiy ish zonasi", "Har bir joy uchun 800 mm hisoblanadi"], ["Yig'ilish stoli", "1800 mm va undan keng", "Guruh ishi", "O'tish yo'lagi kengaytiriladi"]] },
+      { afterSection: 1, headers: ["Foydalanish turi", "Chuqurlik (odatda)", "Ichki toza chuqurlik", "Nima uchun mos"], rows: [["Faqat noutbuk", "600 mm", "500–520 mm", "Ekran va klaviatura uchun"], ["Noutbuk va yozish", "700 mm", "600–620 mm", "Yoniga daftar qo'yish uchun"], ["Monitor va klaviatura", "700–800 mm", "620–700 mm", "Ekran o'qish masofasida"], ["Boshqaruv stoli", "800 mm", "700–720 mm", "Hujjat va ikki ekran uchun"]] },
+      { afterSection: 2, headers: ["Masofa joyi", "Odatdagi o'lcham", "Vazifasi"], rows: [["Stol orqasidagi yo'lak", "Kamida 900 mm", "O'rindiq surish va o'tish"], ["Stol yon tomoni", "600–750 mm", "Xodim harakati"], ["Tizza osti balandligi", "600–650 mm", "O'tirgan holatda joy"], ["Tizza osti chuqurligi", "450–500 mm", "Oyoq uchun joy"], ["Shkaf eshigi oldi", "Rejada o'lchanadi", "Eshik bilan to'qnashmaslik"]] },
+    ],
+    faqs: [
+      { question: "Bitta ish joyi uchun eng mos kenglik qaysi?", answer: "Standart ofisda odatda 1200–1400 mm, uzoq ish va ikki monitor uchun 1400–1600 mm tanlanadi. Tanlov har doim xona maydoni va o'tish yo'lagi bilan tekshiriladi: keng stol qulay, lekin yo'lakni 900 mm dan toraytirib qo'ymasligi kerak." },
+      { question: "Stol balandligi qancha bo'lishi kerak?", answer: "Odatda 720–760 mm va o'rindiq balandligi 430–480 mm bilan moslanadi. Tizza osti bo'shligi 600–650 mm bo'lsa, xodim o'tirgan holda qo'lini stol ustiga qo'yishi va oyoqlarini erkin joylashtirishi mumkin." },
+      { question: "600 mm chuqurlik yetarlimi?", answer: "Faqat noutbuk uchun yetarli, ammo monitor va yozish ishi birga bajarilsa 700–800 mm afzal. Kabel kanali 80–120 mm joy olganligi sababli, foydalanish chuqurligini chizmada alohida ko'rsatish kerak." },
+      { question: "Ikki kishilik stolda har bir joy qancha kenglik oladi?", answer: "Odatda har bir ish joyiga 800 mm to'g'ri keladi, shuning uchun ikki kishilik stol 1600 mm dan kam bo'lmasligi kerak. 1800 mm stol qo'shimcha saqlash joyi va ikki monitor uchun qulaylik beradi." },
+      { question: "Ish stoli materialini qanday tanlash kerak?", answer: "Yuqori yuklamali joylarda bosimli laminat va yopiq qirra afzal; boshqaruv xonalarida yog'och shpon ishlatiladi, lekin u aniq qoplama va ta'mirlash tartibini talab qiladi. Namuna va material ro'yxati qabul hujjatiga kiritiladi." },
+    ],
+  },
+  {
     id: "mehmonxona-toshagi-olchamlar",
     market: "uz",
     title: "Mehmonxona to'shagi: o'lchamlar va tanlash mezonlari",

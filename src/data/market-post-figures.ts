@@ -9,6 +9,38 @@ export type MarketFigure = {
 };
 
 export const marketPostFigures: Record<string, MarketFigure[]> = {
+  "ish-stoli-olchamlari": [
+    {
+      src: "/images/blog/ish-stoli-spec-fig1.webp",
+      afterSection: 0,
+      alt: "Ikki monitor va kabel kanali bilan jihozlangan 1600 mm ish stoli",
+      caption: "Jadvaldagi kenglik ish turi bilan solishtiriladi: monitor ko'p bo'lsa, kenglik ham oshadi.",
+    },
+    {
+      src: "/images/blog/ish-stoli-spec-fig2.webp",
+      afterSection: 1,
+      alt: "Yozish joyi va monitor uchun ajratilgan 700 mm chuqurlikdagi ish stoli",
+      caption: "Toza chuqurlik kabel kanali hisobiga kamayadi; chizmada ikkala o'lcham ham ko'rsatiladi.",
+    },
+    {
+      src: "/images/blog/ish-stoli-spec-fig3.webp",
+      afterSection: 2,
+      alt: "Ofis rejasi: stol orqasida 900 mm yo'lak va shkaf eshigining ochilish joyi",
+      caption: "Yo'lak shkaf eshigi ochiq holda o'lchanadi; bo'sh chizmada bu farq ko'rinmaydi.",
+    },
+    {
+      src: "/images/blog/ish-stoli-spec-fig4.webp",
+      afterSection: 3,
+      alt: "Ish stoli qirrasining yopilishi va stol ostidagi kabel kanali yaqindan",
+      caption: "Mustahkamlik uch qarorda: qoplama turi, qirra ishlovi va kabel joyi.",
+    },
+    {
+      src: "/images/blog/ish-stoli-spec-fig5.webp",
+      afterSection: 4,
+      alt: "Namuna ofis joyida o'rnatilgan ish stoli va yakuniy o'lchov",
+      caption: "Qabuldan oldin namuna joyda yakuniy nazorat.",
+    },
+  ],
   "mehmonxona-toshagi-olchamlar": [
     {
       src: "/images/blog/toshagi-spec-fig1.webp",

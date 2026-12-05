@@ -5,6 +5,7 @@ import { posts, postById, type BlogPost } from "../../../data/blog";
 import { blogFigures, type BlogFigure } from "../../../data/blog-figures";
 import { categories } from "../../../data/categories";
 import { locales, type Lang } from "../../../i18n/ui";
+import { author as authorMeta, bylineLabel, aboutLabel, publishedLabel, formatDate } from "../../../data/author";
 
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
@@ -18,6 +19,10 @@ const p: BlogPost = postById(postId)!;
 const t = useTranslations(lang);
 
 const title = `${p.title[lang]} · Hymebel Blog`;
+const alang = lang as "kk" | "uz" | "en";
+const authorUrl = `/${lang}/author/${authorMeta.slug}/`;
+const bylineHtml = `<p class="byline">${bylineLabel[alang]} <a href="${authorUrl}" rel="author">${authorMeta.nameLocal[alang]}</a>, ${authorMeta.role[alang]} · Hongye Furniture Group<span aria-hidden="true"> · </span><time datetime="${p.date}">${publishedLabel[alang]} ${formatDate(p.date, alang)}</time><span aria-hidden="true"> · </span>${p.readingMin} min</p>`;
+const authorCardHtml = `<aside class="author-card" aria-labelledby="author-name"><p class="author-card__kicker">${aboutLabel[alang]}</p><h2 class="author-card__name" id="author-name"><a href="${authorUrl}" rel="author">${authorMeta.nameLocal[alang]}</a></h2><p class="author-card__role">${authorMeta.role[alang]} · Hongye Furniture Group</p><p class="author-card__bio">${authorMeta.bio[alang]}</p><p class="author-card__links"><a href="${authorUrl}">${authorMeta.nameLocal[alang]}</a> <span aria-hidden="true">·</span> <a href="${authorMeta.linkedin}" rel="me nofollow noopener" target="_blank">LinkedIn</a></p></aside>`;
 const description = p.excerpt[lang];
 const related = posts.filter((x) => x.id !== p.id).slice(0, 3);
 const figs: BlogFigure[] = blogFigures[p.id] ?? [];
@@ -73,7 +78,7 @@ const articleJsonLd = {
   datePublished: p.date,
   dateModified: BUILD_DATE,
   image: `https://hymebel.com${p.image}`,
-  author: { "@type": "Organization", name: "Hymebel · Hongye Furniture Group" },
+  author: { "@type": "Person", "@id": `https://hymebel.com${authorUrl}#person`, name: authorMeta.nameLocal[alang], alternateName: authorMeta.name, url: `https://hymebel.com${authorUrl}`, jobTitle: authorMeta.role[alang], worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymebel.com/" } },
   publisher: {
     "@type": "Organization",
     name: "Hymebel · Hongye Furniture Group",
@@ -97,10 +102,7 @@ const crumb = [
       <p class="breadcrumb">
         <a href={localePath(lang)}>{t("nav.home")}</a> / <a href={localePath(lang, "blog")}>{t("blog.title")}</a> / {p.tag[lang]}
       </p>
-      <h1>{p.title[lang]}</h1>
-      <p class="byline">
-        {editorLabel} · {p.date} · {updatedLabel} {BUILD_DATE} · {p.readingMin} min
-      </p>
+      <h1>{p.title[lang]}</h1><Fragment set:html={bylineHtml} />
     </div>
   </section>
 
@@ -181,6 +183,8 @@ const crumb = [
       </p>
     </div>
   </section>
+
+  <section class="section" style="padding-top:0"><div class="wrap prose-article"><Fragment set:html={authorCardHtml} /></div></section>
 
   <section class="section section--surface">
     <div class="wrap">

@@ -1,0 +1,69 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { author, formatDate } from "../../../data/author";
+import { locales, type Lang } from "../../../i18n/ui";
+import { localePath } from "../../../i18n/utils";
+
+export function getStaticPaths() {
+  return locales.map((lang) => ({ params: { lang, slug: author.slug } }));
+}
+const { lang } = Astro.params as { lang: Lang };
+const a = author;
+const name = a.nameLocal[lang];
+const role = a.role[lang];
+const bio = a.bio[lang];
+const knows = a.knowsAbout[lang];
+const slug = `author/${a.slug}`;
+
+const heading = lang === "kk" ? "Автор туралы" : lang === "uz" ? "Muallif haqida" : "About the author";
+const expertise = lang === "kk" ? "Мамандық бағыттары" : lang === "uz" ? "Mutaxassislik yo'nalishlari" : "Areas of expertise";
+const allGuides = lang === "kk" ? "Барлық мақалалар" : lang === "uz" ? "Barcha maqolalar" : "All articles";
+
+const profileJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  mainEntity: {
+    "@type": "Person",
+    "@id": `https://hymebel.com/${lang}/author/${a.slug}/#person`,
+    name: a.name,
+    alternateName: name,
+    jobTitle: role,
+    description: bio,
+    url: `https://hymebel.com/${lang}/author/${a.slug}/`,
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymebel.com/" },
+    knowsAbout: knows,
+    knowsLanguage: ["kk", "uz", "mn", "ru", "en"],
+    sameAs: [a.linkedin],
+  },
+};
+---
+<BaseLayout
+  lang={lang}
+  title={`${name} · Hymebel`}
+  description={bio.slice(0, 155)}
+  slug={slug}
+  breadcrumb={[{ name, href: localePath(lang, slug) }]}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(profileJsonLd)} />
+
+  <section class="page-head">
+    <div class="wrap prose-article">
+      <p class="breadcrumb"><a href={localePath(lang)}>Hymebel</a> / {heading}</p>
+      <h1>{name}</h1>
+      <p class="byline">{role} · Hongye Furniture Group</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:20px">
+    <div class="wrap prose-article">
+      <p class="lead">{bio}</p>
+      <h2>{expertise}</h2>
+      <ul>{knows.map((k) => <li>{k}</li>)}</ul>
+      <p style="margin-top:1.6rem">
+        <a href={localePath(lang, "blog")}>{allGuides}</a>
+        <span aria-hidden="true"> · </span>
+        <a href={a.linkedin} rel="me nofollow noopener" target="_blank">LinkedIn</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>

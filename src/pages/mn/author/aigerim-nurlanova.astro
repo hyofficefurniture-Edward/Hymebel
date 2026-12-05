@@ -1,0 +1,73 @@
+---
+import "../../../styles/global.css";
+import "../../../styles/regional.css";
+import RegionalHeader from "../../../components/RegionalHeader.astro";
+import RegionalFooter from "../../../components/RegionalFooter.astro";
+import { marketPages } from "../../../data/market-pages";
+import { author as a } from "../../../data/author";
+const copy = marketPages.mn;
+const lang = "mn" as const;
+const name = a.nameLocal.mn;
+const role = a.role.mn;
+const bio = a.bio.mn;
+const knows = a.knowsAbout.mn;
+const canonical = `https://hymebel.com/mn/author/${a.slug}/`;
+const profileJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  mainEntity: {
+    "@type": "Person",
+    "@id": `${canonical}#person`,
+    name: a.name,
+    alternateName: name,
+    jobTitle: role,
+    description: bio,
+    url: canonical,
+    worksFor: { "@type": "Organization", name: "Hongye Furniture Group", url: "https://hymebel.com/" },
+    knowsAbout: knows,
+    knowsLanguage: ["mn", "ru", "kk", "uz", "en"],
+    sameAs: [a.linkedin],
+  },
+};
+---
+<!doctype html>
+<html lang="mn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{name} · Hymebel</title>
+    <meta name="description" content={bio.slice(0, 155)} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="mn" href={canonical} />
+    <link rel="alternate" hreflang="ru" href={`https://hymebel.com/ru/author/${a.slug}/`} />
+    <link rel="alternate" hreflang="x-default" href="https://hymebel.com/" />
+    <meta property="og:type" content="profile" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="application/ld+json" set:html={JSON.stringify(profileJsonLd)} />
+  </head>
+  <body>
+    <RegionalHeader copy={copy} />
+    <main>
+      <section class="page-head">
+        <div class="wrap prose-article">
+          <p class="breadcrumb"><a href={copy.homeHref}>Hymebel</a> / Зохиогчийн тухай</p>
+          <h1>{name}</h1>
+          <p class="byline">{role} · Hongye Furniture Group</p>
+        </div>
+      </section>
+      <section class="section" style="padding-top:20px">
+        <div class="wrap prose-article">
+          <p class="lead">{bio}</p>
+          <h2>Мэргэжлийн чиглэл</h2>
+          <ul>{knows.map((k) => <li>{k}</li>)}</ul>
+          <p style="margin-top:1.6rem">
+            <a href={`${copy.homeHref}blog/`}>Бүх нийтлэл</a>
+            <span aria-hidden="true"> · </span>
+            <a href={a.linkedin} rel="me nofollow noopener" target="_blank">LinkedIn</a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <RegionalFooter copy={copy} />
+  </body>
+</html>

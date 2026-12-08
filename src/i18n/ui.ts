@@ -571,7 +571,7 @@ export const company = {
   /** 主渠道（2026-10-02 起主联系人为 Edward Tse；中亚三语站前期效果由其本人盯） */
   whatsapp: "+8613702279783",
   telegram: "hysdfurniture",
-  email: "h@hysdfurniture.com",
+  email: "Re@hysdfurniture.com",
   tel: "+86-750-8888886",
   web: "www.hysdfurniture.com",
   webUrl: "https://www.hysdfurniture.com",
@@ -583,12 +583,12 @@ export const company = {
     entity: "Hongye Furniture Group Co. Ltd",
     mobile: "+8613702279783",
     mobileDisplay: "86-137 0227 9783",
-    email: "h@hysdfurniture.com",
+    email: "Re@hysdfurniture.com",
   },
   /** 辅助联系人（中亚区域：母语校审 + 当地客户对接） */
   secondary: {
     name: "Sarhet",
-    email: "z@hysdfurniture.com",
+    email: "Re@hysdfurniture.com",
   },
   web3formsKey: "b08f8db9-03cc-4f84-99ed-2e651cddd7ee",
   /** GA4 衡量 ID：为空则不注入任何统计脚本（中亚站 hymebel.com，2026-10-02 开通） */

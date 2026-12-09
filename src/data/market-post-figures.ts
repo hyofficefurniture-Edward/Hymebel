@@ -9,6 +9,44 @@ export type MarketFigure = {
 };
 
 export const marketPostFigures: Record<string, MarketFigure[]> = {
+  "oquvchilar-partasi-olchamlari": [
+    {
+      src: "/images/blog/bel349-uz-hero.webp",
+      afterSection: 0,
+      alt: "Ikki kishilik o'quvchilar partalari va o'rindiqlari joylashtirilgan namuna sinf xonasi",
+      caption: "Fig 1. Namuna sinf: parta kengligi 1200–1400 mm va qator orasi 600 mm o'rnatish oldidan joyida tekshiriladi.",
+    },
+    {
+      src: "/images/blog/bel349-uz-s2.webp",
+      afterSection: 0,
+      alt: "Metro bilan o'lchanayotgan 1200 mm ikki kishilik maktab partasi",
+      caption: "Fig 2. Jadvaldagi kenglik ish turi bilan solishtiriladi: yozish va kitob bir vaqtda bo'lsa, chuqurlik ham oshadi.",
+    },
+    {
+      src: "/images/blog/bel349-uz-s3.webp",
+      afterSection: 1,
+      alt: "Boshlang'ich va yuqori sinf o'quvchilari uchun turli balandlikdagi parta va o'rindiqlar namunasi",
+      caption: "Fig 3. Balandlik farqi parta bilan o'rindiq juftligida ko'rinadi; faqat parta o'lchami o'zgartirilmaydi.",
+    },
+    {
+      src: "/images/blog/bel349-uz-s4.webp",
+      afterSection: 2,
+      alt: "Sinf rejasi: qator orasi 600 mm va doskadan birinchi qatorgacha 2000 mm belgilangan",
+      caption: "Fig 4. Qator orasi o'rindiq surilgan holda o'lchanadi; bo'sh chizmada bu farq ko'rinmaydi.",
+    },
+    {
+      src: "/images/blog/bel349-uz-s5.webp",
+      afterSection: 3,
+      alt: "Namuna sinfda parta soni, qator orasi va doska masofasini yakuniy tekshirish",
+      caption: "Fig 5. Hisoblash natijasi namuna sinfda tasdiqlanadi; keyin qiymatlar barcha sinflarga ko'chiriladi.",
+    },
+    {
+      src: "/images/blog/bel349-uz-s6.webp",
+      afterSection: 3,
+      alt: "To'rt qatorli sinf: partalar tekislangan, yo'lak va doska oldidagi zona ochiq qolgan",
+      caption: "Fig 6. Yo'lak va doska zonasi ochiq qolganda parta soni haqiqatan ishlaydi.",
+    },
+  ],
   "ish-stoli-olchamlari": [
     {
       src: "/images/blog/ish-stoli-spec-fig1.webp",

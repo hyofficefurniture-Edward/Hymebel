@@ -50,6 +50,63 @@ export interface MarketPost {
  */
 export const marketPosts: MarketPost[] = [
   {
+    id: "oquvchilar-partasi-olchamlari",
+    market: "uz",
+    title: "O'quvchilar partasi: o'lcham va sinf xonasini rejalashtirish",
+    tag: "Ta'lim",
+    excerpt: "O'quvchilar partasi kengligi 600–1400 mm, balandligi 640–780 mm, qator orasi kamida 600 mm: sinf xonasini rejalashtirish va parta sonini hisoblash uchun ko'rsatkichlar.",
+    date: "2026-12-09",
+    readingMin: 6,
+    image: "/images/blog/bel349-uz-hero.webp",
+    imageAlt: "Ikki kishilik o'quvchilar partalari va o'rindiqlari joylashtirilgan namuna sinf xonasi",
+    definition: "O'quvchilar partasi o'lchami — kenglik 600–1400 mm, chuqurlik 400–500 mm va balandligi 640–780 mm — sinf xonasining necha o'quvchiga mo'ljallanganligini bevosita belgilaydi. Maktab partasi, o'rindiq va qator orasi bitta chizmada hisoblanaganda, sinf sig'imi ham, yoritish ham rejada to'g'ri chiqadi. Quyida bu o'lchamlarni loyiha jadvaliga aylantirib beramiz.",
+    takeaways: [
+      "Yakka foydalanish uchun o'quvchilar partasi kengligi odatda 600–700 mm, ikki o'rindiq uchun 1200–1400 mm olinadi.",
+      "Chuqurlik 400–500 mm oralig'ida tanlanadi; pastki sinflarda 400–450 mm, yuqori sinflarda 450–500 mm qulay.",
+      "Parta balandligi yosh guruhiga qarab 640–780 mm, o'rindiq balandligi 360–460 mm bo'lib, bu ikki o'lcham bir juftlikda hisoblanadi.",
+      "Qator orasi kamida 600 mm, doskadan birinchi qatorgacha kamida 2000 mm qoldiriladi; bu ikki qiymat sinf sig'imini belgilaydi.",
+      "Yon yo'lak odatda 900 mm, parta bilan devor orasi 600–750 mm tutiladi; yoritish va o'qituvchi harakati shu yerda hal qilinadi.",
+      "Sanoat farqi: maktab partasi uy stolidan mustahkam qoplama, yumaloq qirra va sozlanadigan o'rindiq bilan farq qiladi, chunki kunlik yuklama va aylanma yuqori.",
+    ],
+    sections: [
+      { heading: "O'quvchilar partasi o'lchami qanday tanlanadi?", paragraphs: [
+        "Bitta o'quvchi uchun parta kengligi odatda 600–700 mm, ikki o'rindiq uchun 1200–1400 mm, chuqurligi 400–500 mm qilib tanlanadi. Kenglik qator orasi va doska masofasi bilan bir hisoblanadi, chunki ortiqcha keng parta sinf sig'imini qisqartiradi. Shu sababli chizmada tashqi o'lcham emas, o'quvchining qo'li yetadigan ish yuzasi kengligi ko'rsatiladi.",
+        "Amaliyotda sinf xonasini uch zonaga bo'lib tekshiramiz: ish zonasi, o'tish yo'lagi va doska oldidagi ko'rish zonasi. Ish zonasi parta ustining to'liq kengligi va chuqurligini sig'dirishi kerak; qolgan maydon qator orasi va o'qituvchining yurishiga ajratiladi. Kichik sinflarda yakka parta afzal, keng sinflarda 1400 mm ikki kishilik parta uzoq dars kunida qulayroq bo'ladi.",
+        "Jadvaldagi qiymatlar loyiha boshlang'ich nuqtasidir va tasdiqlangan sinf rejasi bilan solishtiriladi. O'rindiq bilan parta orasidagi farq alohida tekshiriladi: o'rindiq juda yaqin tursa, o'quvchi yozish paytida oldinga egiladi. Ergonomika bo'yicha umumiy yondashuvni [OSHA ergonomika ko'rsatmasi](https://www.osha.gov/ergonomics) tushuntiradi; u loyiha jadvalini o'rnini bosmaydi.",
+      ] },
+      { heading: "Parta balandligi yosh guruhiga qanday mos keladi?", paragraphs: [
+        "Parta balandligi yosh guruhiga qarab odatda 640–780 mm oralig'ida, o'rindiq balandligi esa 360–460 mm bo'lib, ikkisi har doim juft hisoblanadi. 1–2-sinf uchun 640–680 mm parta 360–380 mm o'rindiq bilan, 8–11-sinf uchun 740–780 mm parta 440–460 mm o'rindiq bilan mos keladi. Faqat parta balandligini o'zgartirib, o'rindiqni eski holatda qoldirish eng ko'p uchraydigan xatodir.",
+        "Balandlik o'quvchining o'tirgan holatidagi tirsagi bilan o'lchanadi: tirsak usti yuzasiga tegib, elkalar bo'sh turishi kerak. O'rindiq baland bo'lsa, oyoqlar polga yetmaydi va o'quvchi oldinga egiladi; parta baland bo'lsa, qo'l ko'tariladi va yozish charchatadi. Shu sababli bir sinf ichida ikki balandlikdagi parta bo'lsa, ular o'rindiq bilan birga, juft holda buyurtma qilinadi.",
+        "Hongye Furniture Group parta va o'rindiqni ichki yog'ochga ishlov berish liniyalarida ishlab chiqaradi, o'lcham nazoratini oxirgi bosqichda o'tkazadi. Har bir parta uchun balandlik qiymati bitta jadvalda yoziladi va keyin qabul hujjatiga ko'chiriladi.",
+      ] },
+      { heading: "Qator orasi va o'tish yo'lagi qancha bo'lishi kerak?", paragraphs: [
+        "Qator orasi kamida 600 mm, doskadan birinchi qatorgacha kamida 2000 mm, yon yo'lak esa odatda 900 mm qoldiriladi. Bu uch masofa o'quvchining o'rindan turib chiqishi, o'qituvchining qatorlar orasidan o'tishi va birinchi qatordagi o'quvchining doskani ko'rishi uchun zarur. 600 mm dan tor qator orasi o'quvchining sumkasini olib chiqishiga to'sqinlik qiladi.",
+        "Masofa eng band paytda tekshiriladi: o'rindiq orqaga surilgan, stol ustida kitob va daftar yoyilgan, o'qituvchi qator orasida turgan holatda. Bo'sh sinf chizmasi har doim haqiqatdan 100–200 mm ko'proq joy ko'rsatadi. Shuning uchun namuna sinfda o'lchov o'tkazib, keyin qolgan sinflarga ko'chirish eng xavfsiz yo'ldir.",
+        "Chiqish yo'li va joylashtirish talablari loyihaning tasdiqlangan rejasidan kelib chiqadi; yuqoridagi umumiy o'lchamlar u yerga ko'chirilmaydi. Sinf xonasi yoritishi bo'yicha qo'shimcha ko'rsatmalar uchun [sinf xonasi yoritishi](sinf-xonasi-yoritishi) materialiga murojaat qiling. Dars xonalari uchun yoritish darajalarining umumiy yondashuvi [IES yoritish standartlarida](https://www.ies.org/standards/) bayon qilingan; bu yerda ular takrorlanmaydi.",
+      ] },
+      { heading: "Sinf xonasida parta sonini qanday hisoblash kerak?", paragraphs: [
+        "Parta soni xona maydonidan emas, foydalanish maydonidan hisoblanadi: umumiy yuzadan doska oldidagi 2000 mm, yon yo'laklar va chiqish yo'li ayirib tashlanadi, keyin qolgan maydon qator orasi 600 mm bilan bo'linadi. Masalan, 9 m × 7 m sinfda foydalanish maydoni qisqargach, odatda 24–30 o'quvchi o'rni chiqadi; aniq son faqat chizmada tasdiqlanadi.",
+        "Hisoblashda parta turi ham rol o'ynaydi: ikki kishilik 1200–1400 mm parta bir qatorda yakka 600–700 mm partalarga qaraganda ko'proq o'rin beradi, lekin qator orasi 600 mm dan toraytirilmaydi. O'qituvchi stoli va doska oldidagi zona hisobga olinmagan chizma keyin qayta ko'rib chiqiladi. Shu sababli son, qator orasi va doska masofasi bitta jadvalda bir vaqtda tasdiqlanadi.",
+        "Material ham sig'imga ta'sir qiladi: qalin va og'ir usti o'quvchilar partani siljitishga olib keladi, natijada qator orasi o'zgaradi. Past emissiyali qoplama va yopiq qirra qabul hujjatiga kiritiladi; [o'quvchilar partasi parvarishi](oquvchilar-partasi-parvarishi) bo'yicha qo'shimcha material mavjud. Qoplama uchun [GREENGUARD sertifikati](https://www.ul.com/services/greenguard-certification) ham tegishli modelga tegishli bo'lishi kerak.",
+        "Birinchi sinf jihozlanayotganda namuna sinfda to'rt narsa tekshiriladi: parta balandligi, o'rindiq mosligi, qator orasi va doska masofasi. O'lchov yozib olinib, qolgan sinflarga o'tkaziladi; Hilton Tashkent bilan ishda ham qabul uchta hujjat bilan yopiladi: material namunalari, o'lcham jadvali va o'rnatish ro'yxati.",
+        "O'lchov natijalari yozma jadvalga ko'chiriladi va har bir sinf uchun alohida saqlanadi. Keyingi sinfni jihozlashda faqat parta soni o'zgaradi, qator orasi va doska masofasi o'sha tasdiqlangan qiymatda qoladi.",
+        "Sinfingiz rejasini yuboring Sinf xonasi o'lchami va o'quvchilar sonini bizga yuboring: parta o'lchami, qator orasi, doska masofasi va material namunalari bilan to'liq jadvalni loyiha muddatiga moslab tayyorlaymiz. Qo'shimcha o'lchamlar uchun [ish stoli o'lchamlari](ish-stoli-olchamlari) materialidan foydalaning. Hongye Furniture Group 1996 yilda tashkil etilgan, 300 000 m² ishlab chiqarish maydoniga ega va 50 dan ortiq mamlakatda 1 000 dan ortiq loyihani yetkazgan.",
+      ] },
+    ],
+    tables: [
+      { afterSection: 0, headers: ["Oquvchilar partasi turi", "Kenglik (odatda)", "Chuqurlik", "Qaysi sinf uchun"], rows: [["Yakka parta", "600–700 mm", "400–450 mm", "1–4-sinf"], ["Ikki kishilik parta", "1200–1400 mm", "450–500 mm", "5–11-sinf"], ["Keng ikki kishilik", "1400–1600 mm", "500 mm", "Laboratoriya ishi"], ["Guruh stoli", "1600–2000 mm", "600 mm", "Guruh mashg'uloti"]] },
+      { afterSection: 1, headers: ["Sinf darajasi", "Parta balandligi (odatda)", "O'rindiq balandligi", "E'tiborli jihat"], rows: [["1–2-sinf", "640–680 mm", "360–380 mm", "Yumaloq qirra, past og'irlik"], ["3–4-sinf", "680–720 mm", "380–420 mm", "Qo'l yetadigan yuzaga e'tibor"], ["5–7-sinf", "720–760 mm", "420–440 mm", "Kitob va daftar sig'adi"], ["8–11-sinf", "740–780 mm", "440–460 mm", "Uzoq o'tirishga mos"]] },
+      { afterSection: 2, headers: ["Masofa joyi", "Odatdagi o'lcham", "Vazifasi"], rows: [["Qator orasi", "Kamida 600 mm", "O'tirib turish va sumka olish"], ["Doskadan birinchi qatorgacha", "Kamida 2000 mm", "To'g'ri ko'rish burchagi"], ["Yon yo'lak", "900 mm (odatda)", "O'qituvchi va o'quvchi harakati"], ["Parta bilan devor orasi", "600–750 mm", "Yoritish va yon kirish"], ["Oxirgi qator bilan orqa devor", "900 mm", "Chiqish yo'li"]] },
+    ],
+    faqs: [
+      { question: "Bitta o'quvchi uchun qaysi kenglik mos keladi?", answer: "Yakka foydalanishda odatda 600–700 mm, ikki o'rindiq uchun 1200–1400 mm parta tanlanadi. Tanlov har doim qator orasi 600 mm va doska masofasi 2000 mm bilan tekshiriladi: keng parta qulay, lekin sinf sig'imi kamayib ketmasligi kerak." },
+      { question: "Parta balandligini butun maktabga bir xil qilish mumkinmi?", answer: "Bir sinf ichida bir xil qilish mumkin, lekin barcha yosh guruhlari uchun bitta qiymat mos emas. 1–2-sinfda 640–680 mm, 8–11-sinfda 740–780 mm parta ishlatiladi. Balandlik o'rindiq bilan birga, juft holda tanlanadi." },
+      { question: "600 mm qator orasi yetarlimi?", answer: "O'quvchi o'tirib turishi uchun bu minimal qiymat hisoblanadi. Sumka va kitob ko'p bo'lgan sinflarda qator orasi 600–750 mm gacha kengaytiriladi; 600 mm dan tor qator o'qituvchining yurishiga ham to'sqinlik qiladi. Aniq masofa chizmada tasdiqlanadi." },
+      { question: "Birinchi qator doskadan qancha masofada bo'lishi kerak?", answer: "Kamida 2000 mm. Bu masofa o'quvchining doskani to'liq ko'rishi va o'qituvchining birinchi qator oldida turishi uchun zarur. 2000 mm dan yaqin qator oxirgi o'rinlardagi o'quvchilarga doskani yopib qo'yadi." },
+      { question: "Maktab partasi uchun qanday qoplama afzal?", answer: "Yuqori aylanmali sinflarda bosimli laminat va yopiq, yumaloq qirra afzal; u namga chidamli va tozalashga oson. Qoplama turi, qirra ishlovi va emissiya sertifikati bitta material ro'yxatida yoziladi. Ishlab chiqarish odatda namunalar va chizma tasdiqlangandan keyin 45–60 kunlik fenestrada amalga oshiriladi." },
+    ],
+  },
+  {
     id: "ish-stoli-olchamlari",
     market: "uz",
     title: "Ish stoli: o'lchamlari va ish joyini tanlash",

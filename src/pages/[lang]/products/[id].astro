@@ -1,4 +1,5 @@
 ---
+import ManufacturerProduct from "../../../components/ManufacturerProduct.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { localePath, useTranslations } from "../../../i18n/utils";
 import { categories } from "../../../data/categories";
@@ -140,6 +141,7 @@ const cmpRows: { label: string; values: string[] }[] = [
 ];
 ---
 
+{p.manufacturerModel ? <ManufacturerProduct lang={lang} p={p} /> : (
 <BaseLayout lang={lang} title={title} description={description} slug={`products/${p.id}`} ogImage={p.image} breadcrumb={crumb}>
   <script type="application/ld+json" set:html={JSON.stringify(productJsonLd)} />
   <script type="application/ld+json" set:html={JSON.stringify(productFaqJsonLd)} />
@@ -330,3 +332,4 @@ const cmpRows: { label: string; values: string[] }[] = [
     })();
   </script>
 </BaseLayout>
+)}

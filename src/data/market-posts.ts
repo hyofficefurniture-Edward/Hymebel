@@ -50,6 +50,85 @@ export interface MarketPost {
  */
 export const marketPosts: MarketPost[] = [
   {
+    id: "ofis-mebeli-byudjeti",
+    market: "uz",
+    title: "Ofis mebeli byudjeti: narxga ta'sir qiluvchi omillar",
+    tag: "Ofis",
+    excerpt: "Ofis mebeli narx byudjetini material, mehnat, transport va yig‘ishga ajrating, summani bir ish o‘rni hisobiga keltiring va xarid oldidan to‘g‘ri taqsimlang.",
+    date: "2026-12-12",
+    readingMin: 7,
+    image: "/images/blog/bel371-uz-hero.webp",
+    imageAlt: "Ofis mebeli byudjeti rejalashtirish: stolda daftar, kalkulyator va material namunalari, yuqoridan ko‘rinish",
+    definition: "Ofis mebeli narx byudjeti to‘rt xarajat satridan iborat: material, mehnat, transport va yig‘ish. Xarid boshlanishidan oldin bu satrlarni alohida baholab, jami summni bir ish o‘rni hisobiga keltirish eng to‘g‘ri usul hisoblanadi. Bunda stol, kreslo va saqlash qurilmasi bitta ish joyi birligiga kiradi. Quyida ofis jihozlash xarajatlarini rejalashtirish tartibi keltirilgan.",
+    takeaways: [
+      "Ofis mebeli narx byudjeti to‘rt qismdan tashkil topadi: material, mehnat, transport va yig‘ish; ularni alohida ko‘rmay, umumiy summani taqqoslash xato beradi.",
+      "Material ulushi odatda eng katta satr bo‘lib, tablero, metall va qoplama tanlovi bilan belgilanadi.",
+      "Narxni bir ish o‘rni hisobiga keltirish uchun jami summa ish o‘rinlari soniga bo‘linadi; bunda stol, kreslo va saqlash bir birlikka kiradi.",
+      "Transport va yig‘ish xarajatlari ko‘pincha taklifda yashirin qoladi va keyin qo‘shimcha buyurtmaga aylanadi.",
+      "Bir xil o‘lchamdagi ikki stol turli materialda turli narx beradi; o‘lcham emas, material va mehnat hajmi hal qiladi.",
+      "Fabrika farqi: Hongye Furniture Group taklifni yopiq summa emas, ochilgan xarajat satrlari bilan beradi, shunda qaror xarid oldidan qabul qilinadi.",
+    ],
+    sections: [
+      {
+        heading: "Ofis mebeli narxi qaysi xarajat qismlaridan tashkil topadi?",
+        paragraphs: [
+          "Ofis mebeli narxi odatda to‘rt qismga bo‘linadi: material 45–55 foiz, mehnat 15–22 foiz, transport 5–10 foiz va yig‘ish 8–15 foiz. Bu ulushlar taxminiy bo‘lib, loyiha hajmi va tanlangan materialga qarab o‘zgaradi. Yopiq umumiy summa o‘rniga har bir satrni alohida ko‘rish, xarid oldidan qaysi qism qimmatlashayotganini aniqlab beradi.",
+          "Ulushlarning o‘zgarishi material turiga bog‘liq. To‘liq yog‘och panel va metall karkas qimmatroq tablero talab qiladi, shuning uchun material satri o‘sadi. Laminatlangan panel va standart herraje bilan mehnat ham kamayadi, chunki kesish va pardozlash kamroq bosqichda bajariladi. Shu sababli foizlarni qatqiq qoida emas, boshlang‘ich yo‘nalish sifatida o‘qish kerak.",
+          "Transport va yig‘ish satrlari ko‘pincha taklif oxirida kichik qilib yoziladi yoki umuman ko‘rsatilmaydi. Bu holatda past ko‘rinadigan umumiy summa keyin qo‘shimcha hisob-faktura bilan qaytadi. Xarid oldidan bu ikki satrni yozma ravishda ajratish talab qilinadi.",
+          "Jadvaldagi ulushlar bitta loyiha uchun boshlang‘ich nuqta bo‘lib, tasdiqlangan buyurtma ro‘yxati bilan solishtiriladi. Sifat tizimi bo‘yicha umumiy ma'lumot [ISO 9001 sifat boshqaruvi](https://www.iso.org/standard/62085.html) sahifasida yoritilgan; u xarajat satrlarining o‘rnini bosmaydi. O‘lcham bilan bog‘liq qo‘shimcha ma'lumot [ish stoli o‘lchamlari](ish-stoli-olchamlari) materialida mavjud.",
+        ],
+      },
+      {
+        heading: "Material turi ofis mebeli byudjetiga qanday ta'sir qiladi?",
+        paragraphs: [
+          "Material turi byudjetga to‘g‘ridan-to‘g‘ri ta'sir qiladi: tablero, metall va qoplama tanlovi material satrining asosiy qismini tashkil etadi. Bir xil o‘lchamdagi ish stoli laminatlangan panel bilan arzonroq, yog‘och shpon yoki to‘liq yog‘och karkas bilan qimmatroq chiqadi. Farq o‘lchamda emas, material va uni qayta ishlash bosqichlari sonida yotadi.",
+          "Tablero tanlashda uning tuzilmasiga qarash kerak. To‘liq yog‘och panel namlikka chidamliroq, lekin kesish va pardozlashda ko‘proq mehnat talab qiladi. Laminatlangan panel barqaror va tez ishlanadi, ammo chet qismining sifati yakuniy ko‘rinishni belgilaydi. Qoplama ham hisobga olinadi: yumshoq qoplama kreslo satrini oshiradi, lekin uzoq o‘tirishda qulaylik beradi.",
+          "Herraje — kichik, ammo byudjetda sezilarli satr. Standart model arzonroq, sozlanadigan va sinovdan o‘tgan model qimmatroq, lekin almashtirish xarajatini kamaytiradi. Chidamlilik sinovi usullari [BIFMA standartlari](https://www.bifma.org/page/standardsoverview) sahifasida tushuntiriladi; hisobot aniq model nomini ko‘rsatishi shart.",
+        ],
+      },
+      {
+        heading: "Narxni bir ish o‘rni hisobiga qanday keltirish mumkin?",
+        paragraphs: [
+          "Narxni bir ish o‘rni hisobiga keltirish uchun jami summa ish o‘rinlari soniga bo‘linadi. Bunda bitta birlikka ish stoli, kreslo va shaxsiy saqlash qurilmasi kiradi; umumiy yig‘ilish stoli yoki dam olish zonasi alohida satrda yuritiladi. Natija turli takliflarni teng asosda solishtirishga imkon beradi va ofis jihozlash xarajatlarini rejalashtirishni soddalashtiradi.",
+          "Hisob faqat bo‘linish bilan tugamaydi. Avval har bir xarajat satri ish o‘rinlari soniga taqsimlanadi, keyin ular yig‘iladi. Shunda qaysi satr bir ish joyini qimmatlashtirayotgani ko‘rinadi: materialmi, transportmi yoki yig‘ishmi. Masalan, 20 ta ish o‘rni uchun transport bir martalik bo‘lsa, bir ish joyiga to‘g‘ri keladigan ulush kichik chiqadi; 5 ta ish o‘rni uchun esa sezilarli bo‘ladi.",
+          "Kichik ofisda bu usul ayniqsa muhim. Kam ish o‘rni bilan yig‘ish va transport ulushi o‘sadi, shuning uchun pastmaterial narx ko‘ryapti degan xulosa noto‘g‘ri bo‘lishi mumkin. Katta ofisda material ulushi ustunlik qiladi va bir ish o‘rni narxi barqarorlashadi.",
+          "Ushbu jadval ofis mebeli narx byudjeti asosidagi hisob tartibini bitta joyda yig‘adi. Kreslo tanlovi bilan bog‘liq o‘lchamlar [ofis kreslosi o‘lchamlari](ofis-kreslosi-olchamlari) materialida keltirilgan. Ichki havo sifati talablari uchun [GREENGUARD sertifikati](https://www.ul.com/services/greenguard-certification) ma’lumot manba bo‘la oladi.",
+        ],
+      },
+      {
+        heading: "Transport va yig‘ish xarajatlarini qanday baholash kerak?",
+        paragraphs: [
+          "Transport va yig‘ish xarajatlari joyida ish hajmi va yetkazish masofasi bilan baholanadi. Transport odatda 5–10 foiz, yig‘ish 8–15 foiz atrofida bo‘ladi; bu ulushlar taxminiy va ish o‘rinlari soniga qarab o‘zgaradi. Xarid oldidan ikki satrni alohida yozdirish ularni keyingi qo‘shimcha hisobga aylantirmaydi.",
+          "Transport satriga qadoqlash, yuklash va masofa kiradi. Yig‘ilgan holda yetkaziladigan mahsulot qadoq hajmini oshiradi, demontaj qilingan holda esa yig‘ish vaqti ko‘payadi. Ikkisining muvozanati ish o‘rinlari soniga bog‘liq: katta partiyada qadoq tejovi, kichik partiyada yig‘ish qulayligi ustun turadi.",
+          "Yig‘ish ishi joyidagi sharoitga bog‘liq. Tor yo‘lak, notekis pol yoki kechki ish vaqti sarfni oshiradi. Shuning uchun baholash chizmada emas, joy o‘lchami va ish vaqti asosida qilinadi. Reja haqida qo‘shimcha ma'lumot [ofis jihozlash rejasi](ofis-jihozlash-rejasi) materialida yoritilgan.",
+        ],
+      },
+      {
+        heading: "Byudjetni taqsimlashda qaysi omillar keyingi o‘rinlarga suriladi?",
+        paragraphs: [
+          "Byudjetni taqsimlashda avval material va mehnat satri qoplanadi, keyin transport va yig‘ish, oxirda esa ixtiyoriy qo‘shimchalar qoldiriladi. Bu tartib ofis mebeli byudjetini xarid oldidan boshqarish imkonini beradi: asosiy ish joyi qurilmasi qurbon qilinmay, faqat ikkinchi darajali elementlar qisqartiriladi. Tejamkorlik oxirida emas, boshida ko‘rib chiqiladi.",
+          "Birinchi qadam — standartlashtirish. Bir xil stol, bir xil kreslo va bir xil saqlash birligi tanlansa, material kesish va pardozlash takrorlanadi, mehnat satri kamayadi. Har bir ish joyiga alohida o‘lcham buyurtma qilish esa kesish sonini ko‘paytiradi va byudjetni tarqatib yuboradi.",
+          "Ikkinchi qadam — tugatish tanlovi. Shpon o‘rniga laminat yoki maxsus rang o‘rniga standart rang tanlash material satrini pasaytiradi, lekin asosiy foydalanish xususiyatini saqlaydi. Uchinchi qadam — miqdor. Qo‘shimcha saqlash birligi yoki dekorativ element keyin ham qo‘shilishi mumkin, asosiy ish joyi esa birinchi navbatda jihozlanadi.",
+          "Hongye Furniture Group taklifni ochilgan xarajat satrlari bilan beradi; yog‘och, metall, qoplama va pardozlash liniyalari ichida bajariladi. Ishlab chiqarish odatda namunalar va chizma tasdiqlangandan keyin 45–60 kunlik fenestrada amalga oshiriladi; bu ko‘rsatkich faqat yo‘nalish uchun. Hilton Tashkent bilan ishda ham asosiy me'yor yozma xarajat jadvali bo‘lgan.",
+          "Xarid oldidan yakuniy nazorat to‘rtta satrni bitta jadvalga kiritishdir: material, mehnat, transport va yig‘ish. Har bir satr miqdor va o‘lchov birligi bilan yoziladi, so‘ng jami summa bir ish o‘rni hisobiga keltiriladi. Takliflar avval bir xil ish o‘rni tarkibiga keltiriladi, keyin raqam o‘qiladi; aks holda saqlash birligi bor-yo‘qligi taqqoslashni buzadi. Ochiq qolgan savol xariddan keyin emas, oldin yoziladi.",
+          "Loyihangizning ish o‘rinlari sonini yuboring. Ofis xonasining o‘lchami va ish o‘rinlari sonini bizga yuboring: material, mehnat, transport va yig‘ish satrlari ochilgan hamda bir ish o‘rni hisobiga keltirilgan byudjet jadvalini tayyorlaymiz. Hongye Furniture Group 1996 yilda tashkil etilgan, 300 000 m² ishlab chiqarish maydoniga ega, 50 dan ortiq mamlakatda 1 000 dan ortiq loyihani yetkazgan va ichki yog‘och, metall, qoplama hamda pardozlash liniyalarida ishlaydi.",
+        ],
+      },
+    ],
+    tables: [
+      { afterSection: 0, headers: ["Xarajat qismi", "Taxminiy ulush", "Nima hisobga olinadi"], rows: [["Material", "45–55 foiz", "Tablero, metall, qoplama, herraje"], ["Mehnat", "15–22 foiz", "Kesish, yig‘ish, pardozlash ishlari"], ["Transport", "5–10 foiz", "Qadoqlash, yuklash, yetkazish masofasi"], ["Yig‘ish", "8–15 foiz", "O‘rnatish, sozlash, joyida tekshirish"]] },
+      { afterSection: 2, headers: ["Hisob bosqichi", "Qanday bajariladi", "Nima ko‘rsatadi"], rows: [["Satrlarni ajratish", "Material, mehnat, transport, yig‘ish", "Qaysi qism asosiy ekanligi"], ["Birlikni belgilash", "Stol + kreslo + saqlash", "Bitta ish o‘rni tarkibi"], ["Bo‘lish", "Jami summa / ish o‘rni soni", "Bir ish joyi narxi"], ["Solishtirish", "Takliflar bir o‘lchovda", "Teng asosdagi taqqoslash"]] },
+      { afterSection: 4, headers: ["Qaror", "Ta'sir qilgan satr", "Natija"], rows: [["Standart o‘lcham tanlash", "Mehnat va material", "Kesish takrorlanadi, sarf kamayadi"], ["Tugatishni soddalashtirish", "Material", "Asosiy xususiyat saqlanadi"], ["Saqlash birligini keyinga surish", "Jami summa", "Ish joyi avval jihozlanadi"], ["Satrlarni yozma ajratish", "Transport va yig‘ish", "Keyingi qo‘shimcha hisob oldi olinadi"]] },
+    ],
+    faqs: [
+      { question: "Ofis mebeli byudjetida eng katta satr qaysi?", answer: "Odatda material satri eng katta bo‘lib, taxminan 45–55 foizni tashkil qiladi. Unga tablero, metall, qoplama va herraje kiradi. Biroq kichik ofisda transport va yig‘ish ulushi o‘sib, material ustunligini kamaytiradi. Shu sababli ulushlarni loyiha hajmiga qarab qayta hisoblash kerak." },
+      { question: "Narxni bir ish o‘rni hisobiga keltirish nimaga beradi?", answer: "Turli takliflarni teng asosda solishtirishga imkon beradi. Bitta birlikka stol, kreslo va saqlash qurilmasi kiritiladi, jami summa ish o‘rinlari soniga bo‘linadi. Shunda qaysi xarajat satri ish joyini qimmatlashtirayotgani aniq ko‘rinadi." },
+      { question: "Material o‘rniga faqat o‘lchamni solishtirish mumkinmi?", answer: "Yo‘q. Bir xil o‘lchamdagi ikki stol turli materialda turli narx beradi. Laminatlangan panel va yog‘och shpon bir xil chizmada ham turli mehnat va material sarfini talab qiladi. Solishtirish o‘lcham bilan emas, material va herraje bilan birga olib boriladi." },
+      { question: "Transport va yig‘ish niya alohida yoziladi?", answer: "Chunki ular keyin qo‘shimcha hisob-fakturaga aylanishi mumkin. Taklifda bu ikki satr yopiq summa ichida yoki umuman yo‘q bo‘lsa, past ko‘ringan narx keyin o‘zgaradi. Xarid oldidan ularni yozma ravishda ajratish talab qilinadi." },
+      { question: "Byudjet yetishmasa, nima qisqartirish ma'qul?", answer: "Avval ixtiyoriy qo‘shimchalar va dekorativ elementlar keyinga suriladi, asosiy ish joyi saqlanadi. Standart o‘lcham va tugatish tanlovi material hamda mehnat satrini pasaytiradi. Ammo yig‘ish satrini qisqartirish keyingi nosozliklarga olib keladi, shuning uchun u oxirgi navbatda ko‘rib chiqiladi." },
+    ],
+  },
+  {
     id: "oquvchilar-partasi-olchamlari",
     market: "uz",
     title: "O'quvchilar partasi: o'lcham va sinf xonasini rejalashtirish",

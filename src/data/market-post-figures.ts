@@ -9,6 +9,44 @@ export type MarketFigure = {
 };
 
 export const marketPostFigures: Record<string, MarketFigure[]> = {
+  "ofis-mebeli-byudjeti": [
+    {
+      src: "/images/blog/bel371-uz-hero.webp",
+      afterSection: 0,
+      alt: "Ofis mebeli byudjeti rejalashtirish: stolda daftar, kalkulyator va material namunalari, yuqoridan ko‘rinish",
+      caption: "Fig 1. Xarajat satrlari yozilgan daftar bir ish o‘rni hisobi bilan yonma-yon turadi; taklif yopiq summadan ochiladi.",
+    },
+    {
+      src: "/images/blog/bel371-uz-s2.webp",
+      afterSection: 1,
+      alt: "Ofis stoli va kreslosi uchun tablero, metall hamda qoplama namunalari yonma-yon joylashtirilgan",
+      caption: "Fig 2. Bir xil o‘lchamli ikki model material farqi bilan turli narx beradi; o‘lcham hal qiluvchi omil emas.",
+    },
+    {
+      src: "/images/blog/bel371-uz-s3.webp",
+      afterSection: 2,
+      alt: "Byudjet satrlari va ish o‘rinlari soni yozilgan daftar, kalkulyator yonida",
+      caption: "Fig 3. Bo‘lish amali har bir ish joyiga to‘g‘ri keladigan xarajatni ko‘rsatadi, umumiy summani emas.",
+    },
+    {
+      src: "/images/blog/bel371-uz-s4.webp",
+      afterSection: 3,
+      alt: "Yig‘ilayotgan ish stoli va o‘rnatish asboblari ofis xonasida, pol va yo‘lak o‘lchanayotgan holat",
+      caption: "Fig 4. Yig‘ish bahosi chizmaga emas, joydagi yo‘lak va ish sharoitiga qarab aniqlanadi.",
+    },
+    {
+      src: "/images/blog/bel371-uz-s5.webp",
+      afterSection: 4,
+      alt: "Material namunalari va narx satrlari yozilgan varaq yonma-yon, tugatish tanlovi ko‘rib chiqilayotgan holat",
+      caption: "Fig 5. Tugatish va o‘lcham tanlovi material hamda mehnat satrini bir vaqtda o‘zgartiradi.",
+    },
+    {
+      src: "/images/blog/bel371-uz-s6.webp",
+      afterSection: 4,
+      alt: "Zamonaviy ochiq rejali ofisda ish joylari tabiiy yorug‘likda, yakuniy reja tekshirilayotgan holat",
+      caption: "Fig 6. Yakuniy jadval tasdiqlangandan keyingina buyurtma beriladi; nazorat xarid oldidan tugaydi.",
+    },
+  ],
   "oquvchilar-partasi-olchamlari": [
     {
       src: "/images/blog/bel349-uz-hero.webp",

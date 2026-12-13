@@ -92,7 +92,7 @@ export const marketPosts: MarketPost[] = [
           "Narxni bir ish o‘rni hisobiga keltirish uchun jami summa ish o‘rinlari soniga bo‘linadi. Bunda bitta birlikka ish stoli, kreslo va shaxsiy saqlash qurilmasi kiradi; umumiy yig‘ilish stoli yoki dam olish zonasi alohida satrda yuritiladi. Natija turli takliflarni teng asosda solishtirishga imkon beradi va ofis jihozlash xarajatlarini rejalashtirishni soddalashtiradi.",
           "Hisob faqat bo‘linish bilan tugamaydi. Avval har bir xarajat satri ish o‘rinlari soniga taqsimlanadi, keyin ular yig‘iladi. Shunda qaysi satr bir ish joyini qimmatlashtirayotgani ko‘rinadi: materialmi, transportmi yoki yig‘ishmi. Masalan, 20 ta ish o‘rni uchun transport bir martalik bo‘lsa, bir ish joyiga to‘g‘ri keladigan ulush kichik chiqadi; 5 ta ish o‘rni uchun esa sezilarli bo‘ladi.",
           "Kichik ofisda bu usul ayniqsa muhim. Kam ish o‘rni bilan yig‘ish va transport ulushi o‘sadi, shuning uchun pastmaterial narx ko‘ryapti degan xulosa noto‘g‘ri bo‘lishi mumkin. Katta ofisda material ulushi ustunlik qiladi va bir ish o‘rni narxi barqarorlashadi.",
-          "Ushbu jadval ofis mebeli narx byudjeti asosidagi hisob tartibini bitta joyda yig‘adi. Kreslo tanlovi bilan bog‘liq o‘lchamlar [ofis kreslosi o‘lchamlari](ofis-kreslosi-olchamlari) materialida keltirilgan. Ichki havo sifati talablari uchun [GREENGUARD sertifikati](https://www.ul.com/services/greenguard-certification) ma’lumot manba bo‘la oladi.",
+          "Ushbu jadval ofis mebeli narx byudjeti asosidagi hisob tartibini bitta joyda yig‘adi. Kreslo tanlovi bilan bog‘liq o‘lchamlar [ofis kreslosi o‘lchamlari](ofis-kreslosi) materialida keltirilgan. Ichki havo sifati talablari uchun [GREENGUARD sertifikati](https://www.ul.com/services/greenguard-certification) ma’lumot manba bo‘la oladi.",
         ],
       },
       {
@@ -100,7 +100,7 @@ export const marketPosts: MarketPost[] = [
         paragraphs: [
           "Transport va yig‘ish xarajatlari joyida ish hajmi va yetkazish masofasi bilan baholanadi. Transport odatda 5–10 foiz, yig‘ish 8–15 foiz atrofida bo‘ladi; bu ulushlar taxminiy va ish o‘rinlari soniga qarab o‘zgaradi. Xarid oldidan ikki satrni alohida yozdirish ularni keyingi qo‘shimcha hisobga aylantirmaydi.",
           "Transport satriga qadoqlash, yuklash va masofa kiradi. Yig‘ilgan holda yetkaziladigan mahsulot qadoq hajmini oshiradi, demontaj qilingan holda esa yig‘ish vaqti ko‘payadi. Ikkisining muvozanati ish o‘rinlari soniga bog‘liq: katta partiyada qadoq tejovi, kichik partiyada yig‘ish qulayligi ustun turadi.",
-          "Yig‘ish ishi joyidagi sharoitga bog‘liq. Tor yo‘lak, notekis pol yoki kechki ish vaqti sarfni oshiradi. Shuning uchun baholash chizmada emas, joy o‘lchami va ish vaqti asosida qilinadi. Reja haqida qo‘shimcha ma'lumot [ofis jihozlash rejasi](ofis-jihozlash-rejasi) materialida yoritilgan.",
+          "Yig‘ish ishi joyidagi sharoitga bog‘liq. Tor yo‘lak, notekis pol yoki kechki ish vaqti sarfni oshiradi. Shuning uchun baholash chizmada emas, joy o‘lchami va ish vaqti asosida qilinadi. Reja haqida qo‘shimcha ma'lumot [ofis jihozlash rejasi](office-furniture-astana) materialida yoritilgan.",
         ],
       },
       {
@@ -126,6 +126,81 @@ export const marketPosts: MarketPost[] = [
       { question: "Material o‘rniga faqat o‘lchamni solishtirish mumkinmi?", answer: "Yo‘q. Bir xil o‘lchamdagi ikki stol turli materialda turli narx beradi. Laminatlangan panel va yog‘och shpon bir xil chizmada ham turli mehnat va material sarfini talab qiladi. Solishtirish o‘lcham bilan emas, material va herraje bilan birga olib boriladi." },
       { question: "Transport va yig‘ish niya alohida yoziladi?", answer: "Chunki ular keyin qo‘shimcha hisob-fakturaga aylanishi mumkin. Taklifda bu ikki satr yopiq summa ichida yoki umuman yo‘q bo‘lsa, past ko‘ringan narx keyin o‘zgaradi. Xarid oldidan ularni yozma ravishda ajratish talab qilinadi." },
       { question: "Byudjet yetishmasa, nima qisqartirish ma'qul?", answer: "Avval ixtiyoriy qo‘shimchalar va dekorativ elementlar keyinga suriladi, asosiy ish joyi saqlanadi. Standart o‘lcham va tugatish tanlovi material hamda mehnat satrini pasaytiradi. Ammo yig‘ish satrini qisqartirish keyingi nosozliklarga olib keladi, shuning uchun u oxirgi navbatda ko‘rib chiqiladi." },
+    ],
+  },
+  {
+    id: "ofis-kreslosi",
+    market: "uz",
+    title: "Ofis kreslosi: o'rindiq balandligi va ish joyiga moslik",
+    tag: "Ofis",
+    excerpt: "Ofis kreslosi o'rindiq balandligi 450–550 mm, stol osti bo'shligi kamida 650 mm, sozlanadigan bel tayanchi: ish joyini to'g'ri jihozlash uchun o'lcham jadvali.",
+    date: "2026-12-11",
+    readingMin: 7,
+    image: "/images/blog/bel360-uz-hero.webp",
+    imageAlt: "Yig'ilgan ofis kreslosi va stol namunasi ish joyida o'lchov lentasi bilan tekshirilmoqda",
+    definition: "Ofis kreslosi o'rindiq balandligi 450–550 mm, stol osti bo'shligi kamida 650 mm va sozlanadigan bel tayanchi — bu uch ko'rsatkich ish joyining kun bo'yi qulay ishlashini belgilaydi. Kreslo, stol va foydalanuvchi o'lchami bitta chizmada hisoblanganda, keyingi moslashtirish va qayta buyurtma ehtiyoji kamayadi. Quyida bu qiymatlarni loyiha jadvaliga aylantirib beramiz.",
+    takeaways: [
+      "Ofis kreslosi o'rindiq balandligi odatda 450–550 mm oralig'ida sozlanadi va stol balandligi bilan bir hisoblanadi.",
+      "Stol osti bo'shligi kamida 650 mm bo'lishi kerak; bu qiymat o'rindiq ustidan tizzagacha bo'lgan masofa bilan solishtiriladi.",
+      "Bel tayanchi sozlanadigan bo'lishi shart: uning balandligi va chuqurligi foydalanuvchi bel egilishiga mos keladi.",
+      "O'rindiq chuqurligi odatda 400–450 mm; chuqur o'rindiq tizza ortini qisadi, sayoz o'rindiq esa sonni yetarli qo'llab turmaydi.",
+      "Ish stoli balandligi odatda 720–760 mm bo'lib, u kreslo bilan juft holda tanlanadi, alohida emas.",
+      "Sanoat farqi: ofis kreslosi uy kreslosidan sozlanish diapazoni, mustahkam poydevor va uzoq o'tirishga mo'ljallangan qoplama bilan ajralib turadi.",
+    ],
+    sections: [
+      {
+        heading: "Ofis kreslosi o'rindiq balandligi qanday tanlanadi?",
+        paragraphs: [
+          "Ofis kreslosi o'rindiq balandligi odatda 450–550 mm oralig'ida sozlanadi. Past chegara qisqa bo'yli foydalanuvchi uchun oyoqlar polga yetib, tirsak stol ustiga tushishi uchun zarur; yuqori chegara esa uzun bo'yli xodimning sonini to'g'ri burchakda ushlab turadi. Shu diapazon bo'lmagan kreslo stol bilan moslashmaydi va kun oxirida belga tushadigan yukni oshiradi.",
+          "Balandlik faqat son bilan emas, tirsak bilan tekshiriladi: o'tirgan kishi qo'lini bo'sh qo'yganida bilak stol ustiga parallel yotishi, elkalar ko'tarilmasligi kerak. O'rindiq juda baland bo'lsa, oyoqlar polga yetmaydi va son bosimi ortadi; juda past bo'lsa, qo'l ko'tarilib, yelka charchaydi. Shu sababli sozlanish diapazoni kreslo tanlashdagi birinchi shart hisoblanadi.",
+          "Jadvaldagi qiymatlar loyiha boshlang'ich nuqtasidir va tasdiqlangan ish joyi rejasi bilan solishtiriladi. Ergonomika bo'yicha umumiy yondashuvni [OSHA ergonomika ko'rsatmasi](https://www.osha.gov/ergonomics) tushuntiradi; u loyiha jadvalini o'rnini bosmaydi. Stol balandligi haqida qo'shimcha ma'lumot [ish stoli o'lchamlari](ish-stoli-olchamlari) materialida mavjud.",
+        ],
+      },
+      {
+        heading: "Stol osti bo'shligi kreslo bilan qanday moslashadi?",
+        paragraphs: [
+          "Stol osti bo'shligi kamida 650 mm bo'lishi kerak, o'rindiq esa odatda 450–550 mm balandlikda sozlanadi. Bu ikki qiymat bir-biriga bog'liq: bo'shlik o'rindiq ustidan tizzagacha qoldiriladigan masofani belgilaydi. 650 mm dan tor stol ostida tizza qopqog'i chiziladi, natijada foydalanuvchi oldinga egilib, bel tayanchidan voz kechadi.",
+          "Bo'shlik pol qoplamasi va stol usti qalinligidan keyin o'lchanadi. Gilam, platforma yoki qalin ustki qoplama hisobga olinmasa, chizmadagi 650 mm joyida 600 mm qolishi mumkin. Shu sababli o'lchov tayyor ish joyida, poyabzal bilan o'tirgan holda amalga oshiriladi. Stolning yon panellari va tortma bloki ham shu zonaga kiradi: ular tizza oldiga chiqib qolsa, bo'shlik kamayadi.",
+          "Kreslo harakati ham hisobga olinadi. O'rindiq stol ostiga kirganda g'ildiraklar va poydevor qavsga tegmasligi kerak; aks holda foydalanuvchi kreslni doim oldinga surib turadi. Yig'ilish va ish rejimi o'rtasida almashinadigan stollarda bu tekshiruv ikki holatda takrorlanadi.",
+        ],
+      },
+      {
+        heading: "Bel tayanchi va o'rindiq chuqurligi qanday sozlanadi?",
+        paragraphs: [
+          "Bel tayanchi sozlanadigan bo'lishi shart, o'rindiq chuqurligi esa odatda 400–450 mm tutiladi. Tayanch balandligi va oldinga chiqish darajasi bel egilishining eng chuqur nuqtasiga to'g'ri kelishi kerak; bu holatda umurtqa tabiiy shaklini saqlaydi. O'rindiq chuqurligi 400–450 mm bo'lganda son to'liq qo'llab turadi, tizza ortiga esa bosim tushmaydi.",
+          "Sozlash ikki bosqichda amalga oshiriladi. Avval o'rindiq chuqurligi belgilanadi: orka qismi bilan tizza orasida ikki barmoq enligicha bo'shliq qolishi kerak. Keyin bel tayanchi balandligi o'rnatiladi — u belning eng past egilgan joyidan bir oz yuqorida turadi. Tayanch juda baland bo'lsa qovurg'aga, juda past bo'lsa dumbog'ga tushadi; ikkisi ham uzoq o'tirishda noqulaylik beradi.",
+          "O'rindiq materiali va qoplamasi ham rol o'ynaydi. Yumshoq, lekin cho'kib ketmaydigan qoplama bel tayanchining ishini qo'llab-quvvatlaydi; juda yumshoq ko'pik esa sonni ichiga botirib, sozlash natijasini yo'q qiladi. Hujjatda tayanchning sozlanish diapazoni, o'rindiq chuqurligi va qoplama turi bitta satrda yoziladi.",
+          "Jadvaldagi sozlanish qiymatlari bitta model bo'yicha tasdiqlanadi. Xalqaro chidamlilik sinovi usullari [BIFMA standartlari](https://www.bifma.org/page/standardsoverview) sahifasida yoritilgan; hisobot aniq model nomini ko'rsatishi kerak.",
+        ],
+      },
+      {
+        heading: "Ish joyida kreslo va stol orasidagi masofa qancha bo'lishi kerak?",
+        paragraphs: [
+          "Ish joyida kreslo stolga shunday yaqinlashtiriladiki, tirsak stol ustida bo'sh tursa va tizza oldida kamida 650 mm bo'shliq qolsa; o'rindiq esa 450–550 mm oralig'ida sozlanadi. Bu holatda foydalanuvchi oldinga egilmay, bel tayanchiga tayanib ishlaydi. Masofa chizmada emas, xodim o'tirgan holda yakuniy tekshiriladi.",
+          "O'lchov eng band holatda o'tkaziladi: kreslo stol ostiga surilgan, qo'lda klaviatura va hujjat bor, orqa qism egilgan. Bo'sh ish joyi chizmasi har doim haqiqatdan 50–100 mm ko'proq joy ko'rsatadi. Shu sababli namuna stolda o'lchov yozib olinib, qolgan ish joylariga ko'chiriladi.",
+          "Yon tomondan o'tish ham hisobga olinadi. Kreslo aylanadigan poydevor bilan ish joyidan chiqishda qo'shni stol yoki devorga tegmasligi kerak; bu masofa odatda 900 mm atrofida olinadi. Hilton Tashkent bilan ishda ham qabul material namunasi, o'lcham jadvali va o'rnatish ro'yxati bilan yopiladi.",
+        ],
+      },
+      {
+        heading: "Kreslo va ish joyini qabul qilishda nima tekshiriladi?",
+        paragraphs: [
+          "Qabul chog'ida besh narsa yozma jadvalga kiritiladi: o'rindiq balandligi 450–550 mm, stol osti bo'shligi kamida 650 mm, sozlanadigan bel tayanchi, o'rindiq chuqurligi 400–450 mm va poydevor barqarorligi. Har bir qiymat bitta jadvalda yoziladi va o'rnatish ro'yxatiga ko'chiriladi. Bu tartib keyingi kreslolar uchun o'zgarishsiz qoladi.",
+          "Tekshiruv namuna ish joyida boshlanadi: xodim o'tiradi, balandlik sozlanadi, tirsak va tizza holati o'lchanadi, tayanch belga qo'yiladi. Natija yozib olinadi va faqat shundan keyin butun ofisga ko'chiriladi. Agar biror qiymat jadvaldan farq qilsa, u joyida tuzatiladi, keyin qayta o'lchanadi.",
+          "Hongye Furniture Group kreslolar va ish stollarini ichki yog'ochga ishlov berish, metall va qoplama liniyalarida ishlab chiqaradi. O'lcham nazorati oxirgi bosqichda o'tkaziladi; ishlab chiqarish odatda namunalar va chizma tasdiqlangandan keyin 45–60 kunlik fenestrada amalga oshiriladi. Yoritish bilan bog'liq qo'shimcha talablar loyiha chizmasida ko'rsatiladi; daraja qiymatlari uchun [IES yoritish standartlari](https://www.ies.org/standards/) manba bo'lib xizmat qiladi.",
+        ],
+      },
+    ],
+    tables: [
+      { afterSection: 0, headers: ["Ofis kreslosi turi", "O'rindiq balandligi (odatda)", "Stol balandligi (odatda)", "Qaysi ish joyi uchun"], rows: [["Yozuv va kompyuter kreslosi", "450–550 mm", "720–760 mm", "Umumiy ofis stoli"], ["Yig'ilish kreslosi", "450–500 mm", "720–740 mm", "Qisqa muddatli o'tirish"], ["Boshqaruv kreslosi", "480–550 mm", "740–760 mm", "Keng ish stoli"], ["Kichik ish joyi kreslosi", "450–520 mm", "720–740 mm", "Tor kabin va mezonin"]] },
+      { afterSection: 2, headers: ["Sozlash elementi", "Qiymat (odatda)", "Nima uchun kerak", "Noto'g'ri holat belgisi"], rows: [["O'rindiq balandligi", "450–550 mm", "Tirsak va stol mosligi", "Oyoq polga yetmasligi"], ["O'rindiq chuqurligi", "400–450 mm", "Sonni qo'llab turish", "Tizza orti bosilishi"], ["Bel tayanchi", "Sozlanadigan", "Bel egilishini qo'llash", "Tayanch qovurg'aga tushishi"], ["Orqa qism egilishi", "Sozlanadigan", "Ish va dam olish holati", "Orqa doim tik turishi"]] },
+      { afterSection: 4, headers: ["Tekshiruv elementi", "Tasdiqlangan qiymat", "Qabul hujjatidagi belgi"], rows: [["O'rindiq balandligi", "450–550 mm", "Sozlash mexanizmi ishlaydi"], ["Stol osti bo'shligi", "Kamida 650 mm", "Tayyor pol va ust hisobida"], ["Bel tayanchi", "Sozlanadigan", "Balandlik hamda chuqurlik"], ["O'rindiq chuqurligi", "400–450 mm", "Orqa bilan tizza orasi"], ["Poydevor", "Barqaror", "To'rt nuqtada yerga tegish"]] },
+    ],
+    faqs: [
+      { question: "Ofis kreslosi balandligi hamma xodimga mos keladimi?", answer: "Yo'q. O'rindiq balandligi odatda 450–550 mm oralig'ida sozlanadi va har bir xodim o'z bo'yiga qarab o'rnatadi. Bitta qattiq balandlik faqat bir necha kishiga mos keladi. Shu sababli tanlovda sozlanish diapazoni, o'rindiq qiymati emas, asos qilib olinadi." },
+      { question: "Stol osti bo'shligi 650 mm dan kam bo'lsa nima qilish kerak?", answer: "Bunday stol bilan kreslo to'g'ri ishlamaydi: tizza qopqog'i chiziladi va foydalanuvchi oldinga egiladi. Yechim — stol ustini ko'tarish yoki pastki tortma blokini olib tashlash. Qisqa muddatli yechim sifatida kreslo balandligini 450 mm ga tushirish mumkin, lekin bu tirsak mosligini buzadi." },
+      { question: "Bel tayanchi qanchalik muhim?", answer: "U uzoq o'tirishda bel egilishini qo'llab turadi va umurtqaning tabiiy holatini saqlaydi. Tayanch sozlanadigan bo'lishi, balandligi va oldinga chiqishi belga to'g'ri kelishi kerak. Qattiq, sozlanmaydigan tayanch ko'p xodimga mos kelmaydi va tezda e'tiborsiz qoldiriladi." },
+      { question: "O'rindiq chuqurligi nega 400–450 mm qilib olinadi?", answer: "Bu diapazon sonni to'liq qo'llab turadi va tizza ortasiga bosim tushirmaydi. Chuqurroq o'rindiqda tizza qismi qisiladi, sayozroq o'rindiqda son osilip qoladi. Aniq qiymat xodim o'tirgan holda, orqa bilan tizza orasidagi bo'shliq bo'yicha tasdiqlanadi." },
+      { question: "Kreslo va stolni alohida buyurtma qilish mumkinmi?", answer: "Mumkin, lekin moslik keyin tekshiriladi. Stol balandligi odatda 720–760 mm, kreslo esa 450–550 mm balandlikda sozlanadi; ikkisi bitta chizmada hisoblansa, qabul tez yopiladi. Aks holda kreslo yoki stolni almashtirishga to'g'ri keladi." },
     ],
   },
   {
@@ -2259,7 +2334,6 @@ export const marketPosts: MarketPost[] = [
       },
     ],
   },
-,
 
 {
   "id": "hotel-room-furniture-inclusions-russia",
@@ -2643,7 +2717,6 @@ export const marketPosts: MarketPost[] = [
       },
     ],
   },
-,
   {
     "id": "hotel-lobby-furniture-price-drivers-uz",
     "market": "uz",

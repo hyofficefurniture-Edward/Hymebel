@@ -9,6 +9,44 @@ export type MarketFigure = {
 };
 
 export const marketPostFigures: Record<string, MarketFigure[]> = {
+  "ofis-kreslosi": [
+    {
+      src: "/images/blog/bel360-uz-hero.webp",
+      afterSection: 0,
+      alt: "Yig'ilgan ofis kreslosi va stol namunasi ish joyida o'lchov lentasi bilan tekshirilmoqda",
+      caption: "Fig 1. Namuna ish joyida o'rindiq balandligi 450–550 mm va stol osti bo'shligi kamida 650 mm o'rnatish oldidan solishtiriladi.",
+    },
+    {
+      src: "/images/blog/bel360-uz-s2.webp",
+      afterSection: 0,
+      alt: "O'tirgan xodimning tirsagi va stol usti o'rtasidagi parallel holat yon tomondan ko'rinish",
+      caption: "Fig 2. Tirsak stol ustiga parallel tushganda o'rindiq balandligi tanlangan hisoblanadi; son bilan o'lchash yetarli emas.",
+    },
+    {
+      src: "/images/blog/bel360-uz-s3.webp",
+      afterSection: 1,
+      alt: "Stol osti bo'shligi o'rindiq ustidan tizzagacha o'lchanayotgan yon ko'rinish",
+      caption: "Fig 3. Bo'shliq kamida 650 mm qilib olinadi; o'lchov tayyor pol va stol usti qalinligi hisobga olingan holda amalga oshiriladi.",
+    },
+    {
+      src: "/images/blog/bel360-uz-s4.webp",
+      afterSection: 2,
+      alt: "Bel tayanchi va o'rindiq chuqurligi sozlanayotgan ofis kreslosi detali",
+      caption: "Fig 4. Avval o'rindiq chuqurligi, keyin bel tayanchi o'rnatiladi; ikki sozlash bir-birini to'ldiradi.",
+    },
+    {
+      src: "/images/blog/bel360-uz-s5.webp",
+      afterSection: 3,
+      alt: "Ish joyi rejasi: kreslo stol ostiga surilgan, yon yo'lak va tizza bo'shligi belgilangan",
+      caption: "Fig 5. Masofa kreslo surilgan holda tekshiriladi; bo'sh chizmada bu farq ko'rinmaydi.",
+    },
+    {
+      src: "/images/blog/bel360-uz-s6.webp",
+      afterSection: 4,
+      alt: "Namuna ofisda o'rindiq balandligi, bo'shliq va bel tayanchini yakuniy tekshirish",
+      caption: "Fig 6. O'lchovlar yozma jadvalga ko'chiriladi; keyingi ish joylarida faqat xodim balandligi o'zgaradi.",
+    },
+  ],
   "ofis-mebeli-byudjeti": [
     {
       src: "/images/blog/bel371-uz-hero.webp",

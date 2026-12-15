@@ -235,11 +235,13 @@ const crumb = [{ name: pageName, href: localePath(lang, slug) }];
           <input type="hidden" name="access_key" value={company.web3formsKey} />
           <input type="hidden" name="subject" value="Hymebel website enquiry" />
           <input type="hidden" name="from_name" value="hymebel.com" />
+          <input type="hidden" name="ccemail" value="hysd@hysdfurniture.com;re@hysdfurniture.com;h@hysdfurniture.com" />
           <input type="hidden" name="language" value={lang} />
           <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
 
           <label>{t("form.name")}<input type="text" name="name" required /></label>
           <label>{t("form.company")}<input type="text" name="company" /></label>
+          <label>{t("form.email")}<input type="email" name="email" required autocomplete="email" /></label>
           <label>{t("form.country")}<input type="text" name="country" /></label>
           <label>{t("form.phone")}<input type="text" name="phone" required /></label>
           <label>

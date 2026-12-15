@@ -29,6 +29,7 @@ export interface MarketCopy {
   formIntro: string;
   nameLabel: string;
   companyLabel: string;
+  emailLabel: string;
   countryLabel: string;
   phoneLabel: string;
   scopeLabel: string;
@@ -133,7 +134,7 @@ const webPageJsonLd = { '@context': 'https://schema.org', '@type': 'WebPage', na
       )}
 
       {isContact ? (
-        <section class="section"><div class="wrap"><form class="form" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value={company.web3formsKey} /><input type="hidden" name="subject" value={`Hymebel ${copy.market.toUpperCase()} market enquiry`} /><input type="hidden" name="from_name" value="hymebel.com" /><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" /><label>{copy.nameLabel}<input type="text" name="name" required /></label><label>{copy.companyLabel}<input type="text" name="company" /></label><label>{copy.countryLabel}<input type="text" name="country" required /></label><label>{copy.phoneLabel}<input type="text" name="phone" required /></label><label>{copy.scopeLabel}<select name="project_scope">{copy.scopeOptions.map((option) => <option value={option}>{option}</option>)}</select></label><label class="full">{copy.messageLabel}<textarea name="message" rows="6" required></textarea></label><div class="full"><button class="btn btn--primary" type="submit">{copy.submitLabel}</button></div></form></div></section>
+        <section class="section"><div class="wrap"><form class="form" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value={company.web3formsKey} /><input type="hidden" name="subject" value={`Hymebel ${copy.market.toUpperCase()} market enquiry`} /><input type="hidden" name="from_name" value="hymebel.com" /><input type="hidden" name="ccemail" value="hysd@hysdfurniture.com;re@hysdfurniture.com;h@hysdfurniture.com" /><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" /><label>{copy.nameLabel}<input type="text" name="name" required /></label><label>{copy.companyLabel}<input type="text" name="company" /></label><label>{copy.emailLabel}<input type="email" name="email" required autocomplete="email" /></label><label>{copy.countryLabel}<input type="text" name="country" required /></label><label>{copy.phoneLabel}<input type="text" name="phone" required /></label><label>{copy.scopeLabel}<select name="project_scope">{copy.scopeOptions.map((option) => <option value={option}>{option}</option>)}</select></label><label class="full">{copy.messageLabel}<textarea name="message" rows="6" required></textarea></label><div class="full"><button class="btn btn--primary" type="submit">{copy.submitLabel}</button></div></form></div></section>
       ) : (
         <RegionalHomeContent copy={copy}/>
       )}

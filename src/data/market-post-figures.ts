@@ -9,6 +9,38 @@ export type MarketFigure = {
 };
 
 export const marketPostFigures: Record<string, MarketFigure[]> = {
+  "ofis-mebeli-turlari": [
+    {
+      src: "/images/blog/ofis-mebeli-turlari/fig2.webp",
+      afterSection: 0,
+      alt: "Work desks arranged in an open-plan office zone with task chairs and storage units along the wall",
+      caption: "Fig 2. Ish zonasi va saqlash zonasining yonma-yon joylashishi: har guruh o'z vazifasini alohida bajaradi.",
+    },
+    {
+      src: "/images/blog/ofis-mebeli-turlari/fig3.webp",
+      afterSection: 1,
+      alt: "Corner workstation with computer, documents and task chair in a private office room",
+      caption: "Fig 3. Burchakli ish stoli ikki tomonlama ish maydonini tashkil qiladi va yakka xona uchun mos keladi.",
+    },
+    {
+      src: "/images/blog/ofis-mebeli-turlari/fig4.webp",
+      afterSection: 2,
+      alt: "Three office chair types compared: task chair, executive chair and meeting chair in a showroom",
+      caption: "Fig 4. Uch kreslo turi va ularning qo'llanilishi: o'tirish vaqti va tayanch xususiyati farq qiladi.",
+    },
+    {
+      src: "/images/blog/ofis-mebeli-turlari/fig5.webp",
+      afterSection: 3,
+      alt: "Open shelving, closed cabinets and archive units arranged along an office wall",
+      caption: "Fig 5. Saqlash tizimlarining uch turi: ochiq javon, yopiq shkaf va arxiv qutilari bir zonada.",
+    },
+    {
+      src: "/images/blog/ofis-mebeli-turlari/fig6.webp",
+      afterSection: 4,
+      alt: "Conference room with a long rectangular meeting table, chairs and presentation screen",
+      caption: "Fig 6. Konferensiya zali: to'g'ri burchakli stol, stullar va taqdimot uskunalari birgalikda ishlaydi.",
+    },
+  ],
   "ofis-kreslosi": [
     {
       src: "/images/blog/bel360-uz-hero.webp",

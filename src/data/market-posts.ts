@@ -50,6 +50,102 @@ export interface MarketPost {
  */
 export const marketPosts: MarketPost[] = [
   {
+    id: "ofis-mebeli-turlari",
+    market: "uz",
+    title: "Ofis mebeli: turlari, qo'llanilishi va tanlash asoslari",
+    tag: "Ofis",
+    excerpt: "Ofis mebeli turlari va ularning qo'llanilishini o'rganing: ish stoli, kreslo, saqlash va yig'ilish guruhlari, vazifalari va xarid rejasini tuzish usullari.",
+    date: "2026-12-17",
+    readingMin: 8,
+    image: "/images/blog/ofis-mebeli-turlari/hero.webp",
+    imageAlt: "Uzbek modern office interior showing four furniture zones: work desks, task chairs, storage cabinets and a meeting table",
+    definition: "Yangi ofis uchun mebel sotib olishdan oldin uning qanday guruhlarga bo'linishini va har guruhning vazifasini tushunish muhim. Ushbu maqolada ofis mebeli turlari to'rt asosiy zona bo'yicha tartibga solinadi: ish stoli, o'tirish, saqlash va yig'ilish. Har bir guruhning qo'llanilishi va uni xarid rejasiga kiritish tartibi amaliy misollar bilan tushuntiriladi.",
+    takeaways: [
+      "Ofis mebeli turlari to'rt asosiy guruhga bo'linadi: ish stollari, o'tirish mebellari, saqlash tizimlari va yig'ilish mebellari.",
+      "Har bir guruh alohida zonaga xos vazifani bajaradi va xarid rejasida alohida satr sifatida ko'rsatiladi.",
+      "Ish stoli kunlik yozma ish, kompyuter va hujjatlar bilan ishlash uchun asosiy sirt hisoblanadi.",
+      "Ofis kreslosi o'tirish holatini qo'llab-quvvatlaydi va ish samaradorligiga bevosita ta'sir qiladi.",
+      "Saqlash mebellari hujjat va buyumlarni tartibda saqlaydi; yig'ilish mebellari jamoaviy ishni ta'minlaydi.",
+      "Xarid rejasini zona bo'yicha tuzish buyurtmadagi xatolarni kamaytiradi.",
+      "Mebel xavfsizligi va sifati EAC TR CU 025/2011 hamda ISO 9001 talablari bilan bog'liq.",
+      "O'lcham va byudjet masalalari alohida materiallarda batafsil yoritilgan.",
+    ],
+    sections: [
+      {
+        heading: "Ofis mebeli qanday asosiy guruhlarga bo'linadi?",
+        paragraphs: [
+          "Ofis mebeli odatda to'rt asosiy guruhga bo'linadi: ish stollari, o'tirish mebellari, saqlash tizimlari va yig'ilish mebellari. Bu bo'linish Hongye Furniture Group ning HY Jiangnan ofis seriyasi katalogida ham qo'llaniladi. Har bir guruh o'z zonasiga xos vazifani bajaradi va xarid rejasida alohida satr sifatida ko'rsatiladi.",
+          "Guruhlash printsipi oddiy: mebel qayerda ishlatiladi va qanday harakatni qo'llab-quvvatlaydi. Stol ustida yozma ish va kompyuter ishi bajariladi; kreslo uzoq o'tirish holatini ta'minlaydi; shkaflar hujjat va buyumlarni yig'adi; yig'ilish stoli esa bir necha kishining birgalikdagi ishiga xizmat qiladi. Bu yondashuv xarid rejasini bo'limlar bo'yicha emas, balki zonalar bo'yicha tuzishga imkon beradi.",
+          "Quyidagi jadvalda ofis mebeli turlari zona bo'yicha solishtiriladi:",
+        ],
+      },
+      {
+        heading: "Ish stoli qanday vazifa bajaradi va qayerda ishlatiladi?",
+        paragraphs: [
+          "Ish stoli ofisdagi asosiy ish sirti bo'lib, yozma hujjatlar, kompyuter va kichik uskunalar uchun joy beradi. U odatda xodimning doimiy ish joyiga o'rnatiladi va kunning ko'p qismi shu ustida o'tadi. To'g'ri tanlangan stol tabiiy holatni saqlashga yordam beradi, chunki qo'l va ko'z balandligi ishga mos keladi.",
+          "Ish stollari bir necha shaklda bo'ladi: to'g'ri chiziqli stollar yakka ish uchun, burchakli stollar ikki tomonlama ish maydoni uchun, qo'shma stollar esa bir necha xodimni bir sirtga jamlaydi. Ochiq ofisda ko'pincha qo'shma tizimlar tanlanadi, alohida xonalarda esa to'g'ri chiziqli yoki burchakli shakl qulayroq hisoblanadi. Stol tanlashda uning ustki qismi, mustahkamligi va atrofdagi bo'sh joy hisobga olinadi. Aniq o'lchamlar va ularni qanday baholash haqida alohida material mavjud: [ish stoli o'lchamlari](ish-stoli-olchamlari).",
+        ],
+      },
+      {
+        heading: "Ofis kreslosi nega muhim va uni qanday tanlash kerak?",
+        paragraphs: [
+          "Ofis kreslosi uzoq o'tirish vaqtida bel va bo'yin holatini qo'llab-quvvatlaydi, shuning uchun u ish samaradorligiga bevosita ta'sir qiladi. Yaxshi tanlangan kreslo charchoqni kamaytiradi va xodimning e'tiborini ishda ushlab turadi. Ofis mebeli turlari ichida kreslo eng ko'p vaqt ishlatiladigan element hisoblanadi.",
+          "Kreslolar vazifasiga ko'ra uch guruhga bo'linadi. Oddiy ish kreslosi kunlik ish uchun, boshqaruv kreslosi uzoq o'tirish va uchrashuvlar uchun, yig'ilish kreslosi esa qisqa vaqtli o'tirish uchun mo'ljallangan. Har birining balandligi, orqa qismi va qo'ltiq tayanichi farq qiladi. Kreslo o'lchamlarini to'g'ri tanlash bo'yicha qo'shimcha ma'lumot: [ofis kreslosi o'lchamlari](ofis-kreslosi).",
+        ],
+      },
+      {
+        heading: "Saqlash va arxiv mebellari qanday tartib yaratadi?",
+        paragraphs: [
+          "Saqlash mebellari hujjat, papka va kichik buyumlarni tartibda saqlash uchun ishlatiladi. Ular ish joyining tozaligini ta'minlaydi va kerakli hujjatni tez topishga yordam beradi. Odatda shkaflar, javonlar va arxiv qutilari birgalikda ishlatiladi, ularning turi saqlanadigan materialga qarab tanlanadi.",
+          "Ochiq javonlar ko'p ishlatiladigan buyumlar uchun, yopiq shkaflar esa maxfiy hujjatlar uchun mos keladi. Arxiv tizimlari ko'p hajmli qog'oz hujjatlarini uzoq muddat saqlashga mo'ljallangan. Ko'plab ofislar aralash yechim tanlaydi: ochiq qism kundalik foydalanish, yopiq qism esa arxiv uchun ajratiladi.",
+        ],
+      },
+      {
+        heading: "Yig'ilish zali mebellari qanday tashkil etiladi?",
+        paragraphs: [
+          "Yig'ilish zali mebellari konferensiya stoli va uning atrofidagi stullardan tashkil topadi. Ularning asosiy vazifasi bir necha kishining birgalikda muhokama qilishi, taqdimot ko'rishi va qaror qabul qilishidir. Stol shakli ishtirokchilar soniga, stullar esa o'tirish qulayligiga qarab tanlanadi.",
+          "To'g'ri burchakli konferensiya stoli rasmiy yig'ilishlar uchun, dumaloq yoki oval stol esa teng ishtirok uchun qulay hisoblanadi. Stul soni odatda ishtirokchilar soniga qarab, taxminiy 8–16 o'rin atrofida rejalashtiriladi. Yig'ilish xonasida, shuningdek, taqdimot uskunalari va yoritish hisobga olinadi. Hongye Furniture Group tomonidan jihozlangan Hilton Tashkent loyihasida yig'ilish va ish zonalari yagona mebel tizimi bilan birlashtirilgan. Bu yondashuv xarid rejasini soddalashtiradi.",
+        ],
+      },
+      {
+        heading: "Xarid rejasi va mebel xavfsizligi",
+        paragraphs: [
+          "Xarid rejasi zona bo'yicha tuziladi: har bir guruh uchun miqdor, asosiy vazifa va joy aniqlanadi. Bu tartib buyurtmadagi xatolarni kamaytiradi va yetkazib berishni rejalashtirishni osonlashtiradi. Mebel tanlashda xavfsizlik va sifat standartlari ham hisobga olinadi.",
+          "Amaliy jihatdan reja to'rt qatorga bo'linadi: ish zonasi uchun stollar, o'tirish zonasi uchun kreslolar, saqlash zonasi uchun shkaflar va yig'ilish zonasi uchun konferensiya mebellari. Avval doimiy ish joylari hisoblanadi, so'ngra umumiy va arxiv ehtiyojlari qo'shiladi. Har bir qatorga taxminiy miqdor va asosiy vazifa yoziladi. Bu ketma-ketlik xarid ro'yxatini aniq qiladi va bir zonaning boshqasiga aralashib ketishining oldini oladi.",
+          "Mebel mahsulotlarining xavfsizligi [Yevroosiyo iqtisodiy komissiyasi](https://eec.eaeunion.org/) tomonidan qabul qilingan EAC TR CU 025/2011 texnik reglamenti bilan tartibga solinadi. Ofis mebellari uchun mustahkamlik va chidamlilik talablari [BIFMA](https://bifma.org/) standartlarida, ishlab chiqarish sifati esa [ISO 9001](https://www.iso.org/) sifat boshqaruv tizimida yoritilgan. Hongye Furniture Group 1996 yildan beri faoliyat yuritadi, taxminiy 300 000 m² ishlab chiqarish maydoniga ega, 1 000 dan ortiq loyihani amalga oshirgan va 50 dan ortiq mamlakatga yetkazgan. Ishlab chiqarish oynasi taxminiy 45–60 kun bo'lib, loyihaga qarab o'zgaradi. Byudjet va narx masalalari alohida ko'rib chiqiladi: [ofis mebeli byudjeti](ofis-mebeli-byudjeti).",
+          "Yangi ofis uchun xarid rejasi tuzayapsizmi? Hongye Furniture Group mutaxassislari bilan bog'laning va zonalar bo'yicha mebel tanlash bo'yicha yordam oling.",
+        ],
+      },
+    ],
+    tables: [
+      { afterSection: 0, headers: ["Zona", "Mebel guruhi", "Asosiy vazifa", "Ko'p uchraydigan joy"], rows: [["Ish zonasi", "Ish stollari", "Yozma ish, kompyuter, hujjat sirti", "Xodim ish joyi"], ["O'tirish zonasi", "Ofis kreslolari", "Holatni qo'llab-quvvatlash, qulay o'tirish", "Ish stoli oldi"], ["Saqlash zonasi", "Shkaflar, javonlar, arxiv", "Hujjat va buyumni tartibda saqlash", "Devor bo'yi, arxiv xonasi"], ["Yig'ilish zonasi", "Konferensiya stoli, stullar", "Jamoaviy muhokama, taqdimot", "Yig'ilish xonasi"]] },
+      { afterSection: 2, headers: ["Kreslo turi", "Asosiy qo'llanilish", "O'tirish vaqti (taxminiy)"], rows: [["Ish kreslosi", "Kunlik ish joyi", "Uzoq, taxminiy 6–8 soat"], ["Boshqaruv kreslosi", "Rahbar xonasi, uchrashuv", "Uzoq, loyihaga qarab"], ["Yig'ilish kreslosi", "Konferensiya zali", "Qisqa, taxminiy 1–2 soat"]] },
+      { afterSection: 3, headers: ["Saqlash turi", "Nima uchun ishlatiladi", "Qaysi zona uchun mos"], rows: [["Ochiq javon", "Kundalik buyum, kitob", "Ish zonasi, umumiy maydon"], ["Yopiq shkaf", "Maxfiy hujjat, papka", "Ish xonasi, rahbar xonasi"], ["Arxiv shkafi", "Ko'p hajmli hujjat", "Arxiv xonasi"]] },
+    ],
+    faqs: [
+      {
+        question: "Ofis mebelining asosiy guruhlari qaysilar?",
+        answer: "To'rt asosiy guruh mavjud: ish stollari, o'tirish mebellari, saqlash tizimlari va yig'ilish mebellari. Har biri alohida zonaga xos vazifani bajaradi. Xarid rejasini shu guruhlar bo'yicha tuzish eng qulay usul hisoblanadi.",
+      },
+      {
+        question: "Ish stoli bilan ofis kreslosini birgalikda tanlash kerakmi?",
+        answer: "Ha, ular bir ish zonasini tashkil qiladi. Stol ustki sirt va qo'l balandligini, kreslo esa o'tirish holatini ta'minlaydi. Ikkalasi mos kelganda xodim uzoq vaqt qulay ishlaydi. Aniq o'lchamlar haqida alohida materiallar mavjud.",
+      },
+      {
+        question: "Saqlash mebellari qayerda ishlatiladi?",
+        answer: "Saqlash mebellari ish xonasi, arxiv va umumiy maydonlarda ishlatiladi. Ochiq javonlar kundalik buyumlar, yopiq shkaflar maxfiy hujjatlar, arxiv tizimlari esa ko'p hajmli qog'ozlar uchun mo'ljallangan.",
+      },
+      {
+        question: "Yig'ilish xonasi uchun qanday mebel tanlash kerak?",
+        answer: "Konferensiya stoli va uning atrofidagi stullar tanlanadi. To'g'ri burchakli stol rasmiy yig'ilishlarga, oval yoki dumaloq stol teng ishtirokga mos keladi. O'rin soni ishtirokchilar soniga qarab, taxminiy 8–16 atrofida rejalashtiriladi.",
+      },
+      {
+        question: "Mebel xavfsizligini qanday tekshirish mumkin?",
+        answer: "EAC TR CU 025/2011 texnik reglamenti mebel xavfsizligini belgilaydi. Mustahkamlik uchun BIFMA, sifat boshqaruvi uchun ISO 9001 standartlariga murojaat qilinadi. Yetkazib beruvchidan ushbu talablarga muvofiqlik hujjatlarini so'rash maqsadga muvofiq.",
+      },
+    ],
+  },
+  {
     id: "ofis-mebeli-byudjeti",
     market: "uz",
     title: "Ofis mebeli byudjeti: narxga ta'sir qiluvchi omillar",

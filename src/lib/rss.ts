@@ -15,7 +15,23 @@ export function rss(lang: Lang, origin: string): string {
   const ttl = { kk: "Hymebel — Орталық Азия жиһаз нарығына арналған нұсқаулықтар", uz: "Hymebel — Markaziy Osiyo mebel bozori uchun qo'llanmalar", en: "Hymebel — Furniture procurement guides for Central Asia" }[lang];
   const self = `${origin}/rss-${lang}.xml`;
 
-  const items = posts
+  const marketItems = marketPostsFor(lang).map((p) => {
+    const url = `${origin}/${lang}/blog/${p.id}/`;
+    const body = [p.definition, ...p.sections.flatMap((s) => s.paragraphs)].join(" ");
+    return [
+      "    <item>",
+      `      <title>${esc(p.title)}</title>`,
+      `      <link>${url}</link>`,
+      `      <guid isPermaLink="true">${url}</guid>`,
+      `      <pubDate>${new Date(p.date + "T08:00:00Z").toUTCString()}</pubDate>`,
+      `      <category>${esc(p.tag)}</category>`,
+      `      <description><![CDATA[${p.excerpt}]]></description>`,
+      `      <content:encoded><![CDATA[${body}]]></content:encoded>`,
+      "    </item>",
+    ].join("\n");
+  });
+  const archiveItems = posts
+    .filter((p) => !marketPostsFor(lang).some((mp) => mp.id === p.id))
     .map((p) => {
       const url = `${origin}/${lang}/blog/${p.id}/`;
       const body = [p.definition[lang], ...p.sections.flatMap((s) => s.paras[lang])].join(" ");
@@ -30,8 +46,8 @@ export function rss(lang: Lang, origin: string): string {
         `      <content:encoded><![CDATA[${body}]]></content:encoded>`,
         "    </item>",
       ].join("\n");
-    })
-    .join("\n");
+    });
+  const items = [...marketItems, ...archiveItems].join("\n");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">

@@ -9,6 +9,38 @@ export type MarketFigure = {
 };
 
 export const marketPostFigures: Record<string, MarketFigure[]> = {
+  "konferentsiya-stoli-olchamlari": [
+    {
+      src: "/images/blog/konferentsiya-stoli-olchamlari/fig2.webp",
+      afterSection: 0,
+      alt: "Floor plan of a meeting room: long table, chairs around it and free aisles at both ends",
+      caption: "Fig 2. Rejada stol atrofidagi yo'laklar ko'rinadi: stullar surilishi uchun qo'shimcha joy hisobga olinadi.",
+    },
+    {
+      src: "/images/blog/konferentsiya-stoli-olchamlari/fig3.webp",
+      afterSection: 1,
+      alt: "Small meeting room with a rectangular table and chairs arranged around it",
+      caption: "Fig 3. 6–8 kishilik xonada 240–280 cm uzunlikdagi stol bosh va yon yo'laklarni saqlaydi.",
+    },
+    {
+      src: "/images/blog/konferentsiya-stoli-olchamlari/fig4.webp",
+      afterSection: 2,
+      alt: "Corner of a conference table: rounded edge, cable port and metal leg frame",
+      caption: "Fig 4. Yumaloq uch yo'lakdan o'tayotganlar uchun xavfsiz, kabel o'tkazgichi esa stol usti jihozlarini tartibga soladi.",
+    },
+    {
+      src: "/images/blog/konferentsiya-stoli-olchamlari/fig5.webp",
+      afterSection: 3,
+      alt: "Meeting room with a long conference table, chairs and cable ports in use",
+      caption: "Fig 5. Stullar bir tekis joylashganda har bir ishtirokchiga 60–75 cm oraliq to'g'ri keladi.",
+    },
+    {
+      src: "/images/blog/konferentsiya-stoli-olchamlari/fig6.webp",
+      afterSection: 4,
+      alt: "Bright meeting room with a long wooden conference table and chairs around it",
+      caption: "Fig 6. Yog'och stol atrofida 8–10 o'rin joylashadi; sig'im stol uzunligi va yo'lak kengligiga bog'liq.",
+    },
+  ],
   "ofis-mebeli-turlari": [
     {
       src: "/images/blog/ofis-mebeli-turlari/fig2.webp",

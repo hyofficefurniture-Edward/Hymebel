@@ -50,6 +50,108 @@ export interface MarketPost {
  */
 export const marketPosts: MarketPost[] = [
   {
+    id: "konferentsiya-stoli-olchamlari",
+    market: "uz",
+    title: "Konferentsiya stoli: o'lchamlari, joylashuvi va sig'imi",
+    tag: "Ofis",
+    excerpt: "Konferentsiya stoli o'lchamlari: uzunlik, chuqurlik va balandlikni xona kattaligi, ishtirokchilar soni va yo'lak kengligiga moslab tanlash bo'yicha qo'llanma.",
+    date: "2026-12-17",
+    readingMin: 8,
+    image: "/images/blog/konferentsiya-stoli-olchamlari/hero.webp",
+    imageAlt: "Konferensiya zali: uzun to'g'ri burchakli stol va oq stullar",
+    definition: "Konferentsiya stoli o'lchamini tanlash xona kattaligi, ishtirokchilar soni va yo'lak kengligidan kelib chiqadi. Uzunlik, chuqurlik va balandlikni avval hisoblab, so'ngra shakl va materialni tanlash kerak. Ushbu maqolada uch asosiy o'lcham, ularning xona bilan bog'liqligi, yo'lak kengligi va sig'imni hisoblash tartibi ko'rib chiqiladi.",
+    takeaways: ["Konferentsiya stoli uzunligi ishtirokchilar soniga qarab tanlanadi: bir kishiga stol bo'ylab taxminan 60–75 cm joy hisobga olinadi.", "Stol chuqurligi odatda 110–140 cm oraliqda bo'ladi; chuqurroq stol ikki tomondan ekran va hujjat joylashuvi uchun qulay.", "Stol balandligi deyarli barcha ofis stollari bilan bir xil: taxminiy 72–76 cm.", "Xonada stol atrofida kamida 90–120 cm bo'sh yo'lak qoldirilsa, stullar surilib, odamlar bemalol o'tadi.", "Sig'im 10–12 kishidan oshsa, oval yoki modul shaklga o'tish qulayroq bo'ladi.", "Kabel, quvvat rozetkasi va ekran joylashuvi stol tanlashda oldindan ko'zda tutilishi kerak."],
+    sections: [
+      {
+        heading: "Konferentsiya stoli qanday o'lchamlarga ega bo'ladi?",
+        paragraphs: ["Konferentsiya stoli uchta asosiy o'lcham bilan belgilanadi: uzunlik, chuqurlik va balandlik. Uzunlik sig'imni, chuqurlik ikki tomonning qulayligini belgilaydi. Balandlik ofis stollari kabi taxminiy 72–76 cm bo'ladi, shunda stul va stol bir-biriga mos tushadi.", "Uzunlikni hisoblashda har bir ishtirokchiga stol bo'ylab taxminan 60–75 cm joy beriladi. Bu oraliq yozma ishlash, noutbuk va hujjatlar uchun yetarli. Yig'ilishda ko'p hujjat ko'riladigan bo'lsa, oraliqni 75 cm ga yaqinlashtirish maqsadga muvofiq. Chuqurlik odatda 110–140 cm oraliqda tanlanadi: 110 cm bir tomonlama ishlashga, 120–140 cm ikki tomondan noutbuk va qog'ozlarni qulay joylashtirishga mos keladi. Stolning chetlari yumaloqlangan bo'lsa, yo'lakdan o'tayotgan odamlar uchun xavfsizroq bo'ladi.", "Konferentsiya stoli o'lchamlari bo'yicha qo'shimcha ma'lumotni [ish stoli o'lchamlari](ish-stoli-olchamlari) materialida ham topish mumkin: balandlik va ish yuzasi qoidalari u yerda batafsil yoritilgan."],
+      },
+      {
+        heading: "Xona o'lchamiga ko'ra stol uzunligini qanday tanlash kerak?",
+        paragraphs: ["Stol uzunligi xona o'qlaridan boshlanadi: xonaning kengligi va uzunligidan yo'laklar uchun joy ajratiladi, qolgan qismga stol joylashadi. Masalan, kengligi 4 m bo'lgan xonada ikki yon tomondan 1 m yo'lak qoldirilsa, stolning eni taxminiy 2 m bo'ladi. Uzunlik esa devorlar oralig'idan bosh va yon yo'laklar chegirilgandan keyin qolgan masofaga teng bo'ladi. Tor va uzun xonada stolni xona o'qi bo'ylab, keng xonada esa ko'ndalang joylashtirish yo'laklarni teng taqsimlaydi.", "Amalda ko'p qo'llaniladigan yig'ilish xonalari uchun quyidagi jadval yo'naltiruvchi hisoblanadi:", "Bu qiymatlar taxminiy yo'naltiruvchi bo'lib, xona shakli, eshik va deraza joylashuviga qarab o'zgaradi. Stol uzunligini reja ustida tekshirib, keyin buyurtma berish tavsiya etiladi. Eshik oldidagi yo'lak kamida 100 cm bo'lishi kerak, aks holda kirish qismi torayib qoladi."],
+      },
+      {
+        heading: "Stol atrofida qanday yo'lak va joy qoldirish kerak?",
+        paragraphs: ["Stol atrofida kamida 90–120 cm bo'sh yo'lak qoldirilishi kerak: bu stulni surib, o'tirish va turish uchun yetarli. Xonada prezentatsiya ekrani bo'lsa, ekran qarshisidagi yo'lak 120–150 cm gacha kengaytiriladi, bu masofa ekranni ko'rish burchagini ham yaxshilaydi.", "Yo'lakni hisoblashda faqat stol o'lchamiga qarash xato bo'ladi: stulning orqaga surilishi uchun qo'shimcha 30–40 cm kerak bo'ladi. Shuning uchun stol chetidan devorgacha bo'lgan masofa odatda 90 cm dan kam bo'lmasligi maqsadga muvofiq. Ikki qatorli yoki modul stolli xonalarda qatorlar orasidagi yo'lak ham kamida 100–120 cm bo'lishi kerak, aks holda orqada o'tirganlar oldinga surilib o'tishga majbur bo'ladi."],
+      },
+      {
+        heading: "Nega stol shakli va o'rindiq soni muhim?",
+        paragraphs: ["Stol shakli sig'im va muloqotga ta'sir qiladi: to'g'ri burchakli stol rasmiy yig'ilishlar uchun, oval yoki dumaloq stol esa teng ishtirok uchun qulay. O'rindiq soni odatda stol uzunligini 60–75 cm ga bo'lish yo'li bilan aniqlanadi, ammo bosh va oxirgi uchlariga ham joy qoldirish kerak.", "Modul stollar katta xonalarda moslashuvchanlik beradi: ikki stolni birlashtirib burchak yoki U shakl hosil qilish mumkin. Bu variant ko'p ishtirokchili yig'ilishlarda qo'l keladi. O'rin soni va shakl bo'yicha umumiy tasnif [ofis mebeli turlari](ofis-mebeli-turlari) materialida keltirilgan."],
+      },
+      {
+        heading: "Konferentsiya stoli uchun byudjet va texnik talablar",
+        paragraphs: ["Konferentsiya stoli tanlanganda byudjet, kabel rozetkalari va yetkazib berish muddati ham hisobga olinadi. Kabel o'tkazgichlari va quvvat rozetkalari stol usti va osti qismida oldindan ko'zda tutilishi kerak. Har bir o'rin uchun bitta quvvat va bitta ma'lumot rozetkasini rejalashtirish amaliyotda ko'p uchraydi, bu video-konferensiya uskunalarini ulashni osonlashtiradi. Byudjetni rejalashtirish bo'yicha umumiy yondashuv [ofis mebeli byudjeti](ofis-mebeli-byudjeti) materialida berilgan.", "Mustahkamlik va xavfsizlik talablari bo'yicha [BIFMA](https://www.bifma.org/) standartlariga, stol o'lchamlari va sinov usullari bo'yicha [CEN](https://www.cencenelec.eu/) tomonidan nashr etilgan EN 16121 va EN 16139 standartlariga murojaat qilinadi. Stol yuzasi odatda melamin, shpon yoki HPL qatlami bilan qoplanadi; tanlov xona maqsadi va tozalash tartibiga bog'liq. Hongye Furniture Group 1996 yildan beri faoliyat yuritadi, taxminiy 300 000 m² ishlab chiqarish maydoniga ega, 1 000 dan ortiq loyihani amalga oshirgan va 50 dan ortiq mamlakatga yetkazgan. Ishlab chiqarish oynasi taxminiy 45–60 kun bo'lib, loyihaga qarab o'zgaradi.", "Konferentsiya zali uchun stol tanlashda xona rejasi va ishtirokchilar ro'yxatini yuboring — Hongye Furniture Group mutaxassislari o'lcham, shakl va sig'im bo'yicha mos variantni tavsiya qiladi."],
+      },
+    ],
+    tables: [
+      {
+        afterSection: 0,
+        headers: ["O'lcham", "Odatiy oraliq", "Nimani belgilaydi"],
+        rows: [
+          ["Uzunlik", "Har bir kishiga 60–75 cm", "O'rindiq soni va sig'im"],
+          ["Chuqurlik", "110–140 cm", "Ikki tomon qulayligi va ekran masofasi"],
+          ["Balandlik", "72–76 cm", "Stul bilan mosligi"],
+          ["Yon yo'lak", "90–120 cm", "Stullar surilishi va odamlar o'tishi"],
+          ["Bosh yo'lak", "120–150 cm", "Prezentatsiya va ekran hududi"],
+        ],
+      },
+      {
+        afterSection: 1,
+        headers: ["Xona kattaligi", "Tavsiya etilgan stol", "Taxminiy sig'im"],
+        rows: [
+          ["12–15 m²", "180×90 cm yoki 160×100 cm", "4–6 kishi"],
+          ["16–22 m²", "240×110 cm", "6–8 kishi"],
+          ["24–30 m²", "300×120 cm", "8–10 kishi"],
+          ["32–40 m²", "360×130 cm yoki oval", "10–12 kishi"],
+          ["45 m² dan katta", "Modul stollar yoki ikki stol", "12 kishidan ko'p"],
+        ],
+      },
+      {
+        afterSection: 2,
+        headers: ["Joylashuv", "Tavsiya etilgan kenglik", "Nima uchun"],
+        rows: [
+          ["Stol chetidan devorgacha", "90–120 cm", "Stulni surish va o'tish"],
+          ["Ekran qarshisidagi yo'lak", "120–150 cm", "Ko'rish burchagi va prezentatsiya"],
+          ["Eshik oldidagi yo'lak", "100 cm dan kam emas", "Kirish va chiqish qulayligi"],
+          ["Ikki qator stol orasida", "100–120 cm", "Orqada o'tirganlar uchun o'tish"],
+          ["Bosh tomondagi joy", "120–150 cm", "Boshliq o'rindig'i va ekran"],
+        ],
+      },
+      {
+        afterSection: 3,
+        headers: ["Shakl", "Qulay holat", "Sig'imga ta'siri", "E'tibor berish kerak"],
+        rows: [
+          ["To'g'ri burchakli", "Rasmiy yig'ilish, komissiya", "Har ikki tomondan bir xil joy", "Burchaklar yumaloq bo'lsa yaxshi"],
+          ["Oval", "Teng muloqot, taqdimot", "Uchlarida joy tejaladi", "Xona uzunligi yetarli bo'lishi kerak"],
+          ["Dumaloq", "Kichik guruh suhbati", "4–6 kishiga mos", "Katta guruhga sig'imi yetmaydi"],
+          ["Modul", "Ko'p ishtirokchili yig'ilish", "Kerak bo'lganda birlashtiriladi", "Kabel va rozetkalar oldindan rejalashtiriladi"],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Konferentsiya stolining balandligi qanday bo'lishi kerak?",
+        answer: "Balandlik odatda 72–76 cm oraliqda bo'ladi, bu ofis stollari uchun umumiy me'yor. Stol va stul balandligi bir-biriga mos bo'lishi kerak, aks holda uzoq o'tirishda qo'l va yelka charchaydi.",
+      },
+      {
+        question: "Bir kishiga qancha stol joyi hisoblanadi?",
+        answer: "Stol bo'ylab har bir ishtirokchiga taxminiy 60–75 cm joy ajratiladi. Hujjatlar ko'p bo'lsa, 75 cm ga yaqinlashtirish qulay. O'rindiq soni shu oraliqni stol uzunligiga bo'lish orqali topiladi.",
+      },
+      {
+        question: "8 kishilik yig'ilish uchun qanday stol kerak?",
+        answer: "Uzunligi taxminiy 240–300 cm, chuqurligi 110–120 cm bo'lgan to'g'ri burchakli stol qulay. Xona kengligi kamida 3.5–4 m bo'lsa, ikki yon tomondan yo'lak saqlanadi.",
+      },
+      {
+        question: "Oval stolmi yoki to'g'ri burchakli stolmi?",
+        answer: "Rasmiy yig'ilishlar uchun to'g'ri burchakli stol mos keladi. Oval yoki dumaloq stol ishtirokchilar teng muloqot qilishi kerak bo'lganda qulay. Ko'p ishtirokchili xonalarda modul stollar moslashuvchanlik beradi.",
+      },
+      {
+        question: "Stol atrofida qancha bo'sh joy qoldirish kerak?",
+        answer: "Stol chetidan devorgacha kamida 90–120 cm bo'sh yo'lak qoldiriladi. Prezentatsiya ekrani qarshisida bu masofa 120–150 cm gacha kengaytiriladi. Eshik oldidagi yo'lak esa kamida 100 cm bo'lgani ma'qul.",
+      },
+    ],
+  },
+  {
     id: "ofis-mebeli-turlari",
     market: "uz",
     title: "Ofis mebeli: turlari, qo'llanilishi va tanlash asoslari",

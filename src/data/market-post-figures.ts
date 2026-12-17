@@ -31,7 +31,7 @@ export const marketPostFigures: Record<string, MarketFigure[]> = {
     {
       src: "/images/blog/konferentsiya-stoli-olchamlari/fig5.webp",
       afterSection: 3,
-      alt: "Meeting room with a long conference table, chairs and cable ports in use",
+      alt: "Long wooden meeting table with grey mesh chairs evenly spaced in a bright room with a slatted wood wall",
       caption: "Fig 5. Stullar bir tekis joylashganda har bir ishtirokchiga 60–75 cm oraliq to'g'ri keladi.",
     },
     {

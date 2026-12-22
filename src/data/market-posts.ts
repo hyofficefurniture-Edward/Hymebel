@@ -50,6 +50,95 @@ export interface MarketPost {
  */
 export const marketPosts: MarketPost[] = [
   {
+    id: "ofis-mebeliga-texnik-xizmat",
+    market: "uz",
+    title: "Ofis mebeliga texnik xizmat ko'rsatish: tozalash va muddat",
+    tag: "Ofis",
+    excerpt: "Ofis mebeliga texnik xizmat ko'rsatish rejasini tuzing: tozalash chastotalari, mexanizmlarni tekshirish va ta'mirlash yoki almashtirish mezonlarini belgilang.",
+    date: "2026-12-22",
+    readingMin: 8,
+    image: "/images/blog/ofis-mebeliga-texnik-xizmat/hero.webp",
+    imageAlt: "Ochiq rejali ofis: laminat yuzali ish stollari, mato qoplamali kreslolar va orqada shisha bilan ajratilgan alohida xona",
+    definition: "Ofis mebeliga texnik xizmat ko'rsatishning asosiy maqsadi — buyumlarning xavfsizligi va funksiyasini saqlab, ularning amaldagi xizmat muddatini uzaytirishdir. Tozalash, oldini olish tekshiruvi va zarur bo'lganda almashtirish yoki ta'mirlash bitta rejaga birlashtirilishi kerak. Quyida materiallar, ishlash intensivligi va aniqlangan buzilishlarga qarab qaror qabul qilish tartibi keltirilgan.",
+    takeaways: ["Tozalash rejasini material turiga qarab tuzing: laminat, metal, yog'och va mato bir xil vositalarni talab qilmaydi.", "Kunlik quruq tozalash va davriy nam tozalashni ajrating; suvni sirtda qoldirmang.", "Mexanizmlarni alohida tekshiring: g'ildirak, qulf, qo'l poyasi va tortma qo'shichisi ishlash tartibini saqlashi kerak.", "Almashtirish qarorini kosmetik nuqson emas, balki xavfsizlik yoki funksiya buzilishiga qarab qabul qiling.", "Parvarish jurnali har bir buyum uchun yagona tekshiruv tarixini yuritishga yordam beradi.", "Mahsulot tavsiflarini ofis mebeli turlari materialida, kreslo komponentlarini esa ofis kreslosi materialida ko'rishingiz mumkin."],
+    sections: [
+      {
+        heading: "Mebel turi va materialiga qarab tozalash qanday rejalashtiriladi?",
+        paragraphs: ["Tozalash rejasi avval materialni aniqlashdan boshlanadi: sirt qoplanishi, asosiy material va ishlatiladigan yuvish vositalari mebel pasportida ko'rsatilishi kerak. Keyin kunlik yoki haftalik quruq tozalash bilan davriy nam tozalash ajratiladi. Ko'p ishlatiladigan joylarda reja zichroq bo'ladi, lekin har bir qo'shimcha tozalash sirtga zarar etkazmaydigan usulda bajariladi.", "Kunlik parvarishda chang yumshoq, toza mato yoki mos vosita bilan yig'iladi. Qattiq cho'tka va abraziv tozalash vositalaridan voz kechish kerak, chunki ular qoplama yoki metallni chizilishi mumkin. Nam tozalashdan keyin sirt quruq mato bilan arttiriladi; suv tomchilari qo'shma joylarga kirib, keyinchalik shishish yoki korroziyaga sabab bo'lishi mumkin.", "Qo'shimcha yordam uchun [BIFMA standartlari tavsifi](https://www.bifma.org/page/StandardsShortDesc?) ofis mebeli komponentlarining ishlash muddatini baholashda qo'llaniladigan sinov yondashuvlarini tushuntiradi. Bu sinovlar parvarish chastotasini bevosita belgilamaydi, ammo nima tekshirilishi kerakligini tushunishga yordam beradi."],
+      },
+      {
+        heading: "Mexanizmlarni tekshirish qanchalik tez-tez va qanday tartibda bajariladi?",
+        paragraphs: ["Mexanizmlarni tekshirish kunlik foydalanish davomidagi shovqin, qotib qolish yoki notekis harakatdan so'ng darhol, qolgan hollarda esa rejadagi oldini olish tekshiruvida bajariladi. Tekshiruv avval harakatni kuzatishdan boshlanadi: kreslo aylanishi, g'ildiraklarning yurishi, tortmaning ochilishi va qulflarning ishlashi bo'yicha to'xtalgan joylar qayd etiladi. So'ng faqat buzilgan elementga e'tibor qaratiladi.", "Har bir tekshiruvda buyum raqami, sana, topilgan holat va bajarilgan chora yoziladi. Shoshilinch holatlar alohida belgilanadi: poydevor yoki tayanch siljishi, qulf ishlamasa yoki stol ustiga qo'yilgan yuk xavfsiz saqlanmasa, buyum foydalanishdan chiqariladi. Quyidagi jadval bir xil mebel turi uchun tekshiruv qamrovini belgilaydi.", "Tekshiruv paytida kreslo burilishi, orqa suyanishi va balandlik sozlanishi kuzatiladi. Agar xavfsizlik uchun muhim harakat qotib qolsa, buyum servisga yoki almashtirishga yo'naltiriladi. Stol qo'llari va qo'shimchalari bo'yicha siljish, bo'shliq hamda mustahkamlik tekshiriladi; asosiy tayanch barqaror turmasa, buyum foydalanishdan chiqariladi. Tortma va qulf to'xtovsiz ochilishi, yuki tushib qolish xavfi tufayli tekshiriladi. Shkaf poydevori devorga mustahkamligi va qiyoz belgilari bo'yicha baholanadi; kabinet qulatilish xavfi bo'lsa, darhol joyida mustahkamlash choralari ko'riladi.", "Ofis kreslolarining xavfsizligi va mustahkamligi bo'yicha [EN 1335-2 talablari](https://standards.cencenelec.eu/ords/f?cs=12E7DBA0C6F341D9217FA69103C01A6FC&p=205:110:::::FSP_PROJECT,FSP_LANG_ID:81058,25) sinovning muhim yo'nalishlarini ko'rsatadi. Amaldagi mahsulotga texnik xizmat ko'rsatishda standart qiymatlarini o'z-o'zidan yangi sinov natijasi deb qabul qilib bo'lmaydi; haqiqiy holat alohida tekshiriladi."],
+      },
+      {
+        heading: "Mebelni ta'mirlash yoki almashtirish qanday hal qilinadi?",
+        paragraphs: ["Ta'mirlash yoki almashtirish qarori avval xavfsizlikka, keyin funksiyaga va eng oxirida tashqi ko'rinishga qarab qabul qilinadi. Xavfsizlikka ta'sir qiladigan yoki asosiy funksiyani bajarishni imkonsiz qiladigan buzilishlar bo'lsa, buyumni foydalanishdan chiqarish kerak. Agar muammo mahalliy komponentda bo'lsa va uni xavfsiz almashtirish imkoni bo'lsa, ta'mirlash varianti ko'riladi.", "Kichik yuzaki chizilma yoki qoplama rangi o'zgarmasi funksiyaga xalaqit bermasa, u alohida kosmetik yozuv bo'ladi. Ammo metallda chayqalish, poydevor siljishi, karkasdagi yoriq yoki qulflangan tortmaning o'z-o'zidan ochilishi kabi belgilar almashtirish talabini baholashga sabab bo'ladi. Qaror oldidan ehtiyot qismlarning mavjudligi va ta'mirlash imkoniyati tekshiriladi.", "Mebelga texnik xizmat ko'rsatish jarayonida yozishmalar va qarorlar tarixi sifat to'plami bo'yicha [ISO 9001:2026](https://www.iso.org/standard/9001) bilan moslashtirilishi mumkin. ISO talabi almashtirish muddatini belgilamaydi, ammo kim, qachay va qanday asosda qaror qabul qilganini qayd etishga yordam beradi."],
+      },
+      {
+        heading: "Xizmat muddatini uzaytirish uchun parvarish rejasiga nimalar kiradi?",
+        paragraphs: ["Parvarish rejasi har bir mebel turi uchun mas'ul shaxs, tekshiruv qamrovi, foydalaniladigan vositalar va buzilishlar uchun qabul qilinadigan choralarni o'z ichiga oladi. Reja ishlatish sharoitiga moslashtiriladi: ochiq ofis, yopiq kabinet va ko'p uchraydigan yig'ilish xonasi bir xil ravishda xizmat ko'rsatilmaydi. Shuningdek, yangi buyumlarning holati kiritish paytida qayd etilib, keyingi tekshiruvlar uchun boshlang'ich nuqta bo'lishi kerak.", "Rejani boshqarish uchun quyidagi qamrov yetarli bo'ladi. Jadval qiymatlari loyiha sharoitiga qarab moslashtiriladi va mahsulot hujjatlaridagi aniq ko'rsatmalar ustunlik qiladi.", "Bu tartib tozalash va almashtirish orasidagi chegarani aniq saqlaydi. Har bir yangi buzilish avvalgi yozuv bilan solishtirilganda, muammo takrorlanayotgani yoki alohida hodisa ekani ko'rinadi. Natijada butun mebel to'plamini sababsiz almashtirish o'rniga aniq komponent yoki buyum bo'yicha qaror qabul qilinadi."],
+      },
+      {
+        heading: "Parvarosh rejangizni muvofiqlashtiring",
+        paragraphs: ["Mebel ro'yxatingiz va aniqlangan buzilishlar asosida Hongye Furniture Group ga murojaat qiling. Material va mahsulot kodlarini ko'rsating — tekshiruv qamrovi va almashtiriladigan komponentlar bo'yicha mos yondashuvni aniqlashga yordam beradi."],
+      },
+    ],
+    tables: [
+      {
+        afterSection: 0,
+        headers: ["Ofis mebeli qismi", "Material yoki qoplama", "Tozalash usuli", "Asosiy oldini olish choralari"],
+        rows: [
+          ["Stol va yuzalar", "Laminat yoki qoplangan panel", "Yumshoq mato, mo'l sut emligi", "Suv qoldirmaslik, cho'tqadan foydalanmaslik"],
+          ["Ramalar va tayanchlar", "Metall yoki yalitlangan metal", "Nam matodan keyin quruq arttirish", "Korroziya belgilarini davriy tekshirish"],
+          ["Shkaflar va tortmalar", "Yog'och asosli panel", "Materialga mos yumshoq vosita", "Namlikni darhol olib tashlash"],
+          ["Kreslo va o'tirish qismi", "Mato yoki qoplama", "Maxsus qoplama yuvish yo'riqnomasiga rioya qilish", "Ichki penani suv bilan to'ldirmaslik"],
+        ],
+      },
+      {
+        afterSection: 2,
+        headers: ["Aniqlangan holat", "Xavfsizlikka ta'siri", "Funksiyaga ta'siri", "Tavsiya etiladigan qaror"],
+        rows: [
+          ["Yuzaki chiziq", "Cheklangan", "Sezilmaydi", "Kosmetik yozuv, kerak bo'lsa qoplama ta'miri"],
+          ["G'ildiraka yoki qo'l poyasi aylanishi buzilgan", "Muhim bo'lishi mumkin", "Harakat cheklangan", "Xavfsiz almashtirish yoki buyumni chiqarish"],
+          ["Asosiy karkas yoriqli yoki poydevor siljigan", "Yuqori", "Yuki mustahkam saqlanmaydi", "Foydalanishni to'xtatish, almashtirish"],
+          ["Qoplama ajralib, asosiy material ochilgan", "Mahalliy xavf bo'lishi mumkin", "Holatga qarab", "Ta'mirlash imkonini baholash"],
+        ],
+      },
+      {
+        afterSection: 3,
+        headers: ["Parvarish rejasi bandi", "Qamrov", "Mas'ul tomon", "Natija hujjati"],
+        rows: [
+          ["Kunlik tozalash", "Yuzalar va yerga tushgan chang", "Ofis xizmati yoki navbatchi xodim", "Bajarilganligi belgisi"],
+          ["Davriy tekshiruv", "Mexanizmlar, qo'llar, qulf va poydevor", "Mas'ul xodim yoki servis", "Tekshiruv yozuvi"],
+          ["Buzilish bo'yicha qaror", "Xavfsizlik, funksiya va ehtiyot qism mavjudligi", "Ofis ma'muri va servis", "Ta'mirlash yoki almashtirish qarori"],
+          ["Rejani yangilash", "Sharoit o'zgarishi va takrorlanadigan nosozliklar", "Ofis ma'muri", "Yangilangan parvarosh rejasi"],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Ofis mebelini har kuni tozalash kerakmi?",
+        answer: "Har kuni quruq tozalash ko'p ishlatiladigan yuzalar uchun amaliy boshlang'ich nuqta hisoblanadi. Bunda laminat yoki metal yuzadagi chang yig'iladi, suv ishlatilmaydi. Nam tozalash materialga qaraganda davriy bajariladi. Agar yerga suyuqlik tushsa, uni darhol yig'ish va sirtni quruqlash kerak; bu qoidalar butun ofis uchun bitta rejaga kiritiladi.",
+      },
+      {
+        question: "Kreslo mexanizmini qanday tekshirish mumkin?",
+        answer: "Avval kresloni oddiy ish holatida aylantiring, orqa suyanishini va balandlik sozlanishini tekshiring. Keyin g'ildiraklarning sirg'alishini va poydevorning mustahkamligini kuzating. Shovqin, qotib qolish yoki siljish bo'lsa, buyumni xavfsiz joyga chiqarib, servis tekshiruvini rejalashtirish lozim. Xavfsizlikka ta'sir qiladigan holatda foydalanishni davom ettirmaslik kerak.",
+      },
+      {
+        question: "Tortma qulfi ishlamasa nima qilish kerak?",
+        answer: "Tortmani ochiq holda qoldirmang va ichidagi hujjatlar yoki buyumlarni boshqa xavfsiz joyga ko'chiring. Qulf mahalliy komponent bo'lsa, uning mos almashtirish imkoniyati tekshiriladi. Tortmaning o'zi qotib qolgan, yo'riqli siljigan yoki tushib qolish xavfi bo'lsa, almashtirish masalasi ko'riladi. Qaror va bajarilgan ish parvarosh jurnalida qayd etiladi.",
+      },
+      {
+        question: "Yuzaki qoplama esaganini darhol almashtirish shartmi?",
+        answer: "Yo'q. Faqat tashqi ko'rinish buzilgan bo'lsa va asosiy yuza mustahkam, funksiya saqlangan bo'lsa, bu kosmetik nuqson sifatida qayd etilishi mumkin. Ammo qoplama ostidagi asosiy material ochilgan, yuzadan buyum yukini xavfsiz ushlash ta'sirlangan yoki yorilish kengayayotgan bo'lsa, ta'mirlash imkoniyati baholanadi. Almashtirish mezoni funksiya va xavfsizlik holatiga qarab belgilanadi.",
+      },
+      {
+        question: "Mebelga texnik xizmat ko'rsatish rejasini kim boshqaradi?",
+        answer: "Rejani ofis ma'muri mas'ul deb belgilaydi, kunlik tozalashni ofis xizmati bajaradi, mexanizmlar bo'yicha chuqurroq tekshiruvni mas'ul xodim yoki servis olib boradi. Har bir buyum uchun yozuvlar yuritilishi kerak. Yangi buzilish aniqlanganda, xavfsizlik talablariga qarab foydalanishni to'xtatish yoki ta'mirlash uchun navbatga qo'yish bo'yicha qaror bir xil mas'ul shaxs tomonidan qabul qilinadi.",
+      },
+    ],
+  },
+  {
     id: "konferentsiya-stoli-olchamlari",
     market: "uz",
     title: "Konferentsiya stoli: o'lchamlari, joylashuvi va sig'imi",

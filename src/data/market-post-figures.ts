@@ -9,6 +9,38 @@ export type MarketFigure = {
 };
 
 export const marketPostFigures: Record<string, MarketFigure[]> = {
+  "ofis-mebeliga-texnik-xizmat": [
+    {
+      src: "/images/blog/ofis-mebeliga-texnik-xizmat/fig2.webp",
+      afterSection: 0,
+      alt: "Ochiq ofisda ekranli ish stollari klasteri: kulrang-yashil panellar, noutbuklar va kulrang kreslolar",
+      caption: "Fig 2. Ochiq ofisda qoplangan yuza, metall karkas va mato qoplamali kreslolar bir maydonda turadi: tozalash vositalari material turiga qarab ajratiladi.",
+    },
+    {
+      src: "/images/blog/ofis-mebeliga-texnik-xizmat/fig3.webp",
+      afterSection: 1,
+      alt: "Kreslo mexanizmi pastdan yaqindan: g'ildiraklar, gazlift ustuni, balandlik dastagi va qo'l tayanchlari",
+      caption: "Fig 3. Mexanizmlarni tekshirish ketma-ketligi: kreslo harakati, g'ildiraka yurishi va stol qo'llarining mustahkamligi baholanadi.",
+    },
+    {
+      src: "/images/blog/ofis-mebeliga-texnik-xizmat/fig4.webp",
+      afterSection: 2,
+      alt: "Boshqaruv xonasi: yog'och ustki qismli stol, kulrang tumba va mato qoplamali kreslolar, orqada ko'k panelli devor",
+      caption: "Fig 4. Qaror mezoni: karkas va poydevordagi buzilish almashtirishga, alohida komponent va yuzaki nuqson esa ta'mirlashga yo'naltiriladi.",
+    },
+    {
+      src: "/images/blog/ofis-mebeliga-texnik-xizmat/fig5.webp",
+      afterSection: 3,
+      alt: "Xodim yog'och ustki qismli stol yonida turib qog'oz varaqlarga yozmoqda, yonida qora kreslo",
+      caption: "Fig 5. Parvarosh rejasi mebel raqami, tekshiruv sanasi va bajarilgan chora bo'yicha yuritiladi.",
+    },
+    {
+      src: "/images/blog/ofis-mebeliga-texnik-xizmat/fig6.webp",
+      afterSection: 4,
+      alt: "Xodim stol ustidagi planshetga yozmoqda; yonida to'r chizma, shtrix-kodli yorliqlar va oq kabellar",
+      caption: "Fig 6. So'rov tayyorlash: mebel ro'yxati, material va komponent kodlari tekshiruv qamrovini aniqlash uchun birga yuboriladi.",
+    },
+  ],
   "konferentsiya-stoli-olchamlari": [
     {
       src: "/images/blog/konferentsiya-stoli-olchamlari/fig2.webp",

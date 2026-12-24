@@ -9,6 +9,38 @@ export type MarketFigure = {
 };
 
 export const marketPostFigures: Record<string, MarketFigure[]> = {
+  "ofis-mebelini-yangilash": [
+    {
+      src: "/images/blog/ofis-mebelini-yangilash/fig2.webp",
+      afterSection: 0,
+      alt: "Keng derazali ochiq ofis: och jigarrang va to'q kulrang saqlash katakchali ikki qator ish stollari, qora to'rli kreslolar va moviy ustun",
+      caption: "Fig 2. Inventarizatsiya zonalar bo'yicha yuritiladi: ish joylari, saqlash katakchalari va o'tirish qismlari alohida qayd etiladi.",
+    },
+    {
+      src: "/images/blog/ofis-mebelini-yangilash/fig3.webp",
+      afterSection: 1,
+      alt: "Oq ko'ylakli xodim qog'oz ro'yxat va qalam bilan qator qator joylashgan och jigarrang hamda to'q kulrang ish stollari orasida turibdi",
+      caption: "Fig 3. Ustuvorlikni belgilash buyum bo'yicha holat yozuviga tayanadi: xavfsizlik va asosiy funksiya birinchi navbatda tekshiriladi.",
+    },
+    {
+      src: "/images/blog/ofis-mebelini-yangilash/fig4.webp",
+      afterSection: 2,
+      alt: "Yorug' ofisda ikki guruh juft ish stoli: och jigarrang ustki qism, to'q kulrang saqlash bo'limi, mato to'siqlar va qora to'rli kreslolar",
+      caption: "Fig 4. Bosqichlar ketma-ketligi: har bir qadamning yakun hujjati keyingi bosqich uchun boshlang'ich ma'lumot bo'ladi.",
+    },
+    {
+      src: "/images/blog/ofis-mebelini-yangilash/fig5.webp",
+      afterSection: 3,
+      alt: "Mebel ko'rgazma zalida oq ustkisli, qora karkasli ish stollari va yorliqlari osilgan g'ildirakli to'rli kreslolar; orqada odamlar silueti",
+      caption: "Fig 5. Yangi buyumlar qabul qilinayotganda buyum raqami, komponent kodlari va holat yozuvi inventarizatsiya ro'yxati bilan solishtiriladi.",
+    },
+    {
+      src: "/images/blog/ofis-mebelini-yangilash/fig6.webp",
+      afterSection: 4,
+      alt: "Yog'och devor va devor tokchasi oldida och jigarrang yig'ilish stoli atrofida qora to'rli kreslolar hamda yumshatilgan qo'ltiqli stullar",
+      caption: "Fig 6. Rejani tasdiqlash: inventarizatsiya ro'yxati va ustuvorlik jadvali birga yuborilib, texnik kelishuv va bosqichli yetkazib berish rejasi shakllantiriladi.",
+    },
+  ],
   "ofis-mebeliga-texnik-xizmat": [
     {
       src: "/images/blog/ofis-mebeliga-texnik-xizmat/fig2.webp",

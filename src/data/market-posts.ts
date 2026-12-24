@@ -50,6 +50,95 @@ export interface MarketPost {
  */
 export const marketPosts: MarketPost[] = [
   {
+    id: "ofis-mebelini-yangilash",
+    market: "uz",
+    title: "Yangi yilda ofis mebelini yangilash rejasi: bosqichlar",
+    tag: "Ofis",
+    excerpt: "Yangi yilda ofis mebelini yangilash rejasini tuzing: inventarizatsiya, almashtirish ustuvorligi va yetkazib berish hamda o'rnatish jadvalini muvofiqlashtiring.",
+    date: "2026-12-24",
+    readingMin: 8,
+    image: "/images/blog/ofis-mebelini-yangilash/hero.webp",
+    imageAlt: "Yorug' ofisda och jigarrang ustkisli ish stoli, uch tortmali shkaf va ikki qora to'rli kreslo; orqada ko'k panelli devor va osma shisha chiroqlar",
+    definition: "Yangi yil arafasida ofis mebelini yangilash rejasi — bu mavjud mebel holatini baholash, almashtirish ustuvorligini belgilash va yangi buyumlarni ishga tushirish muddatini muvofiqlashtirish ketma-ketligidir. Ofis mebelini yangilash jarayoni yangi yilgi ish rejimiga tayyorgarlik sifatida ko'riladi: avval inventarizatsiya, so'ngra qaror va buyurtma, oxirida esa o'rnatish hamda qabul qilish bajariladi. Quyida har bir bosqichning mas'uliyati va natijasi keltirilgan.",
+    takeaways: ["Yangi yil arafasida ofis mebelini yangilash rejasi holat inventarizatsiyasidan boshlanadi: umumiy taassurot emas, buyum bo'yicha yozuv asos qilib olinadi.", "Xavfsizlik va asosiy funksiya buzilgan buyumlar birinchi ustuvorlikka qo'yiladi, faqat tashqi ko'rinish nuqsoni keyingi navbatga qoldiriladi.", "Yangilash zonalar bo'yicha rejalashtiriladi: ish joylari, o'tirish, saqlash va yig'ilish guruhlari alohida satrlarda hisoblanadi.", "Taxminiy 45–60 kunlik ishlab chiqarish oynasi loyihaga qarab o'zgaradi, shuning uchun buyurtma yangi yil ish boshlanishidan oldin tasdiqlanadi.", "Har bir bosqichning mas'ul tomoni va yakun hujjati oldindan belgilanadi; bu qabul qilish paytidagi kelishmovchiliklarni kamaytiradi.", "Mavjud buyumlarning parvarish tarixi [ofis mebeliga texnik xizmat](ofis-mebeliga-texnik-xizmat) materialidagi mezonlar bilan solishtiriladi.", "Hongye Furniture Group 1996 yildan beri faoliyat yuritadi, taxminiy 300 000 m² ishlab chiqarish maydoniga ega va 50 dan ortiq mamlakatga yetkazib bergan."],
+    sections: [
+      {
+        heading: "Yangi yil oldidan ofis mebelini yangilash rejasini qanday boshlash kerak?",
+        paragraphs: ["Reja avval zonalar bo'yicha to'liq inventarizatsiyadan boshlanadi: har bir buyum raqami, joylashuvi, materiali, holati va foydalanish intensivligi yozib olinadi. Yangi yil oldidan ofis mebelini yangilash rejasi aynan shu ro'yxatga tayanadi, chunki umumiy fikr emas, buyum bo'yicha qayd etilgan holat qarorni asoslaydi. Barcha ma'lumotlar bitta jadvalga jamlanadi.", "Inventarizatsiyani ofis ma'muri va mas'ul xodim birgalikda o'tkazadi. Har bir buyum uchun raqam, zona, material va tekshiruv sanasi bitta jadvalga kiritiladi; zarur bo'lsa, holatni tasdiqlovchi surat qo'shiladi. Qayd etishda mexanizmlar, qo'shimchalar, tayanchlar va yuzaning ahvoli alohida ko'rsatiladi. Zonalar bo'yicha guruhlash [ofis mebeli turlari](ofis-mebeli-turlari) materialidagi tasnifga mos keladi, bu esa ro'yxatni keyingi bosqichda bo'limlar bilan aralashtirib yubormaslikka yordam beradi.", "Ro'yxat yakunida har bir buyum uchta holatdan biriga ega bo'ladi: foydalanishda qoladi, ta'mirlash talab qiladi yoki almashtiriladi. Bu tasnif keyingi bosqichda qaror qabul qilishni tezlashtiradi va ortiqcha xaridning oldini oladi."],
+      },
+      {
+        heading: "Qaysi mebellarni birinchi navbatda almashtirish kerak?",
+        paragraphs: ["Birinchilik xavfsizlik va asosiy funksiyaga ta'sir qiladigan buyumlarga beriladi: poydevori siljigan kreslo, yuki mustahkam saqlanmaydigan shkaf yoki qo'shimi bo'shashgan stol yangi yil boshlanishidan oldin xizmatdan chiqariladi. Qolgan buyumlar funksiya va tashqi ko'rinish holatiga qarab keyingi navbatga qo'yiladi. Baholash inventarizatsiya ro'yxatidagi holat yozuviga tayanadi.", "Ustuvorlik jadvali ofis mebelini yangilash rejasi uchun qaror asosi bo'ladi. Yuqori navbatga xavfsizlik bilan bog'liq holatlar, o'rta navbatga funksiyasi qisman buzilgan buyumlar, past navbatga esa faqat kosmetik nuqsonli mebel kiradi. Bunday ajratish yangi yil byudjetini avval muhim ehtiyojga yo'naltiradi; xaridning moliyaviy tuzilmasi [ofis mebeli byudjeti](ofis-mebeli-byudjeti) materialida alohida ko'rib chiqilgan.", "Mebel komponentlarining mustahkamligi va chidamliligi qanday sinovdan o'tkazilishini [BIFMA standartlari tavsifi](https://www.bifma.org/page/StandardsShortDesc) tushuntiradi. Bu hujjat ayrim buyumni almashtirish muddatini belgilamaydi, ammo qaysi tugunlarni tekshirish kerakligini aniqlashtiradi va ustuvorlik mezonini asoslashga yordam beradi."],
+      },
+      {
+        heading: "Yangilash bosqichlari qanday ketma-ketlikda bajariladi?",
+        paragraphs: ["Bosqichlar besh qadamda bajariladi: holatni qayd etish, ustuvorlikni tasdiqlash, texnik hujjat va namunalarni kelishish, buyurtmani joylashtirish hamda o'rnatib qabul qilish. Har bir qadamning boshlanishi oldingi bosqichning yozma natijasiga bog'liq bo'ladi, shuning uchun yangi yilga tayyorgarlik reja bo'yicha amalga oshiriladi. Bu tartib mas'ul tomonlarni aniq belgilaydi.", "Jarayonning muhim jihati — qaror va bajarish o'rtasida aniq chegara mavjudligi. Inventarizatsiya natijasi tasdiqlanmasdan buyurtma berilmaydi; material, o'lcham va komponent kodlari kelishilmasdan ishlab chiqarish boshlanmaydi. O'rnatishdan keyin esa har bir zona bo'yicha qabul qilish yozuvi tuziladi va kamchiliklar ro'yxati yopiladi.", "Mebel mahsulotlarining xavfsizligi [Yevroosiyo iqtisodiy komissiyasi](https://eec.eaeunion.org/) qabul qilgan EAC TR CU 025/2011 texnik reglamenti bilan tartibga solinadi. Yangilash rejasida ushbu talablarga muvofiqlik hujjatlarini so'rash va ularni qabul qilish to'plamiga kiritish amaliy qadam hisoblanadi."],
+      },
+      {
+        heading: "Yetkazib berish va o'rnatish jadvalini qanday muvofiqlashtirish kerak?",
+        paragraphs: ["Jadval ishlab chiqarish oynasi, zonalar bo'yicha navbat va ofisning ish tartibiga moslashtiriladi. Hongye Furniture Group uchun taxminiy 45–60 kunlik ishlab chiqarish oynasi odatiy hisoblanadi va loyihaga qarab o'zgaradi; shu sababli yangi yil boshidagi ishga tushirish uchun buyurtma yil yakunida tasdiqlanadi. Aniq sana texnik spetsifikatsiya kelishilgach belgilanadi.", "Zonalar bo'yicha yetkazib berish xodimlarning kunlik ishini to'xtatmaslik uchun alohida vaqtga rejalashtiriladi. Avval yuqori ustuvorlikdagi ish joylari, keyin o'tirish va saqlash guruhi, oxirida esa yig'ilish zoni yangilanadi. Qabul qilish paytida buyum raqami, komponent kodlari va holat yozuvi inventarizatsiya ro'yxati bilan solishtiriladi; farq aniqlansa, u qabul qilish yozuvida alohida qayd etiladi.", "Sifat boshqaruvi va hujjatlar izchilligi [ISO 9001 sifat boshqaruv tizimi](https://www.iso.org/standard/63086.html) yondashuvi bilan moslashtirilishi mumkin. Standart yetkazib berish muddatini kafolatlamaydi, ammo kim, qachon va qanday asosda qabul qilish qarorini qayd etishni tartibga soladi. Hongye Furniture Group 1 000 dan ortiq loyihani amalga oshirgan tajribaga ega bo'lib, zonalar bo'yicha bosqichli yangilashni rejalashtirishda shu tartibga tayanadi."],
+      },
+      {
+        heading: "Yangilash rejangizni tasdiqlang",
+        paragraphs: ["Zonalar bo'yicha inventarizatsiya ro'yxatingizni tayyorlab, Hongye Furniture Group ga yuboring: buyum raqami, holat belgisi va ustuvorlik navbati bilan birga taqdim etilgan ro'yxat yangi yil uchun texnik kelishuv va bosqichli yetkazib berish rejasini shakllantirishga asos bo'ladi."],
+      },
+    ],
+    tables: [
+      {
+        afterSection: 0,
+        headers: ["Ofis zonasi", "Tekshiriladigan buyumlar", "Qayd etiladigan holat belgilari", "Inventarizatsiya natijasi"],
+        rows: [
+          ["Ish zonasi", "Ish stollari, yon javonlar", "Ustki qism, qo'llar, tayanch barqarorligi", "Buyum raqami va holat bahosi"],
+          ["O'tirish zonasi", "Ish va yig'ilish kreslolari", "Aylanish, balandlik sozlanishi, g'ildiraklar", "Foydalanishga yaroqlilik yozuvi"],
+          ["Saqlash zonasi", "Shkaflar, arxiv qutilari", "Qulf, tortma yurishi, devorga mustahkamlik", "Ta'mirlash yoki almashtirish belgisi"],
+          ["Yig'ilish zonasi", "Konferensiya stoli va stullar", "Qo'shimcha mahkamligi, o'tirish qismi", "Zona bo'yicha umumiy ro'yxat"],
+        ],
+      },
+      {
+        afterSection: 1,
+        headers: ["Ustuvorlik", "Aniqlanadigan belgi", "Yangilash rejasidagi qaror", "Navbat"],
+        rows: [
+          ["Yuqori", "Poydevor siljishi, karkas yorig'i, qulf ishlamasligi", "ofis mebelini yangilash rejasi doirasida almashtirish", "Birinchi navbat"],
+          ["O'rta", "Mexanizm qotib qolishi, tortma notekis yurishi", "Ehtiyot qism bilan ta'mirlash yoki almashtirish", "Ikkinchi navbat"],
+          ["Past", "Yuzaki chiziq, rang o'zgarmasi, funksiya saqlangan", "Kosmetik yozuv, keyingi davr rejasiga qoldirish", "Uchinchi navbat"],
+        ],
+      },
+      {
+        afterSection: 2,
+        headers: ["Bosqich", "Asosiy ish", "Mas'ul tomon", "Yakun hujjati"],
+        rows: [
+          ["1. Holatni qayd etish", "Zonalar bo'yicha buyum raqami va holatini yozish", "Ofis ma'muri, mas'ul xodim", "Inventarizatsiya ro'yxati"],
+          ["2. Ustuvorlikni tasdiqlash", "Xavfsizlik va funksiya bo'yicha navbatni belgilash", "Ofis ma'muri", "Tasdiqlangan ustuvorlik jadvali"],
+          ["3. Texnik kelishuv", "O'lcham, material va komponent kodlarini moslashtirish", "Xarid bo'limi, yetkazib beruvchi", "Texnik spetsifikatsiya"],
+          ["4. Buyurtma va ishlab chiqarish", "Zonalar bo'yicha navbatni tasdiqlash", "Xarid bo'limi", "Buyurtma va ishlab chiqarish jadvali"],
+          ["5. O'rnatish va qabul qilish", "Joyiga o'rnatish, holatni tekshirish", "Ofis ma'muri, montaj jamoasi", "Qabul qilish yozuvi"],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Yangi yil oldidan inventarizatsiyani kim o'tkazadi?",
+        answer: "Inventarizatsiyani ofis ma'muri va mas'ul xodim birgalikda o'tkazadi. Har bir buyum uchun raqam, zona, material va holat yozuvi bitta ro'yxatga kiritiladi. Zarur bo'lsa, holatni tasdiqlovchi surat qo'shiladi. Ro'yxat tasdiqlangach, ustuvorlik jadvali tuziladi va qaror shu asosda qabul qilinadi.",
+      },
+      {
+        question: "Barcha ofis mebelini bir vaqtda almashtirish shartmi?",
+        answer: "Yo'q. Zonalar bo'yicha bosqichli yangilash amaliyroq hisoblanadi: avval xavfsizlik va asosiy funksiya buzilgan buyumlar, so'ngra ta'mirlash talab qiladiganlari ko'riladi. Funksiyasi saqlangan va faqat tashqi ko'rinish nuqsoni bo'lgan mebel keyingi davr rejasiga qoldiriladi. Bu yondashuv ish jarayonini to'xtatmaslikka yordam beradi.",
+      },
+      {
+        question: "Yangilash rejasida byudjet qanday hisobga olinadi?",
+        answer: "Byudjet ustuvorlik jadvaliga bog'lab rejalashtiriladi: avval yuqori navbatdagi xavfsizlik va funksiya ehtiyojlari, keyin o'rta va past navbat qo'yiladi. Har bir satrda zona, buyum turi va miqdor ko'rsatiladi. Narx va moliyaviy taqsimot bo'yicha batafsil mezonlar alohida byudjet materialida yoritilgan.",
+      },
+      {
+        question: "Yangi buyumlarni ishlab chiqarish qancha vaqt oladi?",
+        answer: "Hongye Furniture Group uchun taxminiy 45–60 kunlik ishlab chiqarish oynasi odatiy hisoblanadi va loyiha hajmi hamda material tarkibiga qarab o'zgaradi. Aniq muddat texnik spetsifikatsiya tasdiqlangach belgilanadi. Yangi yil boshida ishga tushirish uchun buyurtma yil yakunida joylashtirilishi maqsadga muvofiq.",
+      },
+      {
+        question: "Yangi mebel qabul qilinganda qanday hujjatlar tekshiriladi?",
+        answer: "Buyurtma va texnik spetsifikatsiya, buyum raqami hamda komponent kodlari, xavfsizlikka muvofiqlik hujjatlari va qabul qilish yozuvi solishtiriladi. Har bir zona alohida tekshiriladi, aniqlangan farq yozuvga kiritiladi. To'liq hujjat to'plami keyingi parvarish va rejani yangilash uchun asos bo'lib xizmat qiladi.",
+      },
+    ],
+  },
+  {
     id: "ofis-mebeliga-texnik-xizmat",
     market: "uz",
     title: "Ofis mebeliga texnik xizmat ko'rsatish: tozalash va muddat",

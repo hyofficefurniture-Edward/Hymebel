@@ -9,6 +9,38 @@ export type MarketFigure = {
 };
 
 export const marketPostFigures: Record<string, MarketFigure[]> = {
+  "ofis-hujjatlar-kabineti": [
+      {
+          "src": "/images/blog/ofis-hujjatlar-kabineti/fig2.webp",
+          "afterSection": 0,
+          "alt": "Tokcha oraliqlari 350 mm va chuqurligi 450 mm qilib belgilangan hujjatlar kabineti chizmasi o'lchov lentasi bilan tekshirilmoqda",
+          "caption": "Fig 2. O'lcham nazorati: tashqi chuqurlik bilan tokcha oraliqlari bitta chizmada birga ko'rsatiladi."
+      },
+      {
+          "src": "/images/blog/ofis-hujjatlar-kabineti/fig3.webp",
+          "afterSection": 1,
+          "alt": "Fayl qutilari bilan teng to'ldirilgan tokcha va uning mahkamlash tuguni yuk mezoni bo'yicha ko'rsatilgani",
+          "caption": "Fig 3. Yuk taqsimoti: og'irlik bitta nuqtaga emas, tokcha bo'ylab teng joylashtiriladi."
+      },
+      {
+          "src": "/images/blog/ofis-hujjatlar-kabineti/fig4.webp",
+          "afterSection": 2,
+          "alt": "Markaziy kalitli qulf va kodli qulf o'rnatilgan ikki hujjatlar kabineti eshigi yonma-yon solishtirilgan",
+          "caption": "Fig 4. Qulf tanlovi: kalitli markaziy mexanizm va kodli boshqaruv turli maxfiylik darajasiga mos keladi."
+      },
+      {
+          "src": "/images/blog/ofis-hujjatlar-kabineti/fig5.webp",
+          "afterSection": 3,
+          "alt": "Kabinet eshigi to'liq ochilganda oldida 900 mm o'tish joyi o'lchanayotgani va fayl qutisi olinayotgani",
+          "caption": "Fig 5. O'tish joyi: o'lchov eshikning ochilgan holatidan boshlanadi va yo'lak kengligi bilan birga tekshiriladi."
+      },
+      {
+          "src": "/images/blog/ofis-hujjatlar-kabineti/fig6.webp",
+          "afterSection": 3,
+          "alt": "Ofis ma'muri kabinet o'lchami, tokcha yuki va qulf turini o'z ichiga olgan texnik spetsifikatsiya varaqasini tasdiqlashga tayyorlayotgani",
+          "caption": "Fig 6. Spetsifikatsiyani tasdiqlash: o'lcham, yuk va qulf turi bitta buyurtma varaqasida jamlanadi."
+      }
+  ],
   "ofis-mebelini-yangilash": [
     {
       src: "/images/blog/ofis-mebelini-yangilash/fig2.webp",

@@ -50,6 +50,190 @@ export interface MarketPost {
  */
 export const marketPosts: MarketPost[] = [
   {
+    id: "ofis-hujjatlar-kabineti",
+    market: "uz",
+    title: "Ofis hujjatlar kabineti: o'lcham, yuk va qulf turlari",
+    tag: "Ofis",
+    excerpt: "Ofis hujjatlar kabineti o'lcham, tokcha yuki va qulf turlarini solishtiring: 900 mm kenglik, 450 mm chuqurlik va 900 mm o'tish joyi mezonlari bilan texnik reja tuzing.",
+    date: "2026-12-25",
+    readingMin: 7,
+    image: "/images/blog/ofis-hujjatlar-kabineti/hero.webp",
+    imageAlt: "Ofis xonasida 1800 mm balandlikdagi hujjatlar kabineti, tokchalarda fayl qutilari tartib bilan joylashtirilgan",
+    definition: "Ofis hujjatlar kabineti — bu hujjatlarni tartibli saqlash, xavfsiz yopish va qulay olish uchun mo'ljallangan saqlash buyumi. Hujjatlar shkafi tanlovida uch ko'rsatkich hal qiluvchi ahamiyatga ega: tashqi o'lcham, tokcha yuki va qulf turi. Ular xona maydoni, hujjat hajmi va maxfiylik darajasiga birga moslashtiriladi. Quyida har bir ko'rsatkichning amaliy mezoni va texnik spetsifikatsiyaga kiritiladigan yozuvlari keltirilgan.",
+    takeaways: [
+      "Ofis hujjatlar kabineti uchun odatiy boshlang'ich o'lcham 1800 mm balandlik, 900 mm kenglik va 450 mm chuqurlikdir; bu qiymatlar xona rejasiga qarab aniqlashtiriladi.",
+      "Har bir tokchaning odatiy yuk ko'tarish chegarasi taxminiy 40 kg bo'lib, qog'oz hujjatlar va fayl qutilari shu mezon bo'yicha joylashtiriladi.",
+      "Umumiy foydalanishdagi hujjatlar shkafi uchun kalitli markaziy qulf, maxfiy hujjatlar uchun esa kodli qulf odatiy tanlov hisoblanadi.",
+      "Kabinet eshigi oldida kamida 900 mm o'tish joyi qoldiriladi; eshik ichkariga ochilganda bu masofa alohida tekshiriladi.",
+      "Arxiv kabineti uchun 18 mm qalinlikdagi laminatlangan panel va namlikka chidamli qoplama odatda tavsiya etiladi.",
+      "Hongye Furniture Group tokcha oraliqlari, qulf o'rni va mahkamlash tugunlarini bitta texnik spetsifikatsiya varaqasida kelishadi; bu o'rnatishda qayta o'lchash ehtiyojini kamaytiradi.",
+      "Kompaniya 1996 yildan beri faoliyat yuritadi, taxminiy 300 000 m² ishlab chiqarish maydoniga ega va 50 dan ortiq mamlakatga 1 000 dan ortiq loyiha yetkazib bergan."
+    ],
+    sections: [
+      {
+        "heading": "Ofis hujjatlar kabineti qanday o'lchamda bo'lishi kerak?",
+        "paragraphs": [
+          "Ofis hujjatlar kabineti uchun odatiy boshlang'ich o'lcham 1800 mm balandlik, 900 mm kenglik va 450 mm chuqurlik bo'lib, bu ko'rsatkichlar A4 hujjat va standart fayl qutilariga moslash uchun tanlanadi. Balandlik shiftga yetmasligi, kenglik esa eshik ochilishiga to'sqinlik qilmasligi kerak. Aniq qiymatlar xona chizmasi va hujjat hajmi bo'yicha tasdiqlanadi.",
+          "O'lchamni belgilashda foydalanish balandligi alohida hisoblanadi: 1800 mm balandlikdagi kabinetning yuqori tokchasiga kunlik ishda yetib olish qiyin bo'ladi, shuning uchun tez-tez olinadigan hujjatlar ko'z darajasidagi tokchalarga qo'yiladi. Pastki qismdagi 350 mm oraliqli tokchalar fayl qutilari uchun ajratiladi. Chuqurlik 450 mm bo'lganda quti orqaga yashirinib qolmaydi va old qismdagi yorliq o'qilishi saqlanadi.",
+          "Kabinetning konstruksiyasi va mebel xavfsizligi [Yevroosiyo iqtisodiy komissiyasi](https://eec.eaeunion.org/) qabul qilgan EAC TR CU 025/2011 texnik reglamenti doirasida baholanadi. Loyiha hujjatlarida ushbu talablarga muvofiqlik yozuvini so'rash qabul qilish bosqichini soddalashtiradi; reglament aniq o'lchamni belgilamaydi, ammo barqarorlik va xavfsizlik mezonlarini tartibga soladi."
+        ]
+      },
+      {
+        "heading": "Kabinet tokchasi qancha yuk ko'tara oladi?",
+        "paragraphs": [
+          "Kabinet tokchasi odatda taxminiy 40 kg yuk ko'taradi; bu chegara bitta tokchaga teng taqsimlangan qog'oz hujjatlar va fayl qutilari uchun mo'ljallangan. Yuk bir nuqtaga to'planmasligi, og'irroq materiallar esa pastki tokchaga joylashtirilishi kerak. Aniq ko'rsatkich panel qalinligi, mahkamlash tuguni va ishlab chiqaruvchi sinov bayonnomasi bilan tasdiqlanadi.",
+          "Amaliyotda yuk ikki xil hisoblanadi: tokchaning o'zi ko'taradigan vazn va butun kabinetning polga tushadigan umumiy vazni. Arxiv qutilari bilan to'ldirilgan baland kabinet devorga mahkamlanadi, chunki eshik ochilganda og'irlik old tomonga siljiydi. 18 mm qalinlikdagi laminatlangan panel va mustahkamlangan mahkamlash tugunlari bu siljishni qisqartiradi; hujjatlar shkafi uchun tokcha egilishini oldini olish muhim.",
+          "Mebel konstruksiyasining mustahkamligi va sinov usullari haqida umumiy ma'lumotni [BIFMA standartlari tavsifi](https://www.bifma.org/page/StandardsShortDesc) beradi. Ushbu manba har bir modelning bayonnomasini o'rnini bosmaydi, ammo qaysi tugunlarga yuk tushishini aniqlashtiradi va texnik spetsifikatsiyada sinov talabini to'g'ri shakllantirishga yordam beradi."
+        ]
+      },
+      {
+        "heading": "Qanday qulf turlari mavjud va qaysi biri ofis uchun mos?",
+        "paragraphs": [
+          "Umumiy ofis foydalanishi uchun kalitli markaziy qulf, maxfiy hujjatlar saqlanadigan kabinet uchun esa kodli yoki elektron qulf odatiy tanlov hisoblanadi. Kalitli qulf sodda va mustahkam, kodli qulf esa kalit yo'qotilishi xavfini kamaytiradi. Tanlov hujjatlarning maxfiylik darajasi va foydalanuvchilar soniga bog'liq bo'ladi.",
+          "Kalitli markaziy qulf bir kalit bilan bir nechta tokchani yoki eshikni yopadi, bu ma'muriy hujjatlar uchun qulay. Kodli qulf xodimlar almashganda kodni yangilash imkonini beradi; boshqaruv va moliya hujjatlari uchun shu xususiyat muhim. Har ikki holda qulf o'rni 900 mm kenglikdagi eshik markazida yoki tutqich yonida belgilanadi va qulflash yo'nalishi chizmada ko'rsatiladi. Hongye Furniture Group qulf turini buyurtma spetsifikatsiyasida alohida satr sifatida qayd etadi.",
+          "Yong'in va umumiy xavfsizlik bo'yicha mahalliy talablar bilan birga EAC TR CU 025/2011 muvofiqlik hujjatlari qabul qilish to'plamiga kiritiladi. Maxfiy hujjatlar uchun qulf tanlovi ofis ichki tartibiga ham bog'liq, shuning uchun qulf turi xarid bo'limi va ma'mur bilan kelishiladi."
+        ]
+      },
+      {
+        "heading": "Kabinet oldida qancha o'tish joyi qoldirish kerak?",
+        "paragraphs": [
+          "Kabinet oldida kamida 900 mm o'tish joyi qoldiriladi; bu masofa eshikni to'liq ochish, fayl qutisini olib chiqish va xodimning bemalol o'tib ketishi uchun zarur. Eshik ichkariga ochilsa yoki tortma chiqsa, 900 mm o'lchov eshikning eng keng ochilgan holatidan hisoblanadi. Tor yo'lakda kabinetni boshqa tomonga burish yoki eshik yo'nalishini almashtirish ko'rib chiqiladi.",
+          "Rejalashtirishda kabinet chuqurligi 450 mm va oldingi 900 mm yo'lak birga hisoblanadi, chunki ikkala o'lcham ham xonanining foydalanish maydonini egallaydi. Yon tomondagi masofa odatda qo'shni buyum bilan oraliqni saqlash uchun ajratiladi. Kabinetni shiftga yaqin o'rnatishda yuqori tokchaga yetib olish uchun qo'shimcha joy emas, pastki va o'rta tokchalarning tartibi muhim bo'ladi. Saqlash zonasini umumiy rejada qanday joylashtirish [ofis mebeli turlari](ofis-mebeli-turlari) materialidagi zona tasnifi bilan moslashtiriladi.",
+          "Arxiv kabineti uchun material va qoplama masalasi ham shu bosqichda hal qilinadi: namlik o'zgarishi ko'p bo'lgan xonalarda 18 mm qalinlikdagi laminatlangan panel va yuviladigan qoplama, yuqori yuklama bo'lgan joylarda esa po'lat karkasli konstruksiya odatda tanlanadi. Qoplama rangi va tugunlarning izchilligi hujjatlar shkafi bilan bir xil spetsifikatsiya bo'yicha kelishiladi. Sifat nazorati va qabul qilish yozuvlari [ISO 9001 sifat boshqaruv tizimi](https://www.iso.org/standard/63086.html) yondashuvi bilan moslashtirilishi mumkin; standart o'lchamni belgilamaydi, ammo o'lchov va qayd etish tartibini izchil qiladi."
+        ]
+      }
+    ],
+    tables: [
+      {
+        "afterSection": 0,
+        "headers": [
+          "Kabinet parametri",
+          "Odatiy qiymat",
+          "Nima bilan bog'liq",
+          "Chizmada qanday qayd etiladi"
+        ],
+        "rows": [
+          [
+            "Ofis hujjatlar kabineti balandligi",
+            "1800 mm",
+            "Shift balandligi va yetib olish masofasi",
+            "Tashqi balandlik va tokcha sathlari"
+          ],
+          [
+            "Kenglik",
+            "900 mm",
+            "Eshik ochilishi va yonma-yon joylashuv",
+            "Tashqi kenglik, eshik burchagi"
+          ],
+          [
+            "Chuqurlik",
+            "450 mm",
+            "A4 fayl qutisi va yorliq ko'rinishi",
+            "Tashqi va ichki toza chuqurlik"
+          ],
+          [
+            "Tokcha oraliq balandligi",
+            "350 mm",
+            "Fayl qutisi va papka balandligi",
+            "Har bir tokcha uchun alohida o'lcham"
+          ]
+        ]
+      },
+      {
+        "afterSection": 1,
+        "headers": [
+          "Saqlanadigan tarkib",
+          "Joylashtirish qoidasi",
+          "Tokchaga tushadigan yuk",
+          "E'tiborli jihat"
+        ],
+        "rows": [
+          [
+            "Yupqa papka va A4 varaq",
+            "Teng taqsimlab yotqizish",
+            "40 kg gacha, odatda",
+            "Ortiqcha to'plash tokchani egadi"
+          ],
+          [
+            "Fayl qutilari",
+            "350 mm oraliqli tokchada",
+            "40 kg gacha, odatda",
+            "Quti yorlig'i old tomonda qoladi"
+          ],
+          [
+            "Og'ir arxiv jildlari",
+            "Pastki tokchaga",
+            "40 kg gacha, odatda",
+            "Kabinet devorga mahkamlanadi"
+          ],
+          [
+            "Kichik uskuna va quti",
+            "Yuqori tokchaga",
+            "40 kg dan kam, ko'pincha",
+            "Tez-tez olinadigan buyum emas"
+          ]
+        ]
+      },
+      {
+        "afterSection": 2,
+        "headers": [
+          "Qulf turi",
+          "Qanday ishlaydi",
+          "Qaysi hujjat uchun mos",
+          "Texnik eslatma"
+        ],
+        "rows": [
+          [
+            "Kalitli markaziy qulf",
+            "Bir kalit bilan eshik yoki tokchalarni yopadi",
+            "Umumiy ofis hujjatlari",
+            "Zaxira kalit ro'yxatga olinadi"
+          ],
+          [
+            "Kodli mexanik qulf",
+            "Raqamli kombinatsiya bilan ochiladi",
+            "Moliya va boshqaruv hujjatlari",
+            "Kod xodim almashganda yangilanadi"
+          ],
+          [
+            "Elektron qulf",
+            "Kod yoki kart orqali boshqariladi",
+            "Yuqori maxfiylikdagi arxiv",
+            "Quvvat manbai va zaxira ochish tartibi kerak"
+          ],
+          [
+            "Tutqichli qulflash",
+            "Tutqich bilan birga yopiladi",
+            "Tez-tez ochiladigan shkaflar",
+            "Qo'shimcha kalit talab qilmaydi"
+          ]
+        ]
+      }
+    ],
+    faqs: [
+      {
+        "question": "Ofis hujjatlar kabineti qanday o'lchamda bo'lishi kerak?",
+        "answer": "Odatiy boshlang'ich o'lcham 1800 mm balandlik, 900 mm kenglik va 450 mm chuqurlikdir. Tokcha oraliqlari 350 mm qilib belgilanadi, bu A4 fayl qutilariga mos keladi. Aniq qiymatlar xona chizmasi, shift balandligi va hujjat hajmi bo'yicha texnik spetsifikatsiyada tasdiqlanadi."
+      },
+      {
+        "question": "Kabinet tokchasi qancha yuk ko'tara oladi?",
+        "answer": "Har bir tokcha uchun odatiy chegara taxminiy 40 kg bo'lib, yuk tokcha bo'ylab teng taqsimlanishi kerak. Og'ir arxiv jildlari pastki tokchaga qo'yiladi va baland kabinet devorga mahkamlanadi. Aniq ko'rsatkich panel qalinligi hamda mahkamlash tugunlari bilan birga tekshiriladi."
+      },
+      {
+        "question": "Qanday qulf turlari mavjud va qaysi biri ofis uchun mos?",
+        "answer": "Umumiy ofis hujjatlari uchun kalitli markaziy qulf, maxfiy hujjatlar uchun kodli yoki elektron qulf odatda tanlanadi. Kalitli mexanizm sodda va mustahkam; kodli qulf xodimlar almashganda yangilanadi. Tanlov hujjatlarning maxfiylik darajasi va foydalanuvchilar soniga bog'liq."
+      },
+      {
+        "question": "Kabinet oldida qancha o'tish joyi qoldirish kerak?",
+        "answer": "Kabinet oldida kamida 900 mm o'tish joyi qoldiriladi. Bu masofa eshikni to'liq ochish, fayl qutisini olish va xodimning o'tib ketishi uchun zarur. Eshik ichkariga ochilsa, o'lchov eng keng ochilgan holatdan hisoblanadi va kabinet chuqurligi bilan birga rejalashtiriladi."
+      },
+      {
+        "question": "Arxiv kabineti uchun qaysi material va qoplama mos keladi?",
+        "answer": "Namligi barqaror ofis arxivi uchun 18 mm qalinlikdagi laminatlangan panel va tozalashga chidamli qoplama odatda mos hisoblanadi. Yuqori yuklama yoki namlik o'zgarishi bo'lgan joylarda po'lat karkasli konstruksiya afzal ko'riladi. Material va qoplama bir xil texnik spetsifikatsiyada kelishiladi."
+      }
+    ],
+  },
+  {
     id: "ofis-mebelini-yangilash",
     market: "uz",
     title: "Yangi yilda ofis mebelini yangilash rejasi: bosqichlar",
